@@ -299,11 +299,6 @@
     "first_seen": "2026-10-09",
     "title": "Architecture and Technology Intern"
   },
-  "https://careers.arm.com/job/sophia-antipolis/cpu-microarchitecture-and-design-intern/33099/101949968400": {
-    "company": "ARM",
-    "first_seen": "2026-10-14",
-    "title": "CPU Microarchitecture and Design Intern"
-  },
   "https://careers.arm.com/job/sophia-antipolis/cpu-microarchitecture-modelling-and-performance-analysis-intern/33099/101949968432": {
     "company": "ARM",
     "first_seen": "2026-10-14",
@@ -714,11 +709,6 @@
     "first_seen": "2026-10-15",
     "title": "App Store Marketing Intern"
   },
-  "https://jobs.apple.com/en-us/details/200688936": {
-    "company": "Apple",
-    "first_seen": "2026-10-14",
-    "title": "Software Engineering Intern \u2013 AI Tools for Hardware Engineering"
-  },
   "https://jobs.apple.com/en-us/details/200688942": {
     "company": "Apple",
     "first_seen": "2026-10-16",
@@ -728,11 +718,6 @@
     "company": "Apple",
     "first_seen": "2026-10-16",
     "title": "Software Engineering Intern \u2013 AI Tools for Hardware Engineering"
-  },
-  "https://jobs.apple.com/en-us/details/200688951": {
-    "company": "Apple",
-    "first_seen": "2026-10-14",
-    "title": "iPad System EE - Hardware Engineering Intern"
   },
   "https://jobs.apple.com/en-us/details/200688953": {
     "company": "Apple",
@@ -753,11 +738,6 @@
     "company": "Apple",
     "first_seen": "2026-10-15",
     "title": "Pacific Operations Intern, Operations and Supply Chain (6-Month) - Singapore"
-  },
-  "https://jobs.apple.com/en-us/details/200689039": {
-    "company": "Apple",
-    "first_seen": "2026-10-14",
-    "title": "RF System Validation Internship"
   },
   "https://jobs.apple.com/en-us/details/200689473": {
     "company": "Apple",
@@ -2213,16 +2193,6 @@
     "company": "ServiceNow",
     "first_seen": "2026-10-13",
     "title": "AI Engineering - Assoc Software Engineer Internships - Summer 2027 (Bachelors)"
-  },
-  "https://jobs.smartrecruiters.com/servicenow/744000155587276": {
-    "company": "ServiceNow",
-    "first_seen": "2026-10-14",
-    "title": "Finance Intern - Undergrad Summer 2027"
-  },
-  "https://jobs.smartrecruiters.com/servicenow/744000155588309": {
-    "company": "ServiceNow",
-    "first_seen": "2026-10-14",
-    "title": "Finance Intern - Undergrad Summer 2027"
   },
   "https://jobs.smartrecruiters.com/servicenow/744000157771269": {
     "company": "ServiceNow",
@@ -4519,30 +4489,15 @@
     "first_seen": "2026-10-13",
     "title": "Hardware Development Engineer Intern,  Summer 2027"
   },
-  "https://www.amazon.jobs/en/jobs/10578305/marketing-intern-amazon-global-logistics": {
-    "company": "Amazon",
-    "first_seen": "2026-10-14",
-    "title": "Marketing Intern, Amazon Global Logistics"
-  },
   "https://www.amazon.jobs/en/jobs/10578321/dco-tech-intern": {
     "company": "Amazon",
     "first_seen": "2026-10-14",
     "title": "DCO Tech Intern"
   },
-  "https://www.amazon.jobs/en/jobs/10578583/amazon-robotics-software-development-engineer-intern-co-op-2027": {
-    "company": "Amazon",
-    "first_seen": "2026-10-14",
-    "title": "Amazon Robotics - Software Development Engineer Intern/Co-op - 2027"
-  },
   "https://www.amazon.jobs/en/jobs/10578771/communications-assistant-summer-intern-summer-2027": {
     "company": "Amazon",
     "first_seen": "2026-10-14",
     "title": "Communications Assistant Summer Intern \u2013 Summer 2027 "
-  },
-  "https://www.amazon.jobs/en/jobs/10579174/marketing-intern-amazon-global-logistics": {
-    "company": "Amazon",
-    "first_seen": "2026-10-14",
-    "title": "Marketing Intern, Amazon Global Logistics"
   },
   "https://www.amazon.jobs/en/jobs/10579255/supply-chain-manager-intern-6m-lux": {
     "company": "Amazon",
@@ -5794,11 +5749,6 @@
     "first_seen": "2026-11-06",
     "title": "(Sec) Financial Markets Sales Intern - 2027 1H"
   },
-  "https://www.ing.jobs/en/job/shanghai/intern-financial-market-sales-shanghai/3121/45061394944": {
-    "company": "ING",
-    "first_seen": "2026-09-22",
-    "title": "Intern, Financial Market Sales Shanghai"
-  },
   "https://www.ing.jobs/en/job/singapore/intern-communications-and-brand-experience-apac/3121/47248181888": {
     "company": "ING",
     "first_seen": "2026-11-26",
@@ -5819,11 +5769,6 @@
     "first_seen": "2026-11-25",
     "title": "Intern, Compliance"
   },
-  "https://www.ing.jobs/en/job/singapore/intern-corporates-sales/3121/45174747200": {
-    "company": "ING",
-    "first_seen": "2026-09-25",
-    "title": "Intern, Corporates Sales"
-  },
   "https://www.ing.jobs/en/job/singapore/intern-fi-lending/3121/46185946432": {
     "company": "ING",
     "first_seen": "2026-10-21",
@@ -5834,20 +5779,10 @@
     "first_seen": "2026-10-27",
     "title": "Intern, Finance Data & Analytics"
   },
-  "https://www.ing.jobs/en/job/singapore/intern-finance-product-control/3121/45061394048": {
-    "company": "ING",
-    "first_seen": "2026-09-22",
-    "title": "Intern, Finance - Product Control"
-  },
   "https://www.ing.jobs/en/job/singapore/intern-financial-markets-client-solutions-group-csg/3121/46577324416": {
     "company": "ING",
     "first_seen": "2026-11-03",
     "title": "Intern, Financial Markets Client Solutions Group (CSG)"
-  },
-  "https://www.ing.jobs/en/job/singapore/intern-fm-front-office-support/3121/45086279232": {
-    "company": "ING",
-    "first_seen": "2026-09-23",
-    "title": "Intern, FM Front Office Support"
   },
   "https://www.ing.jobs/en/job/singapore/intern-global-research/3121/45954099776": {
     "company": "ING",
@@ -5878,21 +5813,6 @@
     "company": "ING",
     "first_seen": "2026-10-20",
     "title": "Intern, Rates Trading"
-  },
-  "https://www.ing.jobs/en/job/singapore/intern-trade-finance-product-management/3121/45174747072": {
-    "company": "ING",
-    "first_seen": "2026-09-25",
-    "title": "Intern, Trade Finance Product Management"
-  },
-  "https://www.ing.jobs/en/job/singapore/intern-transaction-services-sales/3121/45574995328": {
-    "company": "ING",
-    "first_seen": "2026-10-05",
-    "title": "Intern, Transaction Services Sales"
-  },
-  "https://www.ing.jobs/en/job/wan-chai/intern-corporate-finance-hong-kong/3121/45930008704": {
-    "company": "ING",
-    "first_seen": "2026-10-14",
-    "title": "Intern, Corporate Finance Hong Kong"
   },
   "https://www.ing.jobs/en/job/wan-chai/intern-financial-markets-hong-kong/3121/45969152320": {
     "company": "ING",
