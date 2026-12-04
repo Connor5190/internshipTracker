@@ -299,6 +299,11 @@
     "first_seen": "2026-10-09",
     "title": "Architecture and Technology Intern"
   },
+  "https://careers.arm.com/job/sophia-antipolis/cpu-devops-intern-for-verification/33099/102172017328": {
+    "company": "ARM",
+    "first_seen": "2026-12-04",
+    "title": "CPU DevOps Intern for Verification"
+  },
   "https://careers.arm.com/job/sophia-antipolis/cpu-microarchitecture-and-design-intern/33099/101949968400": {
     "company": "ARM",
     "first_seen": "2026-12-02",
@@ -313,16 +318,6 @@
     "company": "ARM",
     "first_seen": "2026-10-14",
     "title": "CPU Physical Implementation Intern"
-  },
-  "https://careers.arm.com/job/sophia-antipolis/cpu-software-intern-for-verification/33099/102172017328": {
-    "company": "ARM",
-    "first_seen": "2026-10-19",
-    "title": "CPU Software Intern for Verification"
-  },
-  "https://careers.arm.com/job/sophia-antipolis/cpu-verification-intern/33099/101949968944": {
-    "company": "ARM",
-    "first_seen": "2026-10-14",
-    "title": "CPU Verification Intern"
   },
   "https://careers.arm.com/job/sophia-antipolis/dependability-intern/33099/101742818240": {
     "company": "ARM",
@@ -339,25 +334,10 @@
     "first_seen": "2026-10-09",
     "title": "Media Systems Architecture Intern"
   },
-  "https://careers.arm.com/job/sophia-antipolis/physical-design-intern/33099/101742818272": {
-    "company": "ARM",
-    "first_seen": "2026-10-09",
-    "title": "Physical Design Intern"
-  },
-  "https://careers.arm.com/job/sophia-antipolis/project-operations-intern-productivity-engineering/33099/101751692528": {
-    "company": "ARM",
-    "first_seen": "2026-10-09",
-    "title": "Project Operations Intern (Productivity Engineering)"
-  },
   "https://careers.arm.com/job/sophia-antipolis/qa-devops-intern/33099/101899425056": {
     "company": "ARM",
     "first_seen": "2026-10-13",
     "title": "QA/DevOps Intern"
-  },
-  "https://careers.arm.com/job/sophia-antipolis/se-chip-methodology-and-automation-intern/33099/101751692448": {
-    "company": "ARM",
-    "first_seen": "2026-10-09",
-    "title": "SE - Chip Methodology & Automation Intern"
   },
   "https://careers.arm.com/job/sophia-antipolis/software-engineering-intern-workflow-monitoring-and-analytics/33099/102035670144": {
     "company": "ARM",
@@ -373,11 +353,6 @@
     "company": "ARM",
     "first_seen": "2026-10-09",
     "title": "Verification Intern - Solutions Engineering"
-  },
-  "https://careers.arm.com/job/trondheim/gpu-modelling-intern/33099/100604944192": {
-    "company": "ARM",
-    "first_seen": "2026-09-14",
-    "title": "GPU Modelling Intern"
   },
   "https://careers.blackrock.com/job/hong-kong-sar/2027-summer-internship-program-apac/45831/90599500992": {
     "company": "BlackRock",
@@ -559,6 +534,11 @@
     "first_seen": "2026-10-23",
     "title": "Analog and Mixed Signal Internship (16-Month Co-op)"
   },
+  "https://careers.synopsys.com/job/marlborough/summer-2027-r-and-d-intern-zebu-emulation/44408/104161946752": {
+    "company": "Synopsys",
+    "first_seen": "2026-12-04",
+    "title": "Summer 2027: R&D Intern - Zebu Emulation"
+  },
   "https://careers.synopsys.com/job/mississauga/summer-2027-electronics-engineering-internship-16-month-co-op/44408/103833808160": {
     "company": "Synopsys",
     "first_seen": "2026-11-26",
@@ -639,11 +619,6 @@
     "first_seen": "2026-10-29",
     "title": "Analog Design Intern"
   },
-  "https://careers.synopsys.com/job/yerevan/asic-physical-design-intern/44408/102166693184": {
-    "company": "Synopsys",
-    "first_seen": "2026-10-19",
-    "title": "ASIC Physical Design Intern"
-  },
   "https://careers.synopsys.com/job/yerevan/engineering-automation-intern/44408/102338082288": {
     "company": "Synopsys",
     "first_seen": "2026-10-29",
@@ -699,11 +674,6 @@
     "first_seen": "2026-10-29",
     "title": "Noise & Vibration Internship"
   },
-  "https://jobs.apple.com/en-us/details/200687171": {
-    "company": "Apple",
-    "first_seen": "2026-10-19",
-    "title": "Information Security Internship"
-  },
   "https://jobs.apple.com/en-us/details/200687864": {
     "company": "Apple",
     "first_seen": "2026-10-24",
@@ -713,11 +683,6 @@
     "company": "Apple",
     "first_seen": "2026-11-09",
     "title": "Global Navigation Satellite System Evaluation & Field Test Intern - Shanghai"
-  },
-  "https://jobs.apple.com/en-us/details/200688443": {
-    "company": "Apple",
-    "first_seen": "2026-10-19",
-    "title": "Manufacturing Quality Engineer Intern"
   },
   "https://jobs.apple.com/en-us/details/200688447": {
     "company": "Apple",
@@ -739,26 +704,6 @@
     "first_seen": "2026-10-29",
     "title": "Subject Matter Expert - Data Science, Intern"
   },
-  "https://jobs.apple.com/en-us/details/200689711": {
-    "company": "Apple",
-    "first_seen": "2026-10-19",
-    "title": "Internship - Software Engineering - AI-Assisted Baseband Debugging Evaluation, WTE"
-  },
-  "https://jobs.apple.com/en-us/details/200689729": {
-    "company": "Apple",
-    "first_seen": "2026-10-19",
-    "title": "Internship - Software Engineering - On-Demand Agent Provisioning in Cellular Test"
-  },
-  "https://jobs.apple.com/en-us/details/200690039": {
-    "company": "Apple",
-    "first_seen": "2026-10-19",
-    "title": "Engineering Program Manager Intern - Shanghai"
-  },
-  "https://jobs.apple.com/en-us/details/200690041": {
-    "company": "Apple",
-    "first_seen": "2026-10-19",
-    "title": "Hardware Technology Intern, Singapore"
-  },
   "https://jobs.apple.com/en-us/details/200690042": {
     "company": "Apple",
     "first_seen": "2026-11-03",
@@ -769,11 +714,6 @@
     "first_seen": "2026-10-22",
     "title": "Software Engineer Intern, iCloud Platform "
   },
-  "https://jobs.apple.com/en-us/details/200690074": {
-    "company": "Apple",
-    "first_seen": "2026-10-19",
-    "title": "Global Supply Management Intern"
-  },
   "https://jobs.apple.com/en-us/details/200690076": {
     "company": "Apple",
     "first_seen": "2026-10-20",
@@ -783,16 +723,6 @@
     "company": "Apple",
     "first_seen": "2026-10-21",
     "title": "MDS TPM Intern - Data"
-  },
-  "https://jobs.apple.com/en-us/details/200690119": {
-    "company": "Apple",
-    "first_seen": "2026-10-19",
-    "title": "Aeon Modeling Software Intern"
-  },
-  "https://jobs.apple.com/en-us/details/200690121": {
-    "company": "Apple",
-    "first_seen": "2026-10-19",
-    "title": "Human-Centric Modeling Internship"
   },
   "https://jobs.apple.com/en-us/details/200690125": {
     "company": "Apple",
@@ -1134,6 +1064,11 @@
     "first_seen": "2026-12-03",
     "title": "Intern - Adaptive Modeling Speech"
   },
+  "https://jobs.apple.com/en-us/details/200697663": {
+    "company": "Apple",
+    "first_seen": "2026-12-04",
+    "title": "2027 Apple Internship - Information Systems and Technology (Security)"
+  },
   "https://jobs.boeing.com/job/bristol/finance-intern-12-months-placement/185/100464594192": {
     "company": "Boeing",
     "first_seen": "2026-10-31",
@@ -1209,20 +1144,10 @@
     "first_seen": "2026-10-29",
     "title": "Boeing - Wichita Summer 2027 Internship Program (Paid) - Manufacturing Engineering"
   },
-  "https://jobs.boeing.com/job/wichita/boeing-wichita-summer-2027-internship-program-paid-supplier-quality-assurance-and-compliance/185/100378295168": {
-    "company": "Boeing",
-    "first_seen": "2026-09-09",
-    "title": "Boeing - Wichita Summer 2027 Internship Program (Paid) - Supplier Quality Assurance & Compliance"
-  },
   "https://jobs.citi.com/job/amsterdam/banking-commercial-banking-summer-analyst-amsterdam-the-netherlands-2027/287/102161080560": {
     "company": "Citibank",
     "first_seen": "2026-10-19",
     "title": "Banking, Commercial Banking, Summer Analyst, Amsterdam - The Netherlands 2027"
-  },
-  "https://jobs.citi.com/job/amsterdam/banking-corporate-banking-summer-analyst-amsterdam-the-netherlands-2027/287/102161056000": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Banking, Corporate Banking, Summer Analyst, Amsterdam - The Netherlands, 2027"
   },
   "https://jobs.citi.com/job/belfast/chief-operating-office-summer-analyst-uk-belfast-2027/287/102161063664": {
     "company": "Citibank",
@@ -1234,30 +1159,10 @@
     "first_seen": "2026-11-09",
     "title": "Human Resources - Summer Analyst, United Kingdom - Belfast, 2027"
   },
-  "https://jobs.citi.com/job/beverly-hills/wealth-summer-analyst-los-angeles-usa-2027/287/102161053984": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Wealth \u2013 Summer Analyst, Los Angeles\u2013 USA, 2027"
-  },
-  "https://jobs.citi.com/job/bogota/banking-corporate-baking-internship-bogota-colombia-2027/287/102161053584": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Banking \u2013 Corporate Baking, Internship, Bogot\u00e1 \u2013 Colombia, 2027"
-  },
-  "https://jobs.citi.com/job/bogota/markets-sales-and-trading-internship-bogota-colombia-2027/287/102161057232": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Markets \u2013 Sales and Trading, Internship, Bogot\u00e1 \u2013 Colombia, 2027"
-  },
   "https://jobs.citi.com/job/bogota/markets-sales-and-trading-internship-bogota-colombia-2027/287/102267233536": {
     "company": "Citibank",
     "first_seen": "2026-10-22",
     "title": "Markets \u2013 Sales and Trading, Internship, Bogot\u00e1 \u2013 Colombia, 2027"
-  },
-  "https://jobs.citi.com/job/bogota/services-internship-bogota-colombia-2027/287/102161057248": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Services \u2013 Internship, Bogot\u00e1 \u2013 Colombia, 2027"
   },
   "https://jobs.citi.com/job/budapest/markets-controller-internship/287/103780645280": {
     "company": "Citibank",
@@ -1279,21 +1184,6 @@
     "first_seen": "2026-11-05",
     "title": "Functions - Finance, Summer Associate, Charlotte - USA, 2027"
   },
-  "https://jobs.citi.com/job/chiyoda/corporate-banking-summer-internship-program-tokyo-japan-2027/287/102161044016": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Corporate Banking - Summer Internship Program, Tokyo - Japan, 2027"
-  },
-  "https://jobs.citi.com/job/chiyoda/investment-banking-summer-internship-program-tokyo-japan-2027/287/102161044000": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Investment Banking - Summer Internship Program, Tokyo - Japan, 2027"
-  },
-  "https://jobs.citi.com/job/chiyoda/markets-summer-internship-program-boston-career-forum-in-2026-tokyo-japan-2027/287/102161042144": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Markets - Summer Internship Program, Boston Career Forum in 2026, Tokyo - Japan, 2027"
-  },
   "https://jobs.citi.com/job/city-of-taguig/technology-cyber-security-summer-analyst-internship-philippines-2027/287/102161068608": {
     "company": "Citibank",
     "first_seen": "2026-10-19",
@@ -1303,11 +1193,6 @@
     "company": "Citibank",
     "first_seen": "2026-10-19",
     "title": "Technology - Infrastructure, Summer Analyst (Internship), Philippines, 2027"
-  },
-  "https://jobs.citi.com/job/dallas/wealth-summer-analyst-dallas-usa-2027/287/102161053936": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Wealth \u2013 Summer Analyst, Dallas \u2013 USA, 2027"
   },
   "https://jobs.citi.com/job/dubai/corporate-banking-summer-intern-analyst-dubai-uae-uae-nationals-preferred/287/103370639504": {
     "company": "Citibank",
@@ -1319,11 +1204,6 @@
     "first_seen": "2026-10-22",
     "title": "Banking, Corporate Banking, Summer Analyst, Dublin - Ireland, 2027"
   },
-  "https://jobs.citi.com/job/dublin/services-full-time-analyst-ireland-dublin-2027-2026-summer-intern-converts-only/287/102161055120": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Services - Full-Time Analyst, Ireland - Dublin, 2027 (2026 Summer Intern Converts Only)"
-  },
   "https://jobs.citi.com/job/frankfurt-am-main/banking-commercial-banking-summer-analyst-frankfurt-germany-2027/287/102161052496": {
     "company": "Citibank",
     "first_seen": "2026-10-19",
@@ -1334,20 +1214,10 @@
     "first_seen": "2026-10-19",
     "title": "Banking, Corporate Banking, Placement Analyst Internship, Frankfurt - Germany 2027"
   },
-  "https://jobs.citi.com/job/frankfurt-am-main/banking-debt-capital-markets-placement-analyst-internship-frankfurt-germany-2027/287/102161080288": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Banking, Debt Capital Markets, Placement Analyst Internship, Frankfurt - Germany 2027"
-  },
   "https://jobs.citi.com/job/getzville/functions-finance-summer-associate-buffalo-usa-2027/287/102910130192": {
     "company": "Citibank",
     "first_seen": "2026-11-05",
     "title": "Functions - Finance, Summer Associate, Buffalo - USA, 2027"
-  },
-  "https://jobs.citi.com/job/hong-kong/services-summer-analyst-hong-kong-2027/287/102161042688": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Services - Summer Analyst, Hong Kong, 2027"
   },
   "https://jobs.citi.com/job/hong-kong/wealth-citigold-summer-analyst-hong-kong-2027/287/102161047888": {
     "company": "Citibank",
@@ -1358,16 +1228,6 @@
     "company": "Citibank",
     "first_seen": "2026-10-19",
     "title": "Wealth - Private Bank, Summer Analyst, Hong Kong, 2027"
-  },
-  "https://jobs.citi.com/job/houston/banking-commercial-banking-natural-resources-and-energy-summer-analyst-houston-us-2027/287/102161038832": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Banking - Commercial Banking - Natural Resources & Energy,  Summer Analyst, Houston - US, 2027"
-  },
-  "https://jobs.citi.com/job/houston/banking-corporate-banking-summer-analyst-houston-us-2027/287/102161080864": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Banking - Corporate Banking, Summer Analyst, Houston - US, 2027"
   },
   "https://jobs.citi.com/job/irving/functions-internal-audit-summer-analyst-dallas-usa-2027/287/102161039088": {
     "company": "Citibank",
@@ -1414,11 +1274,6 @@
     "first_seen": "2026-10-30",
     "title": "Banking, Corporate Banking, Summer Analyst, London \u2013 United Kingdom, 2027"
   },
-  "https://jobs.citi.com/job/london/banking-investment-banking-cee-greece-and-cyprus-summer-analyst-london-united-kingdom-2027/287/102161068368": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Banking, Investment Banking, CEE, Greece & Cyprus, Summer Analyst, London, United Kingdom 2027"
-  },
   "https://jobs.citi.com/job/london/banking-investment-banking-financial-institution-group-fig-summer-analyst-london-united-kingdom-2027/287/102161060416": {
     "company": "Citibank",
     "first_seen": "2026-10-19",
@@ -1449,16 +1304,6 @@
     "first_seen": "2026-10-21",
     "title": "Functions - Internal Audit, Summer Analyst - London, 2027"
   },
-  "https://jobs.citi.com/job/london/markets-sales-and-trading-summer-analyst-london-united-kingdom-2027/287/102161046400": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Markets \u2013 Sales and Trading, Summer Analyst, London \u2013 United Kingdom, 2027"
-  },
-  "https://jobs.citi.com/job/london/services-full-time-analyst-uk-london-2027-2026-summer-intern-converts-only/287/102161054944": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Services - Full-Time Analyst, UK - London, 2027 (2026 Summer Intern Converts Only)"
-  },
   "https://jobs.citi.com/job/london/technology-application-development-full-time-analyst-united-kingdom-london-2027-2026-summer-intern-/287/103067104144": {
     "company": "Citibank",
     "first_seen": "2026-11-09",
@@ -1469,25 +1314,10 @@
     "first_seen": "2026-11-09",
     "title": "Technology - Application Development, Summer Analyst, United Kingdom - London, 2027"
   },
-  "https://jobs.citi.com/job/miami/wealth-latam-summer-analyst-miami-usa-2027/287/102161053952": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Wealth - LATAM, Summer Analyst, Miami - USA, 2027"
-  },
-  "https://jobs.citi.com/job/miami/wealth-summer-analyst-miami-usa-2027/287/102161054080": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Wealth \u2013 Summer Analyst, Miami\u2013 USA, 2027"
-  },
   "https://jobs.citi.com/job/milano/banking-commercial-banking-summer-analyst-milan-italy-2027/287/102161052288": {
     "company": "Citibank",
     "first_seen": "2026-10-19",
     "title": "Banking, Commercial Banking, Summer Analyst, Milan - Italy 2027"
-  },
-  "https://jobs.citi.com/job/milano/banking-investment-banking-placement-analyst-internship-milan-italy-2027/287/102161080256": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Banking, Investment Banking, Placement Analyst Internship, Milan - Italy 2027"
   },
   "https://jobs.citi.com/job/mississauga/functions-internal-audit-summer-analyst-mississauga-on-2027/287/93639707120": {
     "company": "Citibank",
@@ -1554,51 +1384,6 @@
     "first_seen": "2026-11-20",
     "title": "U.S. Consumer Cards Summer Analyst, New York - USA 2027"
   },
-  "https://jobs.citi.com/job/new-york/wealth-latam-summer-analyst-new-york-usa-2027/287/102161053664": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Wealth - LATAM, Summer Analyst, New York - USA, 2027"
-  },
-  "https://jobs.citi.com/job/new-york/wealth-summer-analyst-new-york-usa-2027/287/102161053776": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Wealth \u2013 Summer Analyst, New York \u2013 USA, 2027"
-  },
-  "https://jobs.citi.com/job/paris/banking-corporate-banking-financial-institutions-group-fig-placement-analyst-internship-paris-franc/287/102161080304": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Banking, Corporate Banking, Financial Institutions Group (FIG), Placement Analyst Internship, Paris - France 2027"
-  },
-  "https://jobs.citi.com/job/paris/banking-corporate-banking-placement-analyst-internship-paris-france-2027/287/102161080208": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Banking, Corporate Banking, Placement Analyst Internship, Paris - France 2027"
-  },
-  "https://jobs.citi.com/job/paris/banking-corporate-banking-relationship-analyst-placement-analyst-internship-paris-france-2027/287/102161080272": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Banking, Corporate Banking, Relationship Analyst, Placement Analyst Internship, Paris - France 2027"
-  },
-  "https://jobs.citi.com/job/paris/banking-financing-debt-capital-markets-placement-analyst-internship-paris-france-2027/287/102161080224": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Banking, Financing, Debt Capital Markets, Placement Analyst Internship, Paris - France 2027"
-  },
-  "https://jobs.citi.com/job/paris/banking-financing-equity-capital-markets-placement-analyst-internship-paris-france-2027/287/102161079184": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Banking, Financing, Equity Capital Markets, Placement Analyst Internship, Paris - France 2027"
-  },
-  "https://jobs.citi.com/job/paris/banking-investment-banking-financial-institution-group-placement-analyst-internship-paris-france-20/287/102161080192": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Banking, Investment Banking, Financial Institution Group, Placement Analyst Internship, Paris - France 2027"
-  },
-  "https://jobs.citi.com/job/paris/markets-sales-and-trading-off-cycle-internship-paris-france-2027/287/102161050912": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Markets \u2013 Sales and Trading, Off-Cycle Internship, Paris \u2013 France, 2027"
-  },
   "https://jobs.citi.com/job/san-francisco/banking-commercial-banking-summer-analyst-san-francisco-us-2027/287/89631582096": {
     "company": "Citibank",
     "first_seen": "2026-11-19",
@@ -1614,20 +1399,10 @@
     "first_seen": "2026-11-17",
     "title": "Banking \u2013 Commercial Banking, Internship, S\u00e3o Paulo \u2013 Brazil, 2027"
   },
-  "https://jobs.citi.com/job/sao-paulo/banking-corporate-banking-internship-sao-paulo-brazil-2027/287/102161066512": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Banking \u2013 Corporate Banking, Internship, S\u00e3o Paulo \u2013 Brazil, 2027"
-  },
   "https://jobs.citi.com/job/sao-paulo/banking-corporate-banking-internship-sao-paulo-brazil-2027/287/103161184400": {
     "company": "Citibank",
     "first_seen": "2026-11-11",
     "title": "Banking \u2013 Corporate Banking, Internship, S\u00e3o Paulo \u2013 Brazil, 2027"
-  },
-  "https://jobs.citi.com/job/sao-paulo/banking-debt-capital-markets-internship-sao-paulo-brazil-2027/287/102161068112": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Banking \u2013 Debt Capital Markets, Internship, S\u00e3o Paulo \u2013 Brazil, 2027"
   },
   "https://jobs.citi.com/job/sao-paulo/banking-infrastructure-finance-internship-sao-paulo-brazil-2027/287/102161067888": {
     "company": "Citibank",
@@ -1638,16 +1413,6 @@
     "company": "Citibank",
     "first_seen": "2026-10-21",
     "title": "Banking \u2013 Investment Banking, Internship, S\u00e3o Paulo \u2013 Brazil, 2027"
-  },
-  "https://jobs.citi.com/job/sao-paulo/markets-sales-and-trading-internship-sao-paulo-brazil-2027/287/102161065136": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Markets \u2013 Sales and Trading, Internship, S\u00e3o Paulo - Brazil, 2027"
-  },
-  "https://jobs.citi.com/job/sao-paulo/markets-sales-and-trading-internship-sao-paulo-brazil-2027/287/102161065264": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Markets \u2013 Sales and Trading, Internship, S\u00e3o Paulo - Brazil, 2027"
   },
   "https://jobs.citi.com/job/sao-paulo/services-treasury-and-trade-solutions-internship-sao-paulo-brazil-2027/287/102860944544": {
     "company": "Citibank",
@@ -1674,40 +1439,10 @@
     "first_seen": "2026-11-09",
     "title": "Technology - Application Development, Summer Analyst, Bahrain 2027"
   },
-  "https://jobs.citi.com/job/seoul/banking-commercial-banking-summer-analyst-korea-republic-of-apac-2027/287/102161048256": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Banking - Commercial Banking, Summer Analyst, Korea, Republic of \u2013 APAC, 2027"
-  },
-  "https://jobs.citi.com/job/seoul/banking-investment-banking-summer-analyst-korea-republic-of-apac-2027/287/102161049024": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Banking - Investment Banking, Summer Analyst, Korea, Republic of \u2013 APAC, 2027"
-  },
-  "https://jobs.citi.com/job/shanghai/banking-commercial-banking-summer-analyst-china-apac-2027/287/102161044512": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Banking - Commercial Banking, Summer Analyst, China \u2013 APAC, 2027"
-  },
-  "https://jobs.citi.com/job/shanghai/banking-corporate-banking-summer-analyst-china-apac-2027/287/102161044448": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Banking - Corporate Banking, Summer Analyst, China \u2013 APAC, 2027"
-  },
-  "https://jobs.citi.com/job/shanghai/services-summer-analyst-china-2027/287/102161042768": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Services - Summer Analyst, China, 2027"
-  },
   "https://jobs.citi.com/job/singapore/banking-commercial-banking-summer-analyst-singapore-apac-2027/287/102161045408": {
     "company": "Citibank",
     "first_seen": "2026-10-19",
     "title": "Banking - Commercial Banking, Summer Analyst, Singapore \u2013 APAC, 2027"
-  },
-  "https://jobs.citi.com/job/singapore/services-summer-analyst-singapore-2027/287/102161042656": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Services - Summer Analyst, Singapore, 2027"
   },
   "https://jobs.citi.com/job/singapore/technology-application-development-summer-analyst-singapore-2027/287/102841893216": {
     "company": "Citibank",
@@ -1729,26 +1464,6 @@
     "first_seen": "2026-10-19",
     "title": "Banking, Commercial Banking, Summer Analyst, Stockholm - Sweden 2027"
   },
-  "https://jobs.citi.com/job/sydney/2027-australia-coop-placement/287/102165113872": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "2027 Australia Coop Placement"
-  },
-  "https://jobs.citi.com/job/taipei/banking-commercial-banking-summer-analyst-taiwan-apac-2027/287/102161045632": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Banking - Commercial Banking, Summer Analyst, Taiwan \u2013 APAC, 2027"
-  },
-  "https://jobs.citi.com/job/taipei/banking-corporate-banking-summer-analyst-taiwan-apac-2027/287/102161045600": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Banking - Corporate Banking, Summer Analyst, Taiwan \u2013 APAC, 2027"
-  },
-  "https://jobs.citi.com/job/taipei/banking-investment-banking-summer-analyst-taiwan-apac-2027/287/102161045616": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Banking - Investment Banking, Summer Analyst, Taiwan \u2013 APAC, 2027"
-  },
   "https://jobs.citi.com/job/tampa/functions-finance-summer-associate-tampa-usa-2027/287/102161060320": {
     "company": "Citibank",
     "first_seen": "2026-10-19",
@@ -1758,11 +1473,6 @@
     "company": "Citibank",
     "first_seen": "2026-10-27",
     "title": "Functions - Human Resources, Summer Analyst, Tampa - USA, 2027"
-  },
-  "https://jobs.citi.com/job/tampa/functions-internal-audit-summer-analyst-tampa-usa-2027/287/102161039104": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Functions - Internal Audit, Summer Analyst, Tampa - USA, 2027"
   },
   "https://jobs.citi.com/job/tampa/technology-application-development-summer-analyst-tampa-usa-2027/287/102340905296": {
     "company": "Citibank",
@@ -1784,30 +1494,10 @@
     "first_seen": "2026-10-19",
     "title": "Internal Audit - Summer Analyst, Warsaw, 2027"
   },
-  "https://jobs.citi.com/job/warsaw/risk-full-time-analyst-warsaw-2027-applicable-for-2026-citi-summer-interns-only/287/102161054848": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Risk - Full-Time Analyst, Warsaw, 2027 - (Applicable for 2026 Citi Summer interns only)"
-  },
-  "https://jobs.citi.com/job/warsaw/risk-summer-analyst-warsaw-2027/287/102161054928": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Risk - Summer Analyst, Warsaw, 2027"
-  },
   "https://jobs.citi.com/job/warsaw/technology-application-development-summer-analyst-warsaw-2027/287/103737493264": {
     "company": "Citibank",
     "first_seen": "2026-11-24",
     "title": "Technology - Application Development, Summer Analyst, Warsaw 2027"
-  },
-  "https://jobs.citi.com/job/warsaw/technology-cyber-security-summer-analyst-warsaw-2027/287/102161061248": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Technology - Cyber Security, Summer Analyst, Warsaw 2027"
-  },
-  "https://jobs.citi.com/job/warsaw/technology-infrastructure-summer-analyst-warsaw-2027/287/102161061808": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Technology - Infrastructure, Summer Analyst, Warsaw 2027"
   },
   "https://jobs.citizensbank.com/job/houston/2027-commercial-summer-intern-houston-tx/288/100363712496": {
     "company": "Citizens Financial Group",
@@ -2009,11 +1699,6 @@
     "first_seen": "2026-10-15",
     "title": "Summer 2027: MBA Marketing Intern, Out-Market Investment Diagnostic (NTTF)"
   },
-  "https://jobs.intuit.com/job/mountain-view/summer-2027-mba-pricing-and-monetization-strategy-intern/27595/101313096048": {
-    "company": "Intuit",
-    "first_seen": "2026-09-29",
-    "title": "Summer 2027: MBA Pricing & Monetization Strategy Intern"
-  },
   "https://jobs.intuit.com/job/mountain-view/summer-2027-mba-product-marketing-intern-fintech-lending/27595/101313096000": {
     "company": "Intuit",
     "first_seen": "2026-10-01",
@@ -2144,11 +1829,6 @@
     "first_seen": "2026-10-25",
     "title": "Winter 2027: Software Developer Co-op, Front End (8 months)"
   },
-  "https://jobs.lever.co/arcteryx.com": {
-    "company": "Arc'teryx",
-    "first_seen": "2026-10-19",
-    "title": "page mentions it: \u201c\u2026ver, BC Apply Guest Services Representative - Seasonal Contract Until March 31, 2027 Hybrid \u2014 FT Temp/Seasonal Vancouver, BC Apply Manager, Guest Services - Korea\u2026\u201d"
-  },
   "https://jobs.lever.co/belvederetrading": {
     "company": "Belvedere Trading",
     "first_seen": "2026-10-22",
@@ -2183,16 +1863,6 @@
     "company": "Arista Networks",
     "first_seen": "2026-11-12",
     "title": "Internal Auditor Intern"
-  },
-  "https://jobs.smartrecruiters.com/servicenow/744000155345689": {
-    "company": "ServiceNow",
-    "first_seen": "2026-10-13",
-    "title": "AI Engineering - Software Engineer Internships - Summer 2027 (Masters)"
-  },
-  "https://jobs.smartrecruiters.com/servicenow/744000155345889": {
-    "company": "ServiceNow",
-    "first_seen": "2026-10-13",
-    "title": "AI Engineering - Assoc Software Engineer Internships - Summer 2027 (Bachelors)"
   },
   "https://jobs.smartrecruiters.com/servicenow/744000157771269": {
     "company": "ServiceNow",
@@ -2349,11 +2019,6 @@
     "first_seen": "2026-10-08",
     "title": "VFX Artist Intern"
   },
-  "https://jobs.smartrecruiters.com/ubisoft2/744000156360539": {
-    "company": "Ubisoft",
-    "first_seen": "2026-10-19",
-    "title": "Growth Marketing Assistant \u2013 Internship (6-month) January 2027 (W/M/NB)"
-  },
   "https://jobs.smartrecruiters.com/ubisoft2/744000157499729": {
     "company": "Ubisoft",
     "first_seen": "2026-10-23",
@@ -2458,16 +2123,6 @@
     "company": "Western Digital",
     "first_seen": "2026-09-28",
     "title": "Winter 2027 Intern/Co-op Development Engineer "
-  },
-  "https://jobs.smartrecruiters.com/westerndigital/744000156226285": {
-    "company": "Western Digital",
-    "first_seen": "2026-10-19",
-    "title": "Intern - Data Analytics"
-  },
-  "https://jobs.smartrecruiters.com/westerndigital/744000156226349": {
-    "company": "Western Digital",
-    "first_seen": "2026-10-19",
-    "title": "Intern - Manufacturing Engineer"
   },
   "https://jobs.smartrecruiters.com/westerndigital/744000157066549": {
     "company": "Western Digital",
@@ -2579,20 +2234,20 @@
     "first_seen": "2026-12-03",
     "title": "Internship - Test Equipment Engineering"
   },
-  "https://jobs.smartrecruiters.com/wise/744000156265544": {
-    "company": "Wise",
-    "first_seen": "2026-10-19",
-    "title": "Data Science Intern"
+  "https://jobs.smartrecruiters.com/westerndigital/744000165094193": {
+    "company": "Western Digital",
+    "first_seen": "2026-12-04",
+    "title": "Summer 2027 Intern- Material Scientist / Thin Film Processes Engineer"
   },
-  "https://jobs.smartrecruiters.com/wise/744000156266767": {
-    "company": "Wise",
-    "first_seen": "2026-10-19",
-    "title": "Software Engineering Intern"
+  "https://jobs.smartrecruiters.com/westerndigital/744000165115080": {
+    "company": "Western Digital",
+    "first_seen": "2026-12-04",
+    "title": "Summer 2027 Intern - Electroplating & Thin-Film Materials (HAMR)"
   },
-  "https://jobs.smartrecruiters.com/wise/744000156355109": {
-    "company": "Wise",
-    "first_seen": "2026-10-19",
-    "title": "Analytics Intern"
+  "https://jobs.smartrecruiters.com/westerndigital/744000165141479": {
+    "company": "Western Digital",
+    "first_seen": "2026-12-04",
+    "title": "Summer 2027 Intern - Global Supply Chain & Procurement"
   },
   "https://jobs.smartrecruiters.com/wise/744000157817979": {
     "company": "Wise",
@@ -2834,11 +2489,6 @@
     "first_seen": "2026-11-24",
     "title": "Banking Off Cycle Internship Programme 2027 Paris"
   },
-  "https://search.jobs.barclays/job/paris/quantitative-analytics-associate-off-cycle-internship-programme-2027-paris/13015/100305156992": {
-    "company": "Barclays",
-    "first_seen": "2026-09-07",
-    "title": "Quantitative Analytics Associate Off Cycle Internship Programme 2027 Paris"
-  },
   "https://search.jobs.barclays/job/saint-helier/private-bank-and-wealth-management-summer-internship-programme-2027-jersey/13015/102281366176": {
     "company": "Barclays",
     "first_seen": "2026-10-22",
@@ -3053,11 +2703,6 @@
     "company": "Amazon",
     "first_seen": "2026-08-06",
     "title": "Area Maintenance Manager Intern - Summer 2027 (Nationwide)"
-  },
-  "https://www.amazon.jobs/en/jobs/10499683/2027-account-manager-intern": {
-    "company": "Amazon",
-    "first_seen": "2026-08-12",
-    "title": "2027 Account Manager Intern"
   },
   "https://www.amazon.jobs/en/jobs/10500718/operations-logistics-internship-amazon-logistics": {
     "company": "Amazon",
@@ -5234,6 +4879,31 @@
     "first_seen": "2026-12-03",
     "title": "Operations Human Resources Partner Intern (6 Months) - 2027"
   },
+  "https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern": {
+    "company": "Amazon",
+    "first_seen": "2026-12-04",
+    "title": "Software Engineering Intern"
+  },
+  "https://www.amazon.jobs/en/jobs/10619929/data-engineer-intern": {
+    "company": "Amazon",
+    "first_seen": "2026-12-04",
+    "title": "Data Engineer Intern"
+  },
+  "https://www.amazon.jobs/en/jobs/10620015/ux-researcher-intern": {
+    "company": "Amazon",
+    "first_seen": "2026-12-04",
+    "title": "UX Researcher Intern"
+  },
+  "https://www.amazon.jobs/en/jobs/10620592/robotics-system-admin-engineer-intern-2027": {
+    "company": "Amazon",
+    "first_seen": "2026-12-04",
+    "title": "Robotics - System Admin Engineer Intern 2027"
+  },
+  "https://www.amazon.jobs/en/jobs/10620781/retail-vendor-manager-intern-esp": {
+    "company": "Amazon",
+    "first_seen": "2026-12-04",
+    "title": "Retail Vendor Manager Intern ESP"
+  },
   "https://www.amazon.jobs/en/jobs/3139827/software-development-engineer-internship-vaga-para-mulheres-ies-latech": {
     "company": "Amazon",
     "first_seen": "2026-08-14",
@@ -5288,6 +4958,11 @@
     "company": "AT&T",
     "first_seen": "2026-11-13",
     "title": "LegalEdge Intern"
+  },
+  "https://www.att.jobs/job/dallas/transformation-supply-chain-leadership-program-internship/117/100122200416": {
+    "company": "AT&T",
+    "first_seen": "2026-12-04",
+    "title": "Transformation Supply Chain Leadership Program Internship"
   },
   "https://www.att.jobs/job/middletown/cybersecurity-internship/117/104009113552": {
     "company": "AT&T",
@@ -5769,11 +5444,6 @@
     "first_seen": "2026-11-05",
     "title": "2027 Retail Investor Services Intern"
   },
-  "https://www.schwabjobs.com/job/indianapolis/2027-financial-service-and-support-intern-indianapolis/33727/100027798928": {
-    "company": "Charles Schwab",
-    "first_seen": "2026-10-19",
-    "title": "2027 Financial Service & Support Intern - Indianapolis"
-  },
   "https://www.schwabjobs.com/job/lone-tree/2027-financial-service-and-support-intern-denver/33727/100027798960": {
     "company": "Charles Schwab",
     "first_seen": "2026-10-27",
@@ -5794,16 +5464,6 @@
     "first_seen": "2026-11-10",
     "title": "2027 Charles Schwab Workplace Services Internship - Omaha 1"
   },
-  "https://www.schwabjobs.com/job/omaha/2027-financial-service-and-support-intern-omaha/33727/100034999040": {
-    "company": "Charles Schwab",
-    "first_seen": "2026-10-19",
-    "title": "2027 Financial Service & Support Intern - Omaha"
-  },
-  "https://www.schwabjobs.com/job/omaha/wealth-management-internship-las-vegas-cfp-event-attendees/33727/102162819232": {
-    "company": "Charles Schwab",
-    "first_seen": "2026-10-19",
-    "title": "Wealth Management Internship - Las Vegas CFP Event Attendees"
-  },
   "https://www.schwabjobs.com/job/southlake/2027-model-risk-software-engineering-intern-southlake-only/33727/101137965680": {
     "company": "Charles Schwab",
     "first_seen": "2026-10-26",
@@ -5823,6 +5483,11 @@
     "company": "Charles Schwab",
     "first_seen": "2026-11-04",
     "title": "2027 RIA Intern"
+  },
+  "https://www.schwabjobs.com/job/westlake/2027-third-party-platform-intern-graduate-degree-only/33727/104134416000": {
+    "company": "Charles Schwab",
+    "first_seen": "2026-12-04",
+    "title": "2027 Third Party Platform Intern (Graduate Degree Only)"
   },
   "https://www.sealeassociates.com/careers": {
     "company": "Seale & Associates",
