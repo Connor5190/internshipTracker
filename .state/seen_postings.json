@@ -369,6 +369,11 @@
     "first_seen": "2026-09-21",
     "title": "2027 Off-cycle Internship Program - EMEA"
   },
+  "https://careers.blackrock.com/job/london/2027-quantitative-masters-internship-programme-investments-quantitative-investing-london/45831/100661849296": {
+    "company": "BlackRock",
+    "first_seen": "2026-12-05",
+    "title": "2027 Quantitative Masters Internship Programme - Investments - Quantitative Investing - London"
+  },
   "https://careers.blackrock.com/job/london/2027-summer-internship-program-emea/45831/97150826672": {
     "company": "BlackRock",
     "first_seen": "2026-09-21",
@@ -714,11 +719,6 @@
     "first_seen": "2026-10-22",
     "title": "Software Engineer Intern, iCloud Platform "
   },
-  "https://jobs.apple.com/en-us/details/200690076": {
-    "company": "Apple",
-    "first_seen": "2026-10-20",
-    "title": "GCR Intern, Client Partner - Apple Ads, Leisure"
-  },
   "https://jobs.apple.com/en-us/details/200690108": {
     "company": "Apple",
     "first_seen": "2026-10-21",
@@ -729,25 +729,10 @@
     "first_seen": "2026-10-21",
     "title": "Internship - Machine Learning Research - Speech-to-Speech Translation"
   },
-  "https://jobs.apple.com/en-us/details/200690139": {
-    "company": "Apple",
-    "first_seen": "2026-10-20",
-    "title": "Internship - Software Engineering"
-  },
   "https://jobs.apple.com/en-us/details/200690330": {
     "company": "Apple",
     "first_seen": "2026-11-01",
     "title": "Module NPI OPM Intern"
-  },
-  "https://jobs.apple.com/en-us/details/200690377": {
-    "company": "Apple",
-    "first_seen": "2026-10-20",
-    "title": "Research Scientist Intern \u2013 Human-Centric Generative AI"
-  },
-  "https://jobs.apple.com/en-us/details/200690378": {
-    "company": "Apple",
-    "first_seen": "2026-10-20",
-    "title": "Cellular Baseband Design Verification Intern"
   },
   "https://jobs.apple.com/en-us/details/200690664": {
     "company": "Apple",
@@ -1824,11 +1809,6 @@
     "first_seen": "2026-11-13",
     "title": "Winter 2027: Product Design Co-op, Intuit Design System (8 months)"
   },
-  "https://jobs.intuit.com/job/toronto/winter-2027-software-developer-co-op-8-months/27595/102211454080": {
-    "company": "Intuit",
-    "first_seen": "2026-10-20",
-    "title": "Winter 2027: Software Developer Co-op (8 months)"
-  },
   "https://jobs.intuit.com/job/toronto/winter-2027-software-developer-co-op-front-end-8-months/27595/102435217392": {
     "company": "Intuit",
     "first_seen": "2026-10-25",
@@ -2733,6 +2713,11 @@
     "company": "Amazon",
     "first_seen": "2026-08-17",
     "title": "Injury Prevention Specialist Intern"
+  },
+  "https://www.amazon.jobs/en/jobs/10503558/class-of-2028-2029-internship-software-development-engineer-amazon-international-stores": {
+    "company": "Amazon",
+    "first_seen": "2026-12-05",
+    "title": "\u3010Class of 2028 & 2029 | Internship\u3011Software Development Engineer, Amazon International Stores"
   },
   "https://www.amazon.jobs/en/jobs/10503563/2028-graduates-non-tech-supply-chain-manager-intern": {
     "company": "Amazon",
@@ -4129,25 +4114,10 @@
     "first_seen": "2026-11-02",
     "title": "Sales Ops Intern"
   },
-  "https://www.amazon.jobs/en/jobs/10583818/data-center-infrastructure-engineer-internship-2027-uae-nationals": {
-    "company": "Amazon",
-    "first_seen": "2026-10-20",
-    "title": "Data Center Infrastructure Engineer Internship 2027 - UAE nationals"
-  },
-  "https://www.amazon.jobs/en/jobs/10584121/hardware-development-engineer-intern-winter-2027": {
-    "company": "Amazon",
-    "first_seen": "2026-10-20",
-    "title": "Hardware Development Engineer Intern , Winter 2027"
-  },
   "https://www.amazon.jobs/en/jobs/10584122/industrial-design-engineer-intern-summer-2027": {
     "company": "Amazon",
     "first_seen": "2026-10-20",
     "title": "Industrial Design Engineer Intern , Summer 2027"
-  },
-  "https://www.amazon.jobs/en/jobs/10584125/procurement-specialist-intern-early-career-2027": {
-    "company": "Amazon",
-    "first_seen": "2026-10-20",
-    "title": "Procurement Specialist Intern, Early Career - 2027"
   },
   "https://www.amazon.jobs/en/jobs/10584126/procurement-specialist-intern-early-career-2027": {
     "company": "Amazon",
@@ -4984,11 +4954,6 @@
     "first_seen": "2026-11-30",
     "title": "Cybersecurity Internship"
   },
-  "https://www.att.jobs/job/dallas/corporate-communications-internship/117/100122200224": {
-    "company": "AT&T",
-    "first_seen": "2026-10-20",
-    "title": "Corporate Communications Internship"
-  },
   "https://www.att.jobs/job/dallas/corporate-development-summer-associate/117/103856417616": {
     "company": "AT&T",
     "first_seen": "2026-11-27",
@@ -5089,25 +5054,10 @@
     "first_seen": "2026-08-17",
     "title": "Software Engineering PhD Intern, 2027"
   },
-  "https://www.google.com/about/careers/applications/jobs/results/107665861736571590-account-executive-business-intern-2027-english": {
-    "company": "Google",
-    "first_seen": "2026-10-20",
-    "title": "Account Executive, Business Intern, 2027 (English)"
-  },
   "https://www.google.com/about/careers/applications/jobs/results/109375266236572358-silicon-engineering-intern-phd-summer-2027": {
     "company": "Google",
     "first_seen": "2026-09-07",
     "title": "Silicon Engineering Intern, PhD, Summer 2027"
-  },
-  "https://www.google.com/about/careers/applications/jobs/results/109976286780105414-software-engineering-phd-intern-summer-2027": {
-    "company": "Google",
-    "first_seen": "2026-09-07",
-    "title": "Software Engineering PhD Intern, Summer 2027"
-  },
-  "https://www.google.com/about/careers/applications/jobs/results/111285665542349510-research-scientist-phd-intern-2027": {
-    "company": "Google",
-    "first_seen": "2026-08-17",
-    "title": "Research Scientist PhD Intern, 2027"
   },
   "https://www.google.com/about/careers/applications/jobs/results/112188710065185478-mba-intern-2027": {
     "company": "Google",
@@ -5133,11 +5083,6 @@
     "company": "Google",
     "first_seen": "2026-10-20",
     "title": "Account Executive, MBA Intern, 2027"
-  },
-  "https://www.google.com/about/careers/applications/jobs/results/122745878459884230-mba-intern-2027": {
-    "company": "Google",
-    "first_seen": "2026-10-15",
-    "title": "MBA Intern, 2027"
   },
   "https://www.google.com/about/careers/applications/jobs/results/127174656267297478-hardware-engineer-intern-optoelectronics-phd-summer-2027": {
     "company": "Google",
@@ -5339,11 +5284,6 @@
     "first_seen": "2026-11-30",
     "title": "Internship Loan Distribution Group - ING Capital Markets & Advisory"
   },
-  "https://www.ing.jobs/en/job/amsterdam/internships-equity-capital-markets/3121/46169989120": {
-    "company": "ING",
-    "first_seen": "2026-10-20",
-    "title": "Internships Equity Capital Markets"
-  },
   "https://www.ing.jobs/en/job/beijing-municipality/intern-finance-beijing/3121/47050048768": {
     "company": "ING",
     "first_seen": "2026-11-19",
@@ -5468,11 +5408,6 @@
     "company": "ING",
     "first_seen": "2026-11-30",
     "title": "Intern, Operational Design, Controls and Resilience"
-  },
-  "https://www.ing.jobs/en/job/singapore/intern-rates-trading/3121/46162965376": {
-    "company": "ING",
-    "first_seen": "2026-10-20",
-    "title": "Intern, Rates Trading"
   },
   "https://www.kkr.com/careers": {
     "company": "KKR",
