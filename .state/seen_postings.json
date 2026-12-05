@@ -1069,6 +1069,11 @@
     "first_seen": "2026-12-04",
     "title": "2027 Apple Internship - Information Systems and Technology (Security)"
   },
+  "https://jobs.apple.com/en-us/details/200697956": {
+    "company": "Apple",
+    "first_seen": "2026-12-04",
+    "title": " Internship -  Machine Learning Research (recurrent models | generative models |  interpretability)"
+  },
   "https://jobs.boeing.com/job/bristol/finance-intern-12-months-placement/185/100464594192": {
     "company": "Boeing",
     "first_seen": "2026-10-31",
@@ -1828,6 +1833,11 @@
     "company": "Intuit",
     "first_seen": "2026-10-25",
     "title": "Winter 2027: Software Developer Co-op, Front End (8 months)"
+  },
+  "https://jobs.jobvite.com/capcomusa": {
+    "company": "Capcom",
+    "first_seen": "2026-12-04",
+    "title": "page mentions it: \u201c\u2026ob listing Job location Data Science & Business Analytics Intern (Summer: 12-Week) Hybrid Remote , San Francisco,\u2026\u201d"
   },
   "https://jobs.lever.co/belvederetrading": {
     "company": "Belvedere Trading",
@@ -3889,11 +3899,6 @@
     "first_seen": "2026-10-08",
     "title": "Data Center Technician - 2027 Internship"
   },
-  "https://www.amazon.jobs/en/jobs/10573570/embedded-firmware-co-op-amazon-robotics-spring-2027": {
-    "company": "Amazon",
-    "first_seen": "2026-10-08",
-    "title": "Embedded Firmware Co-op, Amazon Robotics - Spring 2027"
-  },
   "https://www.amazon.jobs/en/jobs/10574365/2027-program-manager-intern-amazon-operations": {
     "company": "Amazon",
     "first_seen": "2026-10-09",
@@ -4023,11 +4028,6 @@
     "company": "Amazon",
     "first_seen": "2026-10-13",
     "title": "Data Center Engineering Operations Technician - 2027 Internship, DCEO"
-  },
-  "https://www.amazon.jobs/en/jobs/10577099/operations-human-resources-partner-intern-6-months-2027": {
-    "company": "Amazon",
-    "first_seen": "2026-10-13",
-    "title": "Operations Human Resources Partner Intern (6 Months) - 2027"
   },
   "https://www.amazon.jobs/en/jobs/10577137/operations-human-resources-partner-intern-6-months-2027": {
     "company": "Amazon",
@@ -4764,6 +4764,16 @@
     "first_seen": "2026-11-25",
     "title": "Area Manager Intern - Summer 2027 (Colorado), University Recruiting "
   },
+  "https://www.amazon.jobs/en/jobs/10615251/security-loss-prevention-intern": {
+    "company": "Amazon",
+    "first_seen": "2026-12-04",
+    "title": "Security & Loss Prevention Intern"
+  },
+  "https://www.amazon.jobs/en/jobs/10615252/security-loss-prevention-intern": {
+    "company": "Amazon",
+    "first_seen": "2026-12-04",
+    "title": "Security & Loss Prevention Intern"
+  },
   "https://www.amazon.jobs/en/jobs/10615306/2027-financial-analyst-intern": {
     "company": "Amazon",
     "first_seen": "2026-11-26",
@@ -4903,6 +4913,46 @@
     "company": "Amazon",
     "first_seen": "2026-12-04",
     "title": "Retail Vendor Manager Intern ESP"
+  },
+  "https://www.amazon.jobs/en/jobs/10621262/software-engineering-intern": {
+    "company": "Amazon",
+    "first_seen": "2026-12-04",
+    "title": "Software Engineering Intern"
+  },
+  "https://www.amazon.jobs/en/jobs/10621263/software-engineering-intern": {
+    "company": "Amazon",
+    "first_seen": "2026-12-04",
+    "title": "Software Engineering Intern"
+  },
+  "https://www.amazon.jobs/en/jobs/10621264/software-engineering-intern": {
+    "company": "Amazon",
+    "first_seen": "2026-12-04",
+    "title": "Software Engineering Intern"
+  },
+  "https://www.amazon.jobs/en/jobs/10621265/software-engineering-intern": {
+    "company": "Amazon",
+    "first_seen": "2026-12-04",
+    "title": "Software Engineering Intern"
+  },
+  "https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern": {
+    "company": "Amazon",
+    "first_seen": "2026-12-04",
+    "title": "Software Engineering Intern"
+  },
+  "https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern": {
+    "company": "Amazon",
+    "first_seen": "2026-12-04",
+    "title": "Software Engineering Intern"
+  },
+  "https://www.amazon.jobs/en/jobs/10621454/business-intel-eng-intern": {
+    "company": "Amazon",
+    "first_seen": "2026-12-04",
+    "title": "Business Intel Eng Intern"
+  },
+  "https://www.amazon.jobs/en/jobs/10621456/learning-program-manager-intern-ges-ops-construction-site": {
+    "company": "Amazon",
+    "first_seen": "2026-12-04",
+    "title": "Learning Program Manager Intern, GES Ops Construction-Site"
   },
   "https://www.amazon.jobs/en/jobs/3139827/software-development-engineer-internship-vaga-para-mulheres-ies-latech": {
     "company": "Amazon",
@@ -5423,6 +5473,11 @@
     "company": "ING",
     "first_seen": "2026-10-20",
     "title": "Intern, Rates Trading"
+  },
+  "https://www.kkr.com/careers": {
+    "company": "KKR",
+    "first_seen": "2026-12-04",
+    "title": "page mentions it: \u201c\u2026Coming Soon U.S. 2028 Summer Analyst Program Application Opens January 2, 2027 EXPLORE STUDENT\u2026\u201d"
   },
   "https://www.mlp.com/careers/students/": {
     "company": "Millennium",
