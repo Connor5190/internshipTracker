@@ -119,11 +119,6 @@
     "first_seen": "2026-11-01",
     "title": "page mentions it: \u201c\u2026may apply to one office and one division per year. If you are declined for the summer program, you can reapply for the Full-Time program the following year.\u2026\u201d"
   },
-  "https://careers-americas.icims.com/jobs/26273/product-design-intern%2c-2027-summer-u.s./job": {
-    "company": "Atlassian",
-    "first_seen": "2026-09-08",
-    "title": "Product Design Intern, 2027 Summer U.S."
-  },
   "https://careers-americas.icims.com/jobs/26843/ai-demand-intelligence-intern%2c-2027-summer-u.s./job": {
     "company": "Atlassian",
     "first_seen": "2026-09-22",
@@ -334,11 +329,6 @@
     "first_seen": "2026-11-19",
     "title": "FPGA Engineer Intern"
   },
-  "https://careers.arm.com/job/sophia-antipolis/media-systems-architecture-intern/33099/101751692544": {
-    "company": "ARM",
-    "first_seen": "2026-10-09",
-    "title": "Media Systems Architecture Intern"
-  },
   "https://careers.arm.com/job/sophia-antipolis/qa-devops-intern/33099/101899425056": {
     "company": "ARM",
     "first_seen": "2026-10-13",
@@ -454,6 +444,11 @@
     "first_seen": "2026-10-14",
     "title": "page mentions it: \u201c\u2026gy & Operations Operations Regular Los Angeles Research ROLE TEAM TYPE LOCATION 2027 Generative Media Research Intern Research Intern Los Angeles Research Engineer\u2026\u201d"
   },
+  "https://careers.synopsys.com/job/austin/summer-2027-r-and-d-software-engineering-intern-redhawk-sc/44408/104313244480": {
+    "company": "Synopsys",
+    "first_seen": "2026-12-07",
+    "title": "Summer 2027: R&D Software Engineering Intern, RedHawk-SC"
+  },
   "https://careers.synopsys.com/job/bengaluru/formal-verification-internship/44408/102756615200": {
     "company": "Synopsys",
     "first_seen": "2026-11-02",
@@ -538,6 +533,11 @@
     "company": "Synopsys",
     "first_seen": "2026-10-23",
     "title": "Analog and Mixed Signal Internship (16-Month Co-op)"
+  },
+  "https://careers.synopsys.com/job/marlborough/summer-2027-applications-engineering-intern-emulation-and-hav/44408/104313244512": {
+    "company": "Synopsys",
+    "first_seen": "2026-12-07",
+    "title": "Summer 2027: Applications Engineering Intern \u2013 Emulation & HAV"
   },
   "https://careers.synopsys.com/job/marlborough/summer-2027-r-and-d-intern-zebu-emulation/44408/104161946752": {
     "company": "Synopsys",
@@ -689,6 +689,11 @@
     "first_seen": "2026-11-09",
     "title": "Global Navigation Satellite System Evaluation & Field Test Intern - Shanghai"
   },
+  "https://jobs.apple.com/en-us/details/200688136": {
+    "company": "Apple",
+    "first_seen": "2026-12-07",
+    "title": "Internship - Modem Functional Test - Wireless Technologies & Ecosystems"
+  },
   "https://jobs.apple.com/en-us/details/200688447": {
     "company": "Apple",
     "first_seen": "2026-10-27",
@@ -714,20 +719,10 @@
     "first_seen": "2026-11-03",
     "title": "Software Engineer Intern (Full-Stack & AI Agents) - Shanghai"
   },
-  "https://jobs.apple.com/en-us/details/200690044": {
-    "company": "Apple",
-    "first_seen": "2026-10-22",
-    "title": "Software Engineer Intern, iCloud Platform "
-  },
   "https://jobs.apple.com/en-us/details/200690330": {
     "company": "Apple",
     "first_seen": "2026-11-01",
     "title": "Module NPI OPM Intern"
-  },
-  "https://jobs.apple.com/en-us/details/200690664": {
-    "company": "Apple",
-    "first_seen": "2026-10-22",
-    "title": "Compiler Engineering Intern"
   },
   "https://jobs.apple.com/en-us/details/200690888": {
     "company": "Apple",
@@ -1019,6 +1014,11 @@
     "first_seen": "2026-12-02",
     "title": "Analog/Custom Design Automation Intern (m/f/d)"
   },
+  "https://jobs.apple.com/en-us/details/200697249": {
+    "company": "Apple",
+    "first_seen": "2026-12-07",
+    "title": "Internship - Character Animation with Neural Networks"
+  },
   "https://jobs.apple.com/en-us/details/200697411": {
     "company": "Apple",
     "first_seen": "2026-12-03",
@@ -1048,6 +1048,11 @@
     "company": "Apple",
     "first_seen": "2026-12-04",
     "title": " Internship -  Machine Learning Research (recurrent models | generative models |  interpretability)"
+  },
+  "https://jobs.apple.com/en-us/details/200698078": {
+    "company": "Apple",
+    "first_seen": "2026-12-07",
+    "title": "Internship - Applied Machine Learning - Developer Publications Intelligence"
   },
   "https://jobs.boeing.com/job/bristol/finance-intern-12-months-placement/185/100464594192": {
     "company": "Boeing",
@@ -1133,11 +1138,6 @@
     "company": "Citibank",
     "first_seen": "2026-11-09",
     "title": "Human Resources - Summer Analyst, United Kingdom - Belfast, 2027"
-  },
-  "https://jobs.citi.com/job/bogota/markets-sales-and-trading-internship-bogota-colombia-2027/287/102267233536": {
-    "company": "Citibank",
-    "first_seen": "2026-10-22",
-    "title": "Markets \u2013 Sales and Trading, Internship, Bogot\u00e1 \u2013 Colombia, 2027"
   },
   "https://jobs.citi.com/job/budapest/markets-controller-internship/287/103780645280": {
     "company": "Citibank",
@@ -1749,16 +1749,6 @@
     "first_seen": "2026-09-14",
     "title": "Summer 2027: Technical Program Manager (TPM) Intern"
   },
-  "https://jobs.intuit.com/job/sacramento/summer-2027-marketing-intern-ai-tooling-for-marketing-efficiency/27595/101444103552": {
-    "company": "Intuit",
-    "first_seen": "2026-10-22",
-    "title": "Summer 2027: Marketing Intern, AI Tooling for Marketing Efficiency"
-  },
-  "https://jobs.intuit.com/job/san-diego/summer-2027-intelligent-automation-business-systems-analyst-intern/27595/101313096144": {
-    "company": "Intuit",
-    "first_seen": "2026-10-22",
-    "title": "Summer 2027: Intelligent Automation Business Systems Analyst Intern"
-  },
   "https://jobs.intuit.com/job/san-diego/summer-2027-mba-business-operations-intern-consumer-group/27595/101313096128": {
     "company": "Intuit",
     "first_seen": "2026-09-29",
@@ -1799,11 +1789,6 @@
     "first_seen": "2026-12-04",
     "title": "page mentions it: \u201c\u2026ob listing Job location Data Science & Business Analytics Intern (Summer: 12-Week) Hybrid Remote , San Francisco,\u2026\u201d"
   },
-  "https://jobs.lever.co/belvederetrading": {
-    "company": "Belvedere Trading",
-    "first_seen": "2026-10-22",
-    "title": "page mentions it: \u201c\u2026Full-Time Chicago, Illinois Technology Campus Apply Software Engineer Intern - Summer 2027 On-site \u2014 Intern Chicago, Illinois Engineering Apply Senior C++ Software\u2026\u201d"
-  },
   "https://jobs.lever.co/zoox": {
     "company": "Zoox",
     "first_seen": "2026-11-11",
@@ -1813,6 +1798,11 @@
     "company": "Nucor",
     "first_seen": "2026-08-17",
     "title": "page mentions it: \u201c\u2026Markets Analyst Intern (Summer 2027) Commodity Markets Analyst Intern (Summer 2027) Cincinnati, OH, US, 45202 The\u2026\u201d"
+  },
+  "https://jobs.santanderbank.com/job/new-york/2027-structured-finance-credit-risk-summer-intern/1771/104309988032": {
+    "company": "Santander US",
+    "first_seen": "2026-12-07",
+    "title": "2027 Structured Finance Credit Risk Summer Intern"
   },
   "https://jobs.sap.com/": {
     "company": "SAP",
@@ -2089,11 +2079,6 @@
     "first_seen": "2026-09-28",
     "title": "Winter 2027 Intern/Co-op Development Engineer "
   },
-  "https://jobs.smartrecruiters.com/westerndigital/744000157066549": {
-    "company": "Western Digital",
-    "first_seen": "2026-10-22",
-    "title": "Internship - Software Engineering"
-  },
   "https://jobs.smartrecruiters.com/westerndigital/744000157382148": {
     "company": "Western Digital",
     "first_seen": "2026-10-23",
@@ -2238,6 +2223,11 @@
     "company": "Wise",
     "first_seen": "2026-11-27",
     "title": "People Operations Intern"
+  },
+  "https://repay.com/company/careers/": {
+    "company": "Repay",
+    "first_seen": "2026-12-07",
+    "title": "page mentions it: \u201c\u2026m View Open Positions THE REPAY REPLAY REPAY Introduces Full-Year 2027 Outlook and 2027\u20132029 Financial Targets Ahead of Investor Day Introduces full-y\u2026\u201d"
   },
   "https://search-careers.gm.com/en/jobs/?search=intern": {
     "company": "General Motors",
@@ -2453,11 +2443,6 @@
     "company": "Barclays",
     "first_seen": "2026-11-24",
     "title": "Banking Off Cycle Internship Programme 2027 Paris"
-  },
-  "https://search.jobs.barclays/job/saint-helier/private-bank-and-wealth-management-summer-internship-programme-2027-jersey/13015/102281366176": {
-    "company": "Barclays",
-    "first_seen": "2026-10-22",
-    "title": "Private Bank and Wealth Management Summer Internship Programme 2027 Jersey"
   },
   "https://search.jobs.barclays/job/san-francisco/banking-analyst-summer-internship-program-2028-san-francisco/13015/103680420464": {
     "company": "Barclays",
@@ -2897,11 +2882,6 @@
   "https://www.amazon.jobs/en/jobs/10530149/technical-program-manager-intern-2027": {
     "company": "Amazon",
     "first_seen": "2026-11-30",
-    "title": "Technical Program Manager Intern 2027"
-  },
-  "https://www.amazon.jobs/en/jobs/10530151/technical-program-manager-intern-2027": {
-    "company": "Amazon",
-    "first_seen": "2026-10-22",
     "title": "Technical Program Manager Intern 2027"
   },
   "https://www.amazon.jobs/en/jobs/10531399/public-policy-manager-intern-q1-2027-eu-public-policy-team": {
@@ -3378,11 +3358,6 @@
     "company": "Amazon",
     "first_seen": "2026-09-23",
     "title": "Process Improvement Specialist Intern - 2027  "
-  },
-  "https://www.amazon.jobs/en/jobs/10558917/operations-human-resources-partner-intern-3-12-months-2027": {
-    "company": "Amazon",
-    "first_seen": "2026-09-24",
-    "title": "Operations Human Resources Partner Intern (3 - 12 Months) - 2027"
   },
   "https://www.amazon.jobs/en/jobs/10558919/operations-human-resources-partner-intern-3-12-months-2027": {
     "company": "Amazon",
@@ -4899,6 +4874,21 @@
     "first_seen": "2026-12-04",
     "title": "Learning Program Manager Intern, GES Ops Construction-Site"
   },
+  "https://www.amazon.jobs/en/jobs/10621714/software-development-engineer-intern-2027-shanghai": {
+    "company": "Amazon",
+    "first_seen": "2026-12-07",
+    "title": "Software Development Engineer Intern - 2027, Shanghai"
+  },
+  "https://www.amazon.jobs/en/jobs/10621716/software-development-engineer-intern-2027-shenzhen": {
+    "company": "Amazon",
+    "first_seen": "2026-12-07",
+    "title": "Software Development Engineer Intern - 2027, Shenzhen"
+  },
+  "https://www.amazon.jobs/en/jobs/10621841/risk-specialist-intern-2027": {
+    "company": "Amazon",
+    "first_seen": "2026-12-07",
+    "title": "Risk Specialist Intern 2027"
+  },
   "https://www.amazon.jobs/en/jobs/3139827/software-development-engineer-internship-vaga-para-mulheres-ies-latech": {
     "company": "Amazon",
     "first_seen": "2026-08-14",
@@ -5158,11 +5148,6 @@
     "company": "Google",
     "first_seen": "2026-10-12",
     "title": "People Analytics Intern, PhD, Summer 2027"
-  },
-  "https://www.google.com/about/careers/applications/jobs/results/82387470938710726-hardware-reliability-intern-phd-summer-2027": {
-    "company": "Google",
-    "first_seen": "2026-10-22",
-    "title": "Hardware Reliability Intern, PhD, Summer 2027"
   },
   "https://www.google.com/about/careers/applications/jobs/results/82387470938710726-numerical-simulation-intern-phd-summer-2027": {
     "company": "Google",
