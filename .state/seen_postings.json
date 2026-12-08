@@ -204,20 +204,10 @@
     "first_seen": "2026-11-16",
     "title": "Internal Audit Intern"
   },
-  "https://careers.aflac.com/job/Mount-Holly-2027-Global-Investments-%28NY%29-Private-Credit-Intern-NC-28120/1443294100/": {
-    "company": "Aflac",
-    "first_seen": "2026-10-23",
-    "title": "2027 Global Investments (NY) Private Credit Intern"
-  },
   "https://careers.aflac.com/job/New-York-City-2027-Global-Investments-%28NY%29-Business-&amp;-Analytics-Intern-NY-10005/1443293800/": {
     "company": "Aflac",
     "first_seen": "2026-10-23",
     "title": "2027 Global Investments (NY) Business & Analytics Intern"
-  },
-  "https://careers.aflac.com/job/New-York-City-2027-Global-Investments-%28NY%29-Compliance-Intern-NY-10005/1443294500/": {
-    "company": "Aflac",
-    "first_seen": "2026-10-23",
-    "title": "2027 Global Investments (NY) Compliance Intern"
   },
   "https://careers.aflac.com/job/New-York-City-2027-Global-Investments-%28NY%29-Information-Technology-Intern-NY-10005/1443293300/": {
     "company": "Aflac",
@@ -334,6 +324,11 @@
     "first_seen": "2026-10-13",
     "title": "QA/DevOps Intern"
   },
+  "https://careers.arm.com/job/sophia-antipolis/software-engineer-intern/33099/104335376944": {
+    "company": "ARM",
+    "first_seen": "2026-12-08",
+    "title": "Software Engineer Intern"
+  },
   "https://careers.arm.com/job/sophia-antipolis/software-engineering-intern-workflow-monitoring-and-analytics/33099/102035670144": {
     "company": "ARM",
     "first_seen": "2026-10-16",
@@ -424,6 +419,11 @@
     "first_seen": "2026-11-29",
     "title": "Structural Engineer Internship"
   },
+  "https://careers.l3harris.com/en/job/huntsville/intern-communications/4832/103448102752": {
+    "company": "L3Harris",
+    "first_seen": "2026-12-08",
+    "title": "Intern, Communications"
+  },
   "https://careers.nba.com": {
     "company": "NBA",
     "first_seen": "2026-09-17",
@@ -489,6 +489,11 @@
     "first_seen": "2026-10-29",
     "title": "Technical Engineering Intern - Design Verification Internship"
   },
+  "https://careers.synopsys.com/job/exton/summer-2027-r-and-d-software-engineering-internship/44408/104355756816": {
+    "company": "Synopsys",
+    "first_seen": "2026-12-08",
+    "title": "Summer 2027 R&D Software Engineering Internship"
+  },
   "https://careers.synopsys.com/job/hanoi/technical-engineering-intern-design-verification-internship/44408/102314761696": {
     "company": "Synopsys",
     "first_seen": "2026-11-26",
@@ -529,11 +534,6 @@
     "first_seen": "2026-10-29",
     "title": "ASIC Design Verification Internship (16 Month Coop - Summer 2027)"
   },
-  "https://careers.synopsys.com/job/markham/analog-and-mixed-signal-internship-16-month-co-op/44408/102314761568": {
-    "company": "Synopsys",
-    "first_seen": "2026-10-23",
-    "title": "Analog and Mixed Signal Internship (16-Month Co-op)"
-  },
   "https://careers.synopsys.com/job/marlborough/summer-2027-applications-engineering-intern-emulation-and-hav/44408/104313244512": {
     "company": "Synopsys",
     "first_seen": "2026-12-07",
@@ -554,15 +554,15 @@
     "first_seen": "2026-11-10",
     "title": "Engineering Documentation and AI Automation Internship (16-Month Co-op)"
   },
+  "https://careers.synopsys.com/job/nepean/summer-2027-engineering-documentation-and-ai-automation-internship-16-month-co-op/44408/103136134960": {
+    "company": "Synopsys",
+    "first_seen": "2026-12-08",
+    "title": "Summer 2027: Engineering Documentation and AI Automation Internship (16-Month Co-op)"
+  },
   "https://careers.synopsys.com/job/porto-salvo/ai-for-analog-design-internship/44408/104120989984": {
     "company": "Synopsys",
     "first_seen": "2026-12-03",
     "title": "AI for Analog Design Internship"
-  },
-  "https://careers.synopsys.com/job/porto-salvo/business-operations-and-process-improvement-intern/44408/102338082336": {
-    "company": "Synopsys",
-    "first_seen": "2026-10-23",
-    "title": "Business Operations & Process Improvement Intern"
   },
   "https://careers.synopsys.com/job/seongnam-si/technical-engineering-internship-19779/44408/103542649344": {
     "company": "Synopsys",
@@ -604,6 +604,11 @@
     "first_seen": "2026-12-03",
     "title": "Summer 2027: R&D Engineer Intern - FPGA Logic Synthesis"
   },
+  "https://careers.synopsys.com/job/sunnyvale/summer-2027-r-and-d-intern-ai-driven-fpga/44408/104330976512": {
+    "company": "Synopsys",
+    "first_seen": "2026-12-08",
+    "title": "Summer 2027: R&D Intern - AI-Driven FPGA"
+  },
   "https://careers.synopsys.com/job/villeurbanne/r-and-d-fracture-mechanics-internship/44408/103734431552": {
     "company": "Synopsys",
     "first_seen": "2026-11-24",
@@ -638,6 +643,11 @@
     "company": "Two Sigma",
     "first_seen": "2026-07-12",
     "title": "page mentions it: \u201c\u2026AI Research Scientist - Internship [2027 Summer] United States - NY Ne\u2026\u201d"
+  },
+  "https://drivelinebaseball.com/pages/careers": {
+    "company": "Driveline Baseball",
+    "first_seen": "2026-12-08",
+    "title": "page mentions it: \u201c\u2026a one-time code for $20 off a $100+ order. Code valid January 1 \u2013 February 28, 2027 only. Cart 0 Sorry, looks like we don't have enough of t\u2026\u201d"
   },
   "https://explore.jobs.netflix.net/careers?query=intern": {
     "company": "Netflix",
@@ -738,11 +748,6 @@
     "company": "Apple",
     "first_seen": "2026-10-29",
     "title": "Manufacturing Quality Assurance Intern"
-  },
-  "https://jobs.apple.com/en-us/details/200691169": {
-    "company": "Apple",
-    "first_seen": "2026-10-23",
-    "title": "Machine Learning Research Intern"
   },
   "https://jobs.apple.com/en-us/details/200691200": {
     "company": "Apple",
@@ -999,6 +1004,16 @@
     "first_seen": "2026-11-25",
     "title": "Internship - Agentic Data Generation for High-Fidelity Personal Data, Global Siri"
   },
+  "https://jobs.apple.com/en-us/details/200696895": {
+    "company": "Apple",
+    "first_seen": "2026-12-08",
+    "title": "Apple Legal Intern - Shanghai"
+  },
+  "https://jobs.apple.com/en-us/details/200696900": {
+    "company": "Apple",
+    "first_seen": "2026-12-08",
+    "title": "Apple Legal Intern - Shanghai"
+  },
   "https://jobs.apple.com/en-us/details/200697040": {
     "company": "Apple",
     "first_seen": "2026-11-30",
@@ -1234,11 +1249,6 @@
     "first_seen": "2026-11-20",
     "title": "U.S. Consumer Cards Summer Analyst, Jacksonville, FL - USA 2027"
   },
-  "https://jobs.citi.com/job/jersey-city/technology-application-development-summer-analyst-new-york-or-new-jersey-usa-2027/287/102340905456": {
-    "company": "Citibank",
-    "first_seen": "2026-10-23",
-    "title": "Technology, Application Development, Summer Analyst, New York Or New Jersey - USA, 2027"
-  },
   "https://jobs.citi.com/job/kowloon/banking-commercial-banking-summer-analyst-hong-kong-apac-2027/287/102161045376": {
     "company": "Citibank",
     "first_seen": "2026-10-19",
@@ -1299,16 +1309,6 @@
     "first_seen": "2026-09-22",
     "title": "Functions - Internal Audit, Summer Analyst - Mississauga, ON 2027"
   },
-  "https://jobs.citi.com/job/mississauga/technology-application-development-summer-analyst-mississauga-canada-2027/287/102340905504": {
-    "company": "Citibank",
-    "first_seen": "2026-10-23",
-    "title": "Technology, Application Development, Summer Analyst, Mississauga, Canada, 2027"
-  },
-  "https://jobs.citi.com/job/mississauga/technology-production-support-summer-analyst-mississauga-canada-2027/287/102340919088": {
-    "company": "Citibank",
-    "first_seen": "2026-10-23",
-    "title": "Technology,  Production Support, Summer Analyst, Mississauga, Canada, 2027"
-  },
   "https://jobs.citi.com/job/mumbai/banking-commercial-banking-summer-analyst-india-apac-2027/287/103200931584": {
     "company": "Citibank",
     "first_seen": "2026-11-12",
@@ -1349,11 +1349,6 @@
     "first_seen": "2026-10-19",
     "title": "Functions - Finance, Summer Associate, New York - USA, 2027"
   },
-  "https://jobs.citi.com/job/new-york/technology-production-support-summer-analyst-new-york-usa-2027/287/102340905328": {
-    "company": "Citibank",
-    "first_seen": "2026-10-23",
-    "title": "Technology, Production Support, Summer Analyst, New York - USA, 2027"
-  },
   "https://jobs.citi.com/job/new-york/u-s-consumer-cards-summer-analyst-new-york-usa-2027/287/103579436672": {
     "company": "Citibank",
     "first_seen": "2026-11-20",
@@ -1363,11 +1358,6 @@
     "company": "Citibank",
     "first_seen": "2026-11-19",
     "title": "Banking - Commercial Banking, Summer Analyst, San Francisco - US, 2027"
-  },
-  "https://jobs.citi.com/job/sao-paulo/banking-commercial-banking-internship-sao-paulo-brazil-2027/287/102340905200": {
-    "company": "Citibank",
-    "first_seen": "2026-10-23",
-    "title": "Banking  \u2013 Commercial Banking, Internship, S\u00e3o Paulo \u2013 Brazil, 2027"
   },
   "https://jobs.citi.com/job/sao-paulo/banking-commercial-banking-internship-sao-paulo-brazil-2027/287/103424693424": {
     "company": "Citibank",
@@ -1484,20 +1474,10 @@
     "first_seen": "2026-10-24",
     "title": "page mentions it: \u201c\u2026playing 1 to 5 of 5 matching jobs Product Management Intern - Summer 2027 (Austin, TX) Save Saved Austin, Texas\u2026\u201d"
   },
-  "https://jobs.genpt.com/job/atlanta/assorment-planning-intern-summer-2027/505/102351460016": {
-    "company": "Genuine Parts Company",
-    "first_seen": "2026-10-23",
-    "title": "Assorment Planning Intern - Summer 2027"
-  },
   "https://jobs.genpt.com/job/atlanta/assortment-planning-intern-summer-2027/505/102351460016": {
     "company": "Genuine Parts Company",
     "first_seen": "2026-11-03",
     "title": "Assortment Planning Intern - Summer 2027"
-  },
-  "https://jobs.genpt.com/job/atlanta/category-management-intern-summer-2027/505/102344761888": {
-    "company": "Genuine Parts Company",
-    "first_seen": "2026-10-23",
-    "title": "Category Management Intern - Summer 2027"
   },
   "https://jobs.genpt.com/job/atlanta/channel-sales-intern-summer-2027/505/102351459888": {
     "company": "Genuine Parts Company",
@@ -1509,11 +1489,6 @@
     "first_seen": "2026-10-23",
     "title": "Commercial Sales Operations Intern - Summer 2027"
   },
-  "https://jobs.genpt.com/job/atlanta/communications-intern-summer-2027/505/102351459808": {
-    "company": "Genuine Parts Company",
-    "first_seen": "2026-10-23",
-    "title": "Communications Intern - Summer 2027"
-  },
   "https://jobs.genpt.com/job/atlanta/finance-and-accounting-internship-summer-2027/505/103384205920": {
     "company": "Genuine Parts Company",
     "first_seen": "2026-11-16",
@@ -1524,40 +1499,15 @@
     "first_seen": "2026-11-21",
     "title": "Human Resources Intern-Summer 2027"
   },
-  "https://jobs.genpt.com/job/atlanta/ibs-supply-chain-intern-summer-2027/505/102351459792": {
-    "company": "Genuine Parts Company",
-    "first_seen": "2026-10-23",
-    "title": "IBS Supply Chain Intern - Summer 2027"
-  },
   "https://jobs.genpt.com/job/atlanta/inventory-planning-and-replenishment-intern-summer-2027/505/102344761840": {
     "company": "Genuine Parts Company",
     "first_seen": "2026-10-23",
     "title": "Inventory Planning & Replenishment Intern - Summer 2027"
   },
-  "https://jobs.genpt.com/job/atlanta/iso-sales-intern-summer-2027/505/102351459888": {
-    "company": "Genuine Parts Company",
-    "first_seen": "2026-10-23",
-    "title": "ISO Sales Intern - Summer 2027"
-  },
-  "https://jobs.genpt.com/job/atlanta/marketing-intern-summer-2027/505/102351459840": {
-    "company": "Genuine Parts Company",
-    "first_seen": "2026-10-23",
-    "title": "Marketing Intern - Summer 2027"
-  },
   "https://jobs.genpt.com/job/atlanta/procurement-sourcing-analytics-intern-summer-2027/505/102351459856": {
     "company": "Genuine Parts Company",
     "first_seen": "2026-10-27",
     "title": "Procurement/Sourcing Analytics Intern - Summer 2027"
-  },
-  "https://jobs.genpt.com/job/atlanta/procurement-sourcing-intern-summer-2027/505/102351459856": {
-    "company": "Genuine Parts Company",
-    "first_seen": "2026-10-23",
-    "title": "Procurement/Sourcing Intern - Summer 2027"
-  },
-  "https://jobs.genpt.com/job/atlanta/product-engineering-intern-summer-2027/505/102351459952": {
-    "company": "Genuine Parts Company",
-    "first_seen": "2026-10-23",
-    "title": "Product Engineering Intern - Summer 2027"
   },
   "https://jobs.genpt.com/job/atlanta/product-pricing-analytics-intern-summer-2027/505/102344761856": {
     "company": "Genuine Parts Company",
@@ -1568,11 +1518,6 @@
     "company": "Genuine Parts Company",
     "first_seen": "2026-10-25",
     "title": "Product Pricing Analytics Intern - Summer 2027"
-  },
-  "https://jobs.genpt.com/job/atlanta/supplier-quality-intern-summer-2027/505/102351459824": {
-    "company": "Genuine Parts Company",
-    "first_seen": "2026-10-23",
-    "title": "Supplier Quality Intern - Summer 2027"
   },
   "https://jobs.genpt.com/job/atlanta/supply-chain-opex-intern-summer-2027/505/102344761792": {
     "company": "Genuine Parts Company",
@@ -1593,16 +1538,6 @@
     "company": "Genuine Parts Company",
     "first_seen": "2026-11-16",
     "title": "Technology Intern 2027"
-  },
-  "https://jobs.genpt.com/job/atlanta/transformation-intern-summer-2027/505/102351459968": {
-    "company": "Genuine Parts Company",
-    "first_seen": "2026-10-23",
-    "title": "Transformation Intern - Summer 2027"
-  },
-  "https://jobs.genpt.com/job/atlanta/u-s-strategy-intern-summer-2027/505/102344761808": {
-    "company": "Genuine Parts Company",
-    "first_seen": "2026-10-23",
-    "title": "U.S. Strategy Intern - Summer 2027"
   },
   "https://jobs.genpt.com/job/birmingham/agile-pmo-intern/505/101313139776": {
     "company": "Genuine Parts Company",
@@ -1753,11 +1688,6 @@
     "company": "Intuit",
     "first_seen": "2026-09-29",
     "title": "Summer 2027: MBA Business Operations Intern, Consumer Group"
-  },
-  "https://jobs.intuit.com/job/san-diego/summer-2027-mba-strategic-sourcing-intern-technology/27595/101062769088": {
-    "company": "Intuit",
-    "first_seen": "2026-09-29",
-    "title": "Summer 2027: MBA Strategic Sourcing Intern, Technology"
   },
   "https://jobs.intuit.com/job/san-diego/summer-2027-strategic-mba-finance-intern-consumer-group/27595/101319962544": {
     "company": "Intuit",
@@ -1979,11 +1909,6 @@
     "first_seen": "2026-10-08",
     "title": "VFX Artist Intern"
   },
-  "https://jobs.smartrecruiters.com/ubisoft2/744000157499729": {
-    "company": "Ubisoft",
-    "first_seen": "2026-10-23",
-    "title": "Data Governance Project Manager Assistant \u2013 Internship (6-month) March 2027 (W/M/NB)"
-  },
   "https://jobs.smartrecruiters.com/ubisoft2/744000157801488": {
     "company": "Ubisoft",
     "first_seen": "2026-10-28",
@@ -2078,16 +2003,6 @@
     "company": "Western Digital",
     "first_seen": "2026-09-28",
     "title": "Winter 2027 Intern/Co-op Development Engineer "
-  },
-  "https://jobs.smartrecruiters.com/westerndigital/744000157382148": {
-    "company": "Western Digital",
-    "first_seen": "2026-10-23",
-    "title": "Intern - Data Analytics"
-  },
-  "https://jobs.smartrecruiters.com/westerndigital/744000157382288": {
-    "company": "Western Digital",
-    "first_seen": "2026-10-23",
-    "title": "Intern - Manufacturing Engineer"
   },
   "https://jobs.smartrecruiters.com/westerndigital/744000158456500": {
     "company": "Western Digital",
@@ -2374,11 +2289,6 @@
     "first_seen": "2026-11-26",
     "title": "Banking Off Cycle Internship Programme 2027 Milan"
   },
-  "https://search.jobs.barclays/job/milan/sales-trading-and-structuring-off-cycle-internship-programme-2027-milan/13015/100128639424": {
-    "company": "Barclays",
-    "first_seen": "2026-09-03",
-    "title": "Sales, Trading and Structuring Off Cycle Internship Programme 2027 Milan"
-  },
   "https://search.jobs.barclays/job/new-york/banking-analyst-capital-markets-summer-internship-program-2028-new-york-city/13015/103680420448": {
     "company": "Barclays",
     "first_seen": "2026-11-23",
@@ -2578,11 +2488,6 @@
     "company": "Amazon",
     "first_seen": "2026-09-29",
     "title": "\u3010MBA Class of 2028\uff0fInternship\u3011Sr Product Manager (Business Leadership Course)"
-  },
-  "https://www.amazon.jobs/en/jobs/10491574/summer-2027-aws-human-resources-leadership-development-program-internship-aws": {
-    "company": "Amazon",
-    "first_seen": "2026-08-04",
-    "title": "Summer 2027 AWS Human Resources Leadership Development Program Internship, AWS"
   },
   "https://www.amazon.jobs/en/jobs/10491603/2027-mba-leadership-development-program-mldp-intern": {
     "company": "Amazon",
@@ -2939,10 +2844,10 @@
     "first_seen": "2026-09-09",
     "title": "Public Policy Manager Intern \u2013 Q3 2027, EU Public Policy team "
   },
-  "https://www.amazon.jobs/en/jobs/10534582/startup-project-manager-support-intern-spring-and-summer-2027-bellevue-wa": {
+  "https://www.amazon.jobs/en/jobs/10534582/startup-project-manager-support-intern-spring-and-summer-2027-bellevue-wa-and-detroit-mi": {
     "company": "Amazon",
-    "first_seen": "2026-09-10",
-    "title": "Startup Project Manager (Support) Intern Spring and Summer 2027 (Bellevue, WA),  "
+    "first_seen": "2026-12-08",
+    "title": "Startup Project Manager (Support) Intern Spring and Summer 2027 (Bellevue, WA and Detroit MI),  "
   },
   "https://www.amazon.jobs/en/jobs/10534584/startup-project-manager-execution-intern-spring-and-summer-2027-ca-ct-fl-tx": {
     "company": "Amazon",
@@ -3043,6 +2948,11 @@
     "company": "Amazon",
     "first_seen": "2026-09-17",
     "title": "Account Representative Intern 6 months - German Speaker"
+  },
+  "https://www.amazon.jobs/en/jobs/10551644/account-representative-intern-6-months-spanish-speaker": {
+    "company": "Amazon",
+    "first_seen": "2026-12-08",
+    "title": "Account Representative Intern 6 months - Spanish Speaker"
   },
   "https://www.amazon.jobs/en/jobs/10551646/account-representative-intern-6-months-french-speaker": {
     "company": "Amazon",
@@ -3218,11 +3128,6 @@
     "company": "Amazon",
     "first_seen": "2026-09-21",
     "title": "2027 Software Dev Engineer Intern - United Kingdom"
-  },
-  "https://www.amazon.jobs/en/jobs/10554652/2027-software-dev-engineer-intern-ia-i-romania": {
-    "company": "Amazon",
-    "first_seen": "2026-09-21",
-    "title": "2027 Software Dev Engineer Intern - Ia\u0219i, Romania"
   },
   "https://www.amazon.jobs/en/jobs/10554701/2027-software-dev-engineer-intern-germany": {
     "company": "Amazon",
@@ -3734,11 +3639,6 @@
     "first_seen": "2026-10-07",
     "title": "System Engineer internship 2027 (6 months), ESC Managed Operations"
   },
-  "https://www.amazon.jobs/en/jobs/10571718/system-engineer-internship-2027-6-months-esc-managed-operations": {
-    "company": "Amazon",
-    "first_seen": "2026-10-07",
-    "title": "System Engineer internship 2027 (6 months), ESC Managed Operations"
-  },
   "https://www.amazon.jobs/en/jobs/10571720/system-engineer-internship-2027-6-months-esc-managed-operations": {
     "company": "Amazon",
     "first_seen": "2026-10-07",
@@ -4119,20 +4019,10 @@
     "first_seen": "2026-10-23",
     "title": "Operations Intern"
   },
-  "https://www.amazon.jobs/en/jobs/10585201/operations-intern": {
-    "company": "Amazon",
-    "first_seen": "2026-10-23",
-    "title": "Operations Intern"
-  },
   "https://www.amazon.jobs/en/jobs/10585292/2027-applied-scientist-internship-phd-amazon-university-talent-acquisition": {
     "company": "Amazon",
     "first_seen": "2026-10-21",
     "title": "2027 Applied Scientist Internship \u2013 PhD, Amazon University Talent Acquisition"
-  },
-  "https://www.amazon.jobs/en/jobs/10585679/finance-intern-global-mile-finance": {
-    "company": "Amazon",
-    "first_seen": "2026-10-23",
-    "title": "Finance Intern, Global mile Finance "
   },
   "https://www.amazon.jobs/en/jobs/10585774/associate-delivery-consultant-intern-aws-professional-services": {
     "company": "Amazon",
@@ -4178,16 +4068,6 @@
     "company": "Amazon",
     "first_seen": "2026-10-23",
     "title": "2027 Applied Scientist Internship \u2013 PhD, Amazon University Talent Acquisition"
-  },
-  "https://www.amazon.jobs/en/jobs/10587696/business-developer-intern-early-careers-2027": {
-    "company": "Amazon",
-    "first_seen": "2026-10-23",
-    "title": "Business Developer Intern, Early Careers 2027"
-  },
-  "https://www.amazon.jobs/en/jobs/10587701/business-developer-intern-early-careers-2027": {
-    "company": "Amazon",
-    "first_seen": "2026-10-23",
-    "title": "Business Developer Intern, Early Careers 2027"
   },
   "https://www.amazon.jobs/en/jobs/10587751/aws-commercial-sales-internship": {
     "company": "Amazon",
@@ -4889,6 +4769,46 @@
     "first_seen": "2026-12-07",
     "title": "Risk Specialist Intern 2027"
   },
+  "https://www.amazon.jobs/en/jobs/10622148/software-engineering-intern": {
+    "company": "Amazon",
+    "first_seen": "2026-12-08",
+    "title": "Software Engineering Intern"
+  },
+  "https://www.amazon.jobs/en/jobs/10622149/software-engineering-intern": {
+    "company": "Amazon",
+    "first_seen": "2026-12-08",
+    "title": "Software Engineering Intern"
+  },
+  "https://www.amazon.jobs/en/jobs/10622150/software-engineering-intern": {
+    "company": "Amazon",
+    "first_seen": "2026-12-08",
+    "title": "Software Engineering Intern"
+  },
+  "https://www.amazon.jobs/en/jobs/10622151/software-engineering-intern": {
+    "company": "Amazon",
+    "first_seen": "2026-12-08",
+    "title": "Software Engineering Intern"
+  },
+  "https://www.amazon.jobs/en/jobs/10622152/software-engineering-intern": {
+    "company": "Amazon",
+    "first_seen": "2026-12-08",
+    "title": "Software Engineering Intern"
+  },
+  "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern": {
+    "company": "Amazon",
+    "first_seen": "2026-12-08",
+    "title": "Software Engineering Intern"
+  },
+  "https://www.amazon.jobs/en/jobs/10622155/software-engineering-intern": {
+    "company": "Amazon",
+    "first_seen": "2026-12-08",
+    "title": "Software Engineering Intern"
+  },
+  "https://www.amazon.jobs/en/jobs/10622985/2027-financial-analyst-intern": {
+    "company": "Amazon",
+    "first_seen": "2026-12-08",
+    "title": "2027 Financial Analyst Intern"
+  },
   "https://www.amazon.jobs/en/jobs/3139827/software-development-engineer-internship-vaga-para-mulheres-ies-latech": {
     "company": "Amazon",
     "first_seen": "2026-08-14",
@@ -5364,6 +5284,11 @@
     "first_seen": "2026-11-30",
     "title": "Intern, Operational Design, Controls and Resilience"
   },
+  "https://www.ing.jobs/en/job/singapore/intern-regional-finance-controls/3121/47596283264": {
+    "company": "ING",
+    "first_seen": "2026-12-08",
+    "title": "Intern, Regional Finance Controls"
+  },
   "https://www.kkr.com/careers": {
     "company": "KKR",
     "first_seen": "2026-12-04",
@@ -5463,11 +5388,6 @@
     "company": "Synchrony Financial",
     "first_seen": "2026-11-23",
     "title": "page mentions it: \u201c\u2026hip Program Get set as a future leader with our full-time rotational program, summer internship or externship. Wellness & Benefits Personal well-b\u2026\u201d"
-  },
-  "https://www.usaajobs.com/job/san-antonio/bank-credit-risk-analyst-intern/1207/102331284224": {
-    "company": "USAA",
-    "first_seen": "2026-10-23",
-    "title": "Bank Credit Risk Analyst Intern"
   },
   "https://www.usaajobs.com/job/san-antonio/technology-intern/1207/100411046608": {
     "company": "USAA",
