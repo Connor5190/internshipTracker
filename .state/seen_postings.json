@@ -344,6 +344,11 @@
     "first_seen": "2026-10-09",
     "title": "Verification Intern - Solutions Engineering"
   },
+  "https://careers.blackrock.com/job/chicago/2027-quantitative-masters-internship-program-sales-and-relationship-management-institutional-wealth/45831/100661849888": {
+    "company": "BlackRock",
+    "first_seen": "2026-12-09",
+    "title": "2027 Quantitative Masters Internship Program - Sales & Relationship Management - Institutional Wealth - Chicago"
+  },
   "https://careers.blackrock.com/job/hong-kong-sar/2027-summer-internship-program-apac/45831/90599500992": {
     "company": "BlackRock",
     "first_seen": "2026-09-21",
@@ -688,11 +693,6 @@
     "company": "Apple",
     "first_seen": "2026-10-29",
     "title": "Noise & Vibration Internship"
-  },
-  "https://jobs.apple.com/en-us/details/200687864": {
-    "company": "Apple",
-    "first_seen": "2026-10-24",
-    "title": "Enclosure Global Supply Manager Intern, iPhone "
   },
   "https://jobs.apple.com/en-us/details/200688129": {
     "company": "Apple",
@@ -1068,6 +1068,11 @@
     "company": "Apple",
     "first_seen": "2026-12-07",
     "title": "Internship - Applied Machine Learning - Developer Publications Intelligence"
+  },
+  "https://jobs.apple.com/en-us/details/200698383": {
+    "company": "Apple",
+    "first_seen": "2026-12-09",
+    "title": "Battery Product Design Engineer - Intern"
   },
   "https://jobs.boeing.com/job/bristol/finance-intern-12-months-placement/185/100464594192": {
     "company": "Boeing",
@@ -1468,11 +1473,6 @@
     "company": "Citizens Financial Group",
     "first_seen": "2026-10-13",
     "title": "page mentions it: \u201c\u2026Bank internship Gain exposure to Citizens Private Bank as a summer intern, helping to build and apply exceptional client-service skills and ingenu\u2026\u201d"
-  },
-  "https://jobs.coxenterprises.com/en/jobs/?search=intern": {
-    "company": "Cox Automotive",
-    "first_seen": "2026-10-24",
-    "title": "page mentions it: \u201c\u2026playing 1 to 5 of 5 matching jobs Product Management Intern - Summer 2027 (Austin, TX) Save Saved Austin, Texas\u2026\u201d"
   },
   "https://jobs.genpt.com/job/atlanta/assortment-planning-intern-summer-2027/505/102351460016": {
     "company": "Genuine Parts Company",
@@ -2194,6 +2194,11 @@
     "first_seen": "2026-11-02",
     "title": "2027 Compliance Analyst Summer Internship Programme Glasgow"
   },
+  "https://search.jobs.barclays/job/glasgow/2027-customer-and-digital-data-science-summer-internship-programme-glasgow/13015/104361596960": {
+    "company": "Barclays",
+    "first_seen": "2026-12-09",
+    "title": "2027 Customer and Digital - Data Science Summer Internship Programme Glasgow"
+  },
   "https://search.jobs.barclays/job/glasgow/2027-human-resources-analyst-summer-internship-programme-glasgow/13015/100411085248": {
     "company": "Barclays",
     "first_seen": "2026-11-02",
@@ -2393,16 +2398,6 @@
     "company": "Amazon",
     "first_seen": "2026-11-24",
     "title": "Data Scientist I 6M Intern"
-  },
-  "https://www.amazon.jobs/en/jobs/10456239/2027-applied-science-intern-machine-learning-recommender-systems-amazon-international-machine-learning": {
-    "company": "Amazon",
-    "first_seen": "2026-07-12",
-    "title": "2027 Applied Science Intern (Machine Learning, Recommender Systems), Amazon International Machine Learning"
-  },
-  "https://www.amazon.jobs/en/jobs/10459543/2027-applied-science-intern-computer-vision-amazon-international-machine-learning": {
-    "company": "Amazon",
-    "first_seen": "2026-07-12",
-    "title": "2027 Applied Science Intern (Computer Vision), Amazon International Machine Learning"
   },
   "https://www.amazon.jobs/en/jobs/10471667/reliability-maintenance-engineering-intern": {
     "company": "Amazon",
@@ -3639,6 +3634,11 @@
     "first_seen": "2026-10-07",
     "title": "System Engineer internship 2027 (6 months), ESC Managed Operations"
   },
+  "https://www.amazon.jobs/en/jobs/10571718/system-engineer-internship-2027-6-months-esc-managed-operations": {
+    "company": "Amazon",
+    "first_seen": "2026-12-09",
+    "title": "System Engineer internship 2027 (6 months), ESC Managed Operations"
+  },
   "https://www.amazon.jobs/en/jobs/10571720/system-engineer-internship-2027-6-months-esc-managed-operations": {
     "company": "Amazon",
     "first_seen": "2026-10-07",
@@ -4808,6 +4808,11 @@
     "company": "Amazon",
     "first_seen": "2026-12-08",
     "title": "2027 Financial Analyst Intern"
+  },
+  "https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev": {
+    "company": "Amazon",
+    "first_seen": "2026-12-09",
+    "title": "Applied Scientist Intern, Prime Air Flight Sciences \u2014 Vehicle Design, Modeling, & Test,  Vehicle Design & Test, Prime Air-Dev"
   },
   "https://www.amazon.jobs/en/jobs/3139827/software-development-engineer-internship-vaga-para-mulheres-ies-latech": {
     "company": "Amazon",
