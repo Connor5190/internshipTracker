@@ -194,6 +194,11 @@
     "first_seen": "2026-10-21",
     "title": "2027 Summer Digital Services Intern"
   },
+  "https://careers.aflac.com/job/2027-Summer-Global-Security-Intern-GA-31999/1457441800/": {
+    "company": "Aflac",
+    "first_seen": "2026-12-10",
+    "title": "2027 Summer Global Security Intern"
+  },
   "https://careers.aflac.com/job/2027-Summer-Legal-Intern-GA-31999/1443297400/": {
     "company": "Aflac",
     "first_seen": "2026-10-23",
@@ -459,6 +464,11 @@
     "first_seen": "2026-10-14",
     "title": "page mentions it: \u201c\u2026gy & Operations Operations Regular Los Angeles Research ROLE TEAM TYPE LOCATION 2027 Generative Media Research Intern Research Intern Los Angeles Research Engineer\u2026\u201d"
   },
+  "https://careers.synopsys.com/job/aachen/software-engineering-internship-cpu-emulation-and-virtualization/44408/104441828288": {
+    "company": "Synopsys",
+    "first_seen": "2026-12-10",
+    "title": "Software Engineering Internship (CPU Emulation & Virtualization)"
+  },
   "https://careers.synopsys.com/job/austin/summer-2027-r-and-d-software-engineering-intern-redhawk-sc/44408/104313244480": {
     "company": "Synopsys",
     "first_seen": "2026-12-07",
@@ -584,6 +594,11 @@
     "first_seen": "2026-11-20",
     "title": "Technical Engineering Internship - 19779"
   },
+  "https://careers.synopsys.com/job/seongnam-si/technical-engineering-internship-physical-design-p-and-r-20033/44408/104416589712": {
+    "company": "Synopsys",
+    "first_seen": "2026-12-10",
+    "title": "Technical Engineering Internship ( Physical Design/ P&R) - 20033"
+  },
   "https://careers.synopsys.com/job/shanghai/intern-technical-engineering/44408/103553863824": {
     "company": "Synopsys",
     "first_seen": "2026-11-20",
@@ -619,6 +634,11 @@
     "first_seen": "2026-12-03",
     "title": "Summer 2027: ASIC/SoC RTL Design Internship"
   },
+  "https://careers.synopsys.com/job/sunnyvale/summer-2027-hardware-assisted-verification-and-agentic-ai-intern/44408/104441828240": {
+    "company": "Synopsys",
+    "first_seen": "2026-12-10",
+    "title": "Summer 2027: Hardware-Assisted Verification & Agentic AI Intern"
+  },
   "https://careers.synopsys.com/job/sunnyvale/summer-2027-r-and-d-engineer-intern-fpga-logic-synthesis/44408/104097323216": {
     "company": "Synopsys",
     "first_seen": "2026-12-03",
@@ -628,6 +648,11 @@
     "company": "Synopsys",
     "first_seen": "2026-12-08",
     "title": "Summer 2027: R&D Intern - AI-Driven FPGA"
+  },
+  "https://careers.synopsys.com/job/sunnyvale/summer-2027-r-and-d-software-engineering-gpu-internship/44408/104451329488": {
+    "company": "Synopsys",
+    "first_seen": "2026-12-10",
+    "title": "Summer 2027: R&D Software Engineering (GPU) Internship"
   },
   "https://careers.synopsys.com/job/villeurbanne/r-and-d-fracture-mechanics-internship/44408/103734431552": {
     "company": "Synopsys",
@@ -653,6 +678,11 @@
     "company": "Synopsys",
     "first_seen": "2026-10-29",
     "title": "Engineering Automation Intern"
+  },
+  "https://careers.synopsys.com/job/yerevan/front-end-software-engineering-intern-javascript-typescript/44408/104431952592": {
+    "company": "Synopsys",
+    "first_seen": "2026-12-10",
+    "title": "Front-End Software Engineering Intern (JavaScript/TypeScript)"
   },
   "https://careers.synopsys.com/job/yerevan/technical-writer-intern/44408/102251697472": {
     "company": "Synopsys",
@@ -738,6 +768,11 @@
     "company": "Apple",
     "first_seen": "2026-10-29",
     "title": "Subject Matter Expert - Data Science, Intern"
+  },
+  "https://jobs.apple.com/en-us/details/200689711": {
+    "company": "Apple",
+    "first_seen": "2026-12-10",
+    "title": "Internship - Software Engineering - AI-Assisted Baseband Debugging Evaluation, WTE"
   },
   "https://jobs.apple.com/en-us/details/200690042": {
     "company": "Apple",
@@ -1529,11 +1564,6 @@
     "first_seen": "2026-10-23",
     "title": "Product Pricing Analytics Intern - Summer 2027"
   },
-  "https://jobs.genpt.com/job/atlanta/product-pricing-analytics-intern-summer-2027/505/102434565696": {
-    "company": "Genuine Parts Company",
-    "first_seen": "2026-10-25",
-    "title": "Product Pricing Analytics Intern - Summer 2027"
-  },
   "https://jobs.genpt.com/job/atlanta/supply-chain-opex-intern-summer-2027/505/102344761792": {
     "company": "Genuine Parts Company",
     "first_seen": "2026-10-23",
@@ -1599,20 +1629,10 @@
     "first_seen": "2026-09-14",
     "title": "Summer 2027: AI Science Intern"
   },
-  "https://jobs.intuit.com/job/mountain-view/summer-2027-business-data-analyst-intern-strategy-and-planning/27595/101410847360": {
-    "company": "Intuit",
-    "first_seen": "2026-10-01",
-    "title": "Summer 2027: Business Data Analyst Intern, Strategy & Planning"
-  },
   "https://jobs.intuit.com/job/mountain-view/summer-2027-cybersecurity-compliance-intern/27595/101955844192": {
     "company": "Intuit",
     "first_seen": "2026-10-14",
     "title": "Summer 2027: Cybersecurity Compliance Intern"
-  },
-  "https://jobs.intuit.com/job/mountain-view/summer-2027-mba-finance-strategy-intern/27595/101319972336": {
-    "company": "Intuit",
-    "first_seen": "2026-09-29",
-    "title": "Summer 2027: MBA Finance Strategy Intern"
   },
   "https://jobs.intuit.com/job/mountain-view/summer-2027-mba-marketing-intern-out-market-investment-diagnostic-nttf/27595/101999313376": {
     "company": "Intuit",
@@ -1723,11 +1743,6 @@
     "company": "Intuit",
     "first_seen": "2026-11-13",
     "title": "Winter 2027: Product Design Co-op, Intuit Design System (8 months)"
-  },
-  "https://jobs.intuit.com/job/toronto/winter-2027-software-developer-co-op-front-end-8-months/27595/102435217392": {
-    "company": "Intuit",
-    "first_seen": "2026-10-25",
-    "title": "Winter 2027: Software Developer Co-op, Front End (8 months)"
   },
   "https://jobs.jobvite.com/capcomusa": {
     "company": "Capcom",
@@ -2298,6 +2313,11 @@
     "company": "Barclays",
     "first_seen": "2026-11-02",
     "title": "Sustainable Finance Summer Internship Programme 2027 London"
+  },
+  "https://search.jobs.barclays/job/mexico-city/trading-analyst-summer-internship-program-2027-mexico-city/13015/101462770784": {
+    "company": "Barclays",
+    "first_seen": "2026-12-10",
+    "title": "Trading Analyst Summer Internship Program 2027 Mexico City"
   },
   "https://search.jobs.barclays/job/milan/banking-off-cycle-internship-programme-2027-milan/13015/100609870560": {
     "company": "Barclays",
@@ -4349,6 +4369,11 @@
     "first_seen": "2026-11-04",
     "title": "Senior Program Manager Intern 2027, Amazon University Talent Acquisition"
   },
+  "https://www.amazon.jobs/en/jobs/10597127/2027-applied-scientist-intern-phd-student-science-recruiting": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "title": "2027 Applied Scientist Intern, PhD Student Science Recruiting"
+  },
   "https://www.amazon.jobs/en/jobs/10597379/software-development-engineer-intern-summer-2027": {
     "company": "Amazon",
     "first_seen": "2026-11-09",
@@ -4819,6 +4844,26 @@
     "first_seen": "2026-12-09",
     "title": "Applied Scientist Intern, Prime Air Flight Sciences \u2014 Vehicle Design, Modeling, & Test,  Vehicle Design & Test, Prime Air-Dev"
   },
+  "https://www.amazon.jobs/en/jobs/10625337/associate-delivery-consultant-intern-professional-services-a2c-delivery-2027": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "title": "Associate Delivery Consultant Intern, Professional Services A2C Delivery 2027"
+  },
+  "https://www.amazon.jobs/en/jobs/10625632/operations-logistics-internship-amazon-logistics": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "title": "Operations & Logistics Internship, Amazon Logistics"
+  },
+  "https://www.amazon.jobs/en/jobs/10625663/slam-computer-vision-intern-rivr": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "title": "SLAM / Computer Vision Intern, RIVR"
+  },
+  "https://www.amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "title": "Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo"
+  },
   "https://www.amazon.jobs/en/jobs/3181151/operations-intern-auta": {
     "company": "Amazon",
     "first_seen": "2026-09-18",
@@ -5028,6 +5073,11 @@
     "company": "Google",
     "first_seen": "2026-12-02",
     "title": "MBA Intern, 2027"
+  },
+  "https://www.google.com/about/careers/applications/jobs/results/139460656104383174-customer-and-partner-solutions-engineering-intern-bsms-summer-2027-english": {
+    "company": "Google",
+    "first_seen": "2026-12-10",
+    "title": "Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English)"
   },
   "https://www.google.com/about/careers/applications/jobs/results/73308226560369350-hardware-engineering-intern-2027": {
     "company": "Google",
