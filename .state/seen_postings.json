@@ -644,6 +644,11 @@
     "first_seen": "2026-12-03",
     "title": "Summer 2027: ASIC/SoC RTL Design Internship"
   },
+  "https://careers.synopsys.com/job/sunnyvale/summer-2027-gpu-accelerated-design-analysis-and-verification-intern/44408/104504987728": {
+    "company": "Synopsys",
+    "first_seen": "2026-12-12",
+    "title": "Summer 2027: GPU-Accelerated Design Analysis & Verification Intern"
+  },
   "https://careers.synopsys.com/job/sunnyvale/summer-2027-hardware-assisted-verification-and-agentic-ai-intern/44408/104441828240": {
     "company": "Synopsys",
     "first_seen": "2026-12-10",
@@ -759,20 +764,10 @@
     "first_seen": "2026-12-07",
     "title": "Internship - Modem Functional Test - Wireless Technologies & Ecosystems"
   },
-  "https://jobs.apple.com/en-us/details/200688447": {
-    "company": "Apple",
-    "first_seen": "2026-10-27",
-    "title": "iPhone NPI OPM Intern"
-  },
   "https://jobs.apple.com/en-us/details/200688714": {
     "company": "Apple",
     "first_seen": "2026-11-16",
     "title": "Cellular RF Receiver Silicon Validation Engineering Intern"
-  },
-  "https://jobs.apple.com/en-us/details/200688974": {
-    "company": "Apple",
-    "first_seen": "2026-10-27",
-    "title": "Engineering Intern (AI/ML & Automation) for Hardware - Shanghai"
   },
   "https://jobs.apple.com/en-us/details/200689651": {
     "company": "Apple",
@@ -833,11 +828,6 @@
     "company": "Apple",
     "first_seen": "2026-10-30",
     "title": "Business Development Intern - Apple Wallet, Payments and Commerce"
-  },
-  "https://jobs.apple.com/en-us/details/200691915": {
-    "company": "Apple",
-    "first_seen": "2026-10-27",
-    "title": "PMU Design Verification Intern"
   },
   "https://jobs.apple.com/en-us/details/200692157": {
     "company": "Apple",
@@ -1484,11 +1474,6 @@
     "first_seen": "2026-10-19",
     "title": "Functions - Finance, Summer Associate, Tampa - USA, 2027"
   },
-  "https://jobs.citi.com/job/tampa/functions-human-resources-summer-analyst-tampa-usa-2027/287/102516842688": {
-    "company": "Citibank",
-    "first_seen": "2026-10-27",
-    "title": "Functions - Human Resources, Summer Analyst, Tampa - USA, 2027"
-  },
   "https://jobs.citi.com/job/warsaw/functions-risk-summer-analyst-warsaw-2027/287/102161054928": {
     "company": "Citibank",
     "first_seen": "2026-10-21",
@@ -1543,11 +1528,6 @@
     "company": "Genuine Parts Company",
     "first_seen": "2026-10-23",
     "title": "Inventory Planning & Replenishment Intern - Summer 2027"
-  },
-  "https://jobs.genpt.com/job/atlanta/procurement-sourcing-analytics-intern-summer-2027/505/102351459856": {
-    "company": "Genuine Parts Company",
-    "first_seen": "2026-10-27",
-    "title": "Procurement/Sourcing Analytics Intern - Summer 2027"
   },
   "https://jobs.genpt.com/job/atlanta/product-pricing-analytics-intern-summer-2027/505/102344761856": {
     "company": "Genuine Parts Company",
@@ -1779,21 +1759,6 @@
     "first_seen": "2026-11-12",
     "title": "Internal Auditor Intern"
   },
-  "https://jobs.smartrecruiters.com/servicenow/744000157919529": {
-    "company": "ServiceNow",
-    "first_seen": "2026-10-27",
-    "title": "Experience Team \u2013 UX Research Internships \u2013 Summer 2027"
-  },
-  "https://jobs.smartrecruiters.com/servicenow/744000157921759": {
-    "company": "ServiceNow",
-    "first_seen": "2026-10-27",
-    "title": "Experience Team \u2013 Associate Technical Writing Internships \u2013 Summer 2027"
-  },
-  "https://jobs.smartrecruiters.com/servicenow/744000158130527": {
-    "company": "ServiceNow",
-    "first_seen": "2026-10-27",
-    "title": "Experience Team \u2013 Associate Product Design Internships \u2013 Summer 2027"
-  },
   "https://jobs.smartrecruiters.com/servicenow/744000158475569": {
     "company": "ServiceNow",
     "first_seen": "2026-10-29",
@@ -2009,11 +1974,6 @@
     "first_seen": "2026-09-11",
     "title": "Summer/Fall 2027 Co-Op: Channel Integration"
   },
-  "https://jobs.smartrecruiters.com/westerndigital/744000149229769": {
-    "company": "Western Digital",
-    "first_seen": "2026-09-14",
-    "title": "Intern - Technologist, Hardware Development Engineering (Studying Ph.D Degree)"
-  },
   "https://jobs.smartrecruiters.com/westerndigital/744000152261929": {
     "company": "Western Digital",
     "first_seen": "2026-09-28",
@@ -2129,10 +2089,15 @@
     "first_seen": "2026-12-04",
     "title": "Summer 2027 Intern - Global Supply Chain & Procurement"
   },
-  "https://jobs.smartrecruiters.com/wise/744000157850139": {
-    "company": "Wise",
-    "first_seen": "2026-10-27",
-    "title": "People Operations Intern (12 month fixed-term)"
+  "https://jobs.smartrecruiters.com/westerndigital/744000166809988": {
+    "company": "Western Digital",
+    "first_seen": "2026-12-12",
+    "title": "Research Intern, Hardware Development Engineering (Studying Master's Degree)"
+  },
+  "https://jobs.smartrecruiters.com/westerndigital/744000166812192": {
+    "company": "Western Digital",
+    "first_seen": "2026-12-12",
+    "title": "Senior Intern - Technologist, Hardware Development Engineering (Studying Ph.D and Master's Degree)"
   },
   "https://jobs.smartrecruiters.com/wise/744000158325650": {
     "company": "Wise",
@@ -4134,35 +4099,10 @@
     "first_seen": "2026-10-27",
     "title": " AWS Commercial Sales Internship"
   },
-  "https://www.amazon.jobs/en/jobs/10589658/operations-logistics-internship-fco1-passo-corese": {
-    "company": "Amazon",
-    "first_seen": "2026-10-27",
-    "title": "Operations & Logistics Internship FCO1-Passo Corese"
-  },
   "https://www.amazon.jobs/en/jobs/10589659/aws-commercial-sales-internship": {
     "company": "Amazon",
     "first_seen": "2026-11-12",
     "title": " AWS Commercial Sales Internship"
-  },
-  "https://www.amazon.jobs/en/jobs/10589677/operations-logistics-internship-dly1-cisterna-di-latina": {
-    "company": "Amazon",
-    "first_seen": "2026-10-27",
-    "title": "Operations & Logistics Internship DLY1-Cisterna Di Latina"
-  },
-  "https://www.amazon.jobs/en/jobs/10589682/operations-logistics-internship-fco2-colleferro": {
-    "company": "Amazon",
-    "first_seen": "2026-10-27",
-    "title": "Operations & Logistics Internship FCO2-Colleferro"
-  },
-  "https://www.amazon.jobs/en/jobs/10589684/operations-logistics-internship-fco5-ardea": {
-    "company": "Amazon",
-    "first_seen": "2026-10-27",
-    "title": "Operations & Logistics Internship FCO5-Ardea"
-  },
-  "https://www.amazon.jobs/en/jobs/10589685/operations-logistics-internship-fco8-fiano-romano": {
-    "company": "Amazon",
-    "first_seen": "2026-10-27",
-    "title": "Operations & Logistics Internship FCO8-Fiano Romano"
   },
   "https://www.amazon.jobs/en/jobs/10589911/aws-commercial-sales-internship": {
     "company": "Amazon",
@@ -4183,11 +4123,6 @@
     "company": "Amazon",
     "first_seen": "2026-11-04",
     "title": "Software Development Engineer Intern, Amazon University Talent Acquisition "
-  },
-  "https://www.amazon.jobs/en/jobs/10590290/database-engineer-intern-summer-2027": {
-    "company": "Amazon",
-    "first_seen": "2026-10-27",
-    "title": "Database Engineer Intern - Summer 2027"
   },
   "https://www.amazon.jobs/en/jobs/10590368/network-development-engineer-intern-2027-summer": {
     "company": "Amazon",
@@ -5254,10 +5189,35 @@
     "first_seen": "2026-12-09",
     "title": "Intern, Compliance (Wholesale Banking, Manila Branch)"
   },
+  "https://www.ing.jobs/en/job/luxembourg/ing-internship-finance-accounting-and-reporting/3121/43939864704": {
+    "company": "ING",
+    "first_seen": "2026-12-12",
+    "title": "ING INTERNSHIP - Finance Accounting & Reporting"
+  },
+  "https://www.ing.jobs/en/job/luxembourg/internship-account-manager/3121/44762283328": {
+    "company": "ING",
+    "first_seen": "2026-12-12",
+    "title": "Internship - Account Manager"
+  },
+  "https://www.ing.jobs/en/job/luxembourg/internship-commercial-support/3121/47692090944": {
+    "company": "ING",
+    "first_seen": "2026-12-12",
+    "title": "INTERNSHIP - Commercial Support"
+  },
+  "https://www.ing.jobs/en/job/luxembourg/internship-financial-controller/3121/45697254464": {
+    "company": "ING",
+    "first_seen": "2026-12-12",
+    "title": "Internship - Financial Controller"
+  },
   "https://www.ing.jobs/en/job/luxembourg/internship-financial-crime-compliance/3121/46764032832": {
     "company": "ING",
     "first_seen": "2026-11-09",
     "title": "INTERNSHIP - Financial Crime Compliance"
+  },
+  "https://www.ing.jobs/en/job/luxembourg/internship-fund-operation-oversight/3121/45386465152": {
+    "company": "ING",
+    "first_seen": "2026-12-12",
+    "title": "Internship - Fund Operation Oversight"
   },
   "https://www.ing.jobs/en/job/luxembourg/internship-legal/3121/46651023872": {
     "company": "ING",
@@ -5274,15 +5234,15 @@
     "first_seen": "2026-12-03",
     "title": "INTERNSHIP - Transaction Services Sales / Payment and Cash Management"
   },
+  "https://www.ing.jobs/en/job/paris/hrbp-intern-h-f-x/3121/44350719360": {
+    "company": "ING",
+    "first_seen": "2026-12-12",
+    "title": "HRBP Intern H/F/X"
+  },
   "https://www.ing.jobs/en/job/seoul/bank-client-services-delivery-intern-2027-1h/3121/46955180096": {
     "company": "ING",
     "first_seen": "2026-11-16",
     "title": "(BANK) Client Services Delivery Intern 2027 1H"
-  },
-  "https://www.ing.jobs/en/job/seoul/bank-financial-markets-intern-2027-h1/3121/46391158272": {
-    "company": "ING",
-    "first_seen": "2026-10-27",
-    "title": "(Bank) Financial Markets Intern - 2027 H1"
   },
   "https://www.ing.jobs/en/job/seoul/sec-debt-capital-markets-intern-2027-1h/3121/47196459136": {
     "company": "ING",
@@ -5293,6 +5253,11 @@
     "company": "ING",
     "first_seen": "2026-11-06",
     "title": "(Sec) Financial Markets Sales Intern - 2027 1H"
+  },
+  "https://www.ing.jobs/en/job/singapore/intern-acquisition-finance/3121/43882417408": {
+    "company": "ING",
+    "first_seen": "2026-12-12",
+    "title": "Intern, Acquisition Finance"
   },
   "https://www.ing.jobs/en/job/singapore/intern-communications-and-brand-experience-apac/3121/47248181888": {
     "company": "ING",
@@ -5309,15 +5274,15 @@
     "first_seen": "2026-12-03",
     "title": "Intern, Corporates Sales"
   },
-  "https://www.ing.jobs/en/job/singapore/intern-finance-data-and-analytics/3121/46385215744": {
-    "company": "ING",
-    "first_seen": "2026-10-27",
-    "title": "Intern, Finance Data & Analytics"
-  },
   "https://www.ing.jobs/en/job/singapore/intern-financial-markets-client-solutions-group-csg/3121/46577324416": {
     "company": "ING",
     "first_seen": "2026-11-03",
     "title": "Intern, Financial Markets Client Solutions Group (CSG)"
+  },
+  "https://www.ing.jobs/en/job/singapore/intern-hr-operations/3121/46008155648": {
+    "company": "ING",
+    "first_seen": "2026-12-12",
+    "title": "Intern, HR Operations"
   },
   "https://www.ing.jobs/en/job/singapore/intern-metals-mining-and-fertilisers/3121/46442737600": {
     "company": "ING",
@@ -5358,11 +5323,6 @@
     "company": "Charles Schwab",
     "first_seen": "2026-11-05",
     "title": "2027 Retail Investor Services Intern"
-  },
-  "https://www.schwabjobs.com/job/lone-tree/2027-financial-service-and-support-intern-denver/33727/100027798960": {
-    "company": "Charles Schwab",
-    "first_seen": "2026-10-27",
-    "title": "2027 Financial Service & Support Intern - Denver"
   },
   "https://www.schwabjobs.com/job/lone-tree/2027-sox-compliance-intern/33727/100959818672": {
     "company": "Charles Schwab",
