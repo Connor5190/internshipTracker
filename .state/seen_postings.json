@@ -249,11 +249,6 @@
     "first_seen": "2026-10-01",
     "title": "Intern, System IP Engineering"
   },
-  "https://careers.arm.com/job/cambridge/physical-ai-quality-intern/33099/101898108368": {
-    "company": "ARM",
-    "first_seen": "2026-10-28",
-    "title": "Physical AI Quality Intern"
-  },
   "https://careers.arm.com/job/lund/gpu-compiler-intern/33099/102539121920": {
     "company": "ARM",
     "first_seen": "2026-10-28",
@@ -1309,11 +1304,6 @@
     "first_seen": "2026-10-19",
     "title": "Banking, Investment Banking - Financial Institution Group (FIG), Summer Analyst, London, United Kingdom 2027"
   },
-  "https://jobs.citi.com/job/london/banking-investment-banking-full-time-analyst-london-united-kingdom-2027-applicable-for-2026-citi-su/287/100133501280": {
-    "company": "Citibank",
-    "first_seen": "2026-10-28",
-    "title": "Banking, Investment Banking, Full Time Analyst, London \u2013 United Kingdom 2027 - (Applicable for 2026 Citi Summer interns only)"
-  },
   "https://jobs.citi.com/job/london/banking-investment-banking-real-estate-summer-analyst-london-united-kingdom-2027/287/102161060528": {
     "company": "Citibank",
     "first_seen": "2026-10-19",
@@ -2099,10 +2089,20 @@
     "first_seen": "2026-12-12",
     "title": "Senior Intern - Technologist, Hardware Development Engineering (Studying Ph.D and Master's Degree)"
   },
-  "https://jobs.smartrecruiters.com/wise/744000158325650": {
-    "company": "Wise",
-    "first_seen": "2026-10-28",
-    "title": "Analytics Intern"
+  "https://jobs.smartrecruiters.com/westerndigital/744000166813359": {
+    "company": "Western Digital",
+    "first_seen": "2026-12-13",
+    "title": "Intern \u2013 Manufacturing Engineer (Studying Bachelor or Master's Degree)"
+  },
+  "https://jobs.smartrecruiters.com/westerndigital/744000166813409": {
+    "company": "Western Digital",
+    "first_seen": "2026-12-13",
+    "title": "Intern \u2013 Manufacturing Engineer (Studying Bachelor or Master's Degree)"
+  },
+  "https://jobs.smartrecruiters.com/westerndigital/744000166813459": {
+    "company": "Western Digital",
+    "first_seen": "2026-12-13",
+    "title": "Intern \u2013 Manufacturing Engineer (Studying Bachelor or Master's Degree)"
   },
   "https://jobs.smartrecruiters.com/wise/744000162358919": {
     "company": "Wise",
@@ -3364,6 +3364,11 @@
     "first_seen": "2026-09-28",
     "title": "Program Manager Intern 6M- 2027"
   },
+  "https://www.amazon.jobs/en/jobs/10562382/program-manager-intern-3-months-fy27": {
+    "company": "Amazon",
+    "first_seen": "2026-12-13",
+    "title": "Program Manager Intern (3 months) - FY27"
+  },
   "https://www.amazon.jobs/en/jobs/10563228/commissioning-program-analyst-intern-data-center-capacity-delivery-apjc": {
     "company": "Amazon",
     "first_seen": "2026-10-16",
@@ -4138,11 +4143,6 @@
     "company": "Amazon",
     "first_seen": "2026-10-27",
     "title": "Customer Acquisition Representative Intern \u2013 Summer 2027 (CAN)"
-  },
-  "https://www.amazon.jobs/en/jobs/10591833/2027-applied-science-internship-robotics-united-states": {
-    "company": "Amazon",
-    "first_seen": "2026-10-28",
-    "title": "2027 Applied Science Internship - Robotics - United States"
   },
   "https://www.amazon.jobs/en/jobs/10591956/hw-commodity-specialist-intern-data-center-sourcing-and-procurement": {
     "company": "Amazon",
@@ -5059,11 +5059,6 @@
     "first_seen": "2026-08-17",
     "title": "Data Science PhD Intern, 2027"
   },
-  "https://www.google.com/about/careers/applications/jobs/results/78252225691820742-user-experience-design-intern-summer-2027-youtube-ux": {
-    "company": "Google",
-    "first_seen": "2026-10-28",
-    "title": "User Experience Design Intern, Summer 2027, YouTube UX"
-  },
   "https://www.google.com/about/careers/applications/jobs/results/78620218489742022-mba-intern-2027-english-bahasa-indonesia": {
     "company": "Google",
     "first_seen": "2026-10-27",
@@ -5088,11 +5083,6 @@
     "company": "Google",
     "first_seen": "2026-08-24",
     "title": "Research Intern, PhD, Summer 2027"
-  },
-  "https://www.google.com/about/careers/applications/jobs/results/87534302853505734-research-scientist-phd-intern-summer-2027": {
-    "company": "Google",
-    "first_seen": "2026-10-28",
-    "title": "Research Scientist PhD Intern, Summer 2027"
   },
   "https://www.google.com/about/careers/applications/jobs/results/87678293779587782-data-center-technician-intern-2027": {
     "company": "Google",
