@@ -274,6 +274,11 @@
     "first_seen": "2026-10-19",
     "title": "GPU Software Applications Engineer Intern (3 months)"
   },
+  "https://careers.arm.com/job/shanghai/edge-ai-engineering-intern/33099/104688921040": {
+    "company": "ARM",
+    "first_seen": "2026-12-16",
+    "title": "Edge AI Engineering Intern"
+  },
   "https://careers.arm.com/job/shanghai/gpu-software-intern-software-optimisation-team/33099/104392084944": {
     "company": "ARM",
     "first_seen": "2026-12-09",
@@ -428,6 +433,16 @@
     "company": "L3Harris",
     "first_seen": "2026-12-08",
     "title": "Intern, Communications"
+  },
+  "https://careers.l3harris.com/en/job/waterdown/intern-environmental-health-and-safety-waterdown-can/4832/100667892496": {
+    "company": "L3Harris",
+    "first_seen": "2026-12-16",
+    "title": "Intern, Environmental Health & Safety (Waterdown, CAN)"
+  },
+  "https://careers.l3harris.com/en/job/waterdown/manufacturing-engineering-intern-service-co-op/4832/100667892528": {
+    "company": "L3Harris",
+    "first_seen": "2026-12-16",
+    "title": "Manufacturing Engineering  Intern - Service Co-op"
   },
   "https://careers.nba.com": {
     "company": "NBA",
@@ -1019,6 +1034,11 @@
     "first_seen": "2026-12-07",
     "title": "Internship - Applied Machine Learning - Developer Publications Intelligence"
   },
+  "https://jobs.apple.com/en-us/details/200698170": {
+    "company": "Apple",
+    "first_seen": "2026-12-16",
+    "title": "Machine Learning Engineer Intern - Speech Synthesis and Audio Understanding"
+  },
   "https://jobs.apple.com/en-us/details/200698383": {
     "company": "Apple",
     "first_seen": "2026-12-09",
@@ -1029,55 +1049,10 @@
     "first_seen": "2026-12-09",
     "title": "Machine Learning Engineer Intern (Search) MLPT"
   },
-  "https://jobs.boeing.com/job/bristol/finance-intern-12-months-placement/185/100464594192": {
-    "company": "Boeing",
-    "first_seen": "2026-10-31",
-    "title": "Finance Intern - 12 Months Placement"
-  },
-  "https://jobs.boeing.com/job/bristol/finance-intern-accounting-12-month-placement/185/100464595120": {
-    "company": "Boeing",
-    "first_seen": "2026-10-31",
-    "title": "Finance Intern (Accounting) - 12 Month Placement"
-  },
-  "https://jobs.boeing.com/job/bristol/human-resources-services-specialist-intern-12-months-placement/185/100464600672": {
-    "company": "Boeing",
-    "first_seen": "2026-10-31",
-    "title": "Human Resources Services Specialist Intern - 12 Months Placement"
-  },
-  "https://jobs.boeing.com/job/bristol/supply-chain-management-intern-fixed-wing-12-month-placement/185/100464598192": {
-    "company": "Boeing",
-    "first_seen": "2026-10-31",
-    "title": "Supply Chain Management Intern (Fixed Wing) - 12 Month Placement"
-  },
-  "https://jobs.boeing.com/job/bristol/talent-acquisition-intern-12-month-placement/185/100485360496": {
-    "company": "Boeing",
-    "first_seen": "2026-10-31",
-    "title": "Talent Acquisition Intern - 12 Month Placement"
-  },
-  "https://jobs.boeing.com/job/crawley/simulator-engineering-intern-12-month-placement/185/100464597232": {
-    "company": "Boeing",
-    "first_seen": "2026-10-31",
-    "title": "Simulator Engineering Intern - 12 Month Placement"
-  },
   "https://jobs.boeing.com/job/dublin/engineering-intern-january-2027/185/100629633696": {
     "company": "Boeing",
     "first_seen": "2026-11-03",
     "title": "Engineering Intern - January 2027"
-  },
-  "https://jobs.boeing.com/job/frimley/pmo-analyst-intern-12-month-placement/185/100464600704": {
-    "company": "Boeing",
-    "first_seen": "2026-10-31",
-    "title": "PMO Analyst Intern - 12 Month Placement"
-  },
-  "https://jobs.boeing.com/job/frimley/program-management-intern-12-month-placement/185/100464594288": {
-    "company": "Boeing",
-    "first_seen": "2026-10-31",
-    "title": "Program Management Intern- 12 Month Placement"
-  },
-  "https://jobs.boeing.com/job/gosport/supply-chain-management-intern-vertical-lift-12-month-placement/185/100464598128": {
-    "company": "Boeing",
-    "first_seen": "2026-10-31",
-    "title": "Supply Chain Management Intern (Vertical Lift) - 12 Month Placement"
   },
   "https://jobs.boeing.com/job/lossiemouth/test-and-evaluation-intern-2027-12-month-placement/185/103739522960": {
     "company": "Boeing",
@@ -1089,15 +1064,15 @@
     "first_seen": "2026-12-02",
     "title": "Engineering Intern"
   },
-  "https://jobs.boeing.com/job/welwyn-garden-city/support-engineering-data-intern-12-month-placement/185/100464596464": {
-    "company": "Boeing",
-    "first_seen": "2026-10-31",
-    "title": "Support Engineering Data Intern- 12 Month Placement"
-  },
   "https://jobs.citi.com/job/amsterdam/banking-commercial-banking-summer-analyst-amsterdam-the-netherlands-2027/287/102161080560": {
     "company": "Citibank",
     "first_seen": "2026-10-19",
     "title": "Banking, Commercial Banking, Summer Analyst, Amsterdam - The Netherlands 2027"
+  },
+  "https://jobs.citi.com/job/belfast/human-resources-full-time-analyst-united-kingdom-belfast-2027-2026-summer-intern-converts-only/287/104681046416": {
+    "company": "Citibank",
+    "first_seen": "2026-12-16",
+    "title": "Human Resources - Full-Time Analyst, United Kingdom - Belfast, 2027 (2026 Summer Intern Converts Only)"
   },
   "https://jobs.citi.com/job/belfast/human-resources-summer-analyst-united-kingdom-belfast-2027/287/103079944480": {
     "company": "Citibank",
@@ -1303,6 +1278,11 @@
     "company": "Citibank",
     "first_seen": "2026-11-11",
     "title": "Banking \u2013 Corporate Banking, Internship, S\u00e3o Paulo \u2013 Brazil, 2027"
+  },
+  "https://jobs.citi.com/job/sao-paulo/client-credit-internship-sao-paulo-brazil-2027/287/104691449584": {
+    "company": "Citibank",
+    "first_seen": "2026-12-16",
+    "title": "Client \u2013 Credit, Internship, S\u00e3o Paulo - Brazil, 2027"
   },
   "https://jobs.citi.com/job/sao-paulo/services-treasury-and-trade-solutions-internship-sao-paulo-brazil-2027/287/102860944544": {
     "company": "Citibank",
@@ -1779,11 +1759,6 @@
     "first_seen": "2026-11-20",
     "title": "Security Software Engineer Intern"
   },
-  "https://jobs.smartrecruiters.com/ubisoft2/744000154392949": {
-    "company": "Ubisoft",
-    "first_seen": "2026-10-08",
-    "title": "VFX Artist Intern"
-  },
   "https://jobs.smartrecruiters.com/ubisoft2/744000159636388": {
     "company": "Ubisoft",
     "first_seen": "2026-11-04",
@@ -1858,36 +1833,6 @@
     "company": "Western Digital",
     "first_seen": "2026-10-29",
     "title": "Internship - Data Engineering "
-  },
-  "https://jobs.smartrecruiters.com/westerndigital/744000158890939": {
-    "company": "Western Digital",
-    "first_seen": "2026-10-31",
-    "title": "Intern \u2013 Manufacturing Engineer (Studying Bachelor or Master's Degree)"
-  },
-  "https://jobs.smartrecruiters.com/westerndigital/744000158890989": {
-    "company": "Western Digital",
-    "first_seen": "2026-10-31",
-    "title": "Intern \u2013 Manufacturing Engineer (Studying Bachelor or Master's Degree)"
-  },
-  "https://jobs.smartrecruiters.com/westerndigital/744000158891099": {
-    "company": "Western Digital",
-    "first_seen": "2026-10-31",
-    "title": "Intern \u2013 Manufacturing Engineer (Studying Bachelor or Master's Degree)"
-  },
-  "https://jobs.smartrecruiters.com/westerndigital/744000158891149": {
-    "company": "Western Digital",
-    "first_seen": "2026-10-31",
-    "title": "Intern \u2013 Manufacturing Engineer (Studying Bachelor or Master's Degree)"
-  },
-  "https://jobs.smartrecruiters.com/westerndigital/744000158891154": {
-    "company": "Western Digital",
-    "first_seen": "2026-10-31",
-    "title": "Intern \u2013 Manufacturing Engineer (Studying Bachelor or Master's Degree)"
-  },
-  "https://jobs.smartrecruiters.com/westerndigital/744000158891279": {
-    "company": "Western Digital",
-    "first_seen": "2026-10-31",
-    "title": "Intern \u2013 Manufacturing Engineer (Studying Bachelor or Master's Degree)"
   },
   "https://jobs.smartrecruiters.com/westerndigital/744000159562109": {
     "company": "Western Digital",
@@ -1983,6 +1928,11 @@
     "company": "Western Digital",
     "first_seen": "2026-12-15",
     "title": "Senior Intern - Technologist, Hardware Development Engineering (Studying Ph.D and Master's Degree)"
+  },
+  "https://jobs.smartrecruiters.com/westerndigital/744000167364669": {
+    "company": "Western Digital",
+    "first_seen": "2026-12-16",
+    "title": "Intern, Firmware Engineering"
   },
   "https://jobs.smartrecruiters.com/wise/744000162358919": {
     "company": "Wise",
@@ -3174,6 +3124,11 @@
     "first_seen": "2026-09-25",
     "title": "Program Manager Intern ESP 2027"
   },
+  "https://www.amazon.jobs/en/jobs/10560289/operations-human-resources-partner-intern-6-months-2027": {
+    "company": "Amazon",
+    "first_seen": "2026-12-16",
+    "title": "Operations Human Resources Partner Intern (6 Months) - 2027"
+  },
   "https://www.amazon.jobs/en/jobs/10560298/operations-human-resources-partner-intern-6-months-2027": {
     "company": "Amazon",
     "first_seen": "2026-09-25",
@@ -3472,11 +3427,6 @@
   "https://www.amazon.jobs/en/jobs/10571718/system-engineer-internship-2027-6-months-esc-managed-operations": {
     "company": "Amazon",
     "first_seen": "2026-12-09",
-    "title": "System Engineer internship 2027 (6 months), ESC Managed Operations"
-  },
-  "https://www.amazon.jobs/en/jobs/10571720/system-engineer-internship-2027-6-months-esc-managed-operations": {
-    "company": "Amazon",
-    "first_seen": "2026-10-07",
     "title": "System Engineer internship 2027 (6 months), ESC Managed Operations"
   },
   "https://www.amazon.jobs/en/jobs/10571815/logistics-specialist-2027-internship": {
@@ -3994,10 +3944,10 @@
     "first_seen": "2026-12-02",
     "title": "\u3010Class of 2028 & 2029 | Internship\u3011Program Manager Intern"
   },
-  "https://www.amazon.jobs/en/jobs/10592089/public-policy-manager-intern-q2-2027-eu-public-policy-team": {
+  "https://www.amazon.jobs/en/jobs/10592089/emea-public-policy-manager-intern-q2-2027-emea-public-policy-team": {
     "company": "Amazon",
-    "first_seen": "2026-10-29",
-    "title": "Public Policy Manager Intern \u2013 Q2 2027, EU Public Policy team "
+    "first_seen": "2026-12-16",
+    "title": "EMEA Public Policy Manager Intern \u2013 Q2 2027, EMEA Public Policy team "
   },
   "https://www.amazon.jobs/en/jobs/10592104/2027-software-dev-engineer-intern-tel-aviv-israel": {
     "company": "Amazon",
@@ -4993,6 +4943,11 @@
     "company": "ING",
     "first_seen": "2026-11-30",
     "title": "Internship Loan Distribution Group - ING Capital Markets & Advisory"
+  },
+  "https://www.ing.jobs/en/job/amsterdam/internship-portfoliomanagement-business-banking/3121/47825003328": {
+    "company": "ING",
+    "first_seen": "2026-12-16",
+    "title": "Internship Portfoliomanagement Business Banking"
   },
   "https://www.ing.jobs/en/job/beijing-municipality/intern-finance-beijing/3121/47050048768": {
     "company": "ING",
