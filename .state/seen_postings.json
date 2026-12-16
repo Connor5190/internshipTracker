@@ -109,11 +109,6 @@
     "first_seen": "2026-10-05",
     "title": "Data Engineer Intern, 2027 Summer U.S."
   },
-  "https://campus-globalcareers-atlassian.icims.com/jobs/26275/software-engineer-intern%2c-2027-canada/job": {
-    "company": "Atlassian",
-    "first_seen": "2026-09-02",
-    "title": "Software Engineer Intern, 2027 Canada"
-  },
   "https://campus.bankofamerica.com/": {
     "company": "Bank of America",
     "first_seen": "2026-11-01",
@@ -438,11 +433,6 @@
     "company": "NBA",
     "first_seen": "2026-09-17",
     "title": "page mentions it: \u201c\u2026Start Year: 2012 I started at the NBA in the summer of 2010 as a Creative Services intern and was hired in 2012. The NBA Internship\u2026\u201d"
-  },
-  "https://careers.newyorklife.com/careers": {
-    "company": "New York Life",
-    "first_seen": "2026-10-25",
-    "title": "page mentions it: \u201c\u2026e time for yourself and your loved ones. Enjoy reduced working hours during the summer months.\", \"title\": \"Summer Flex Time\"}], \"customContent\": {\"positionSections\":\u2026\u201d"
   },
   "https://careers.playstation.com/": {
     "company": "Sony Interactive Entertainment",
@@ -1189,11 +1179,6 @@
     "first_seen": "2026-10-23",
     "title": "Technology, Application Development, Summer Analyst, Irving - USA, 2027"
   },
-  "https://jobs.citi.com/job/irving/technology-cyber-security-summer-analyst-irving-usa-2027/287/102340900160": {
-    "company": "Citibank",
-    "first_seen": "2026-10-23",
-    "title": "Technology, Cyber Security, Summer Analyst, Irving - USA, 2027"
-  },
   "https://jobs.citi.com/job/istanbul/long-term-internship-investment-banking-turkey-istanbul-2027/287/102165112096": {
     "company": "Citibank",
     "first_seen": "2026-10-19",
@@ -1364,11 +1349,6 @@
     "first_seen": "2026-10-19",
     "title": "Wealth - Private Bank, Summer Analyst,  Singapore, 2027"
   },
-  "https://jobs.citi.com/job/stockholm/banking-commercial-banking-summer-analyst-stockholm-sweden-2027/287/102161080544": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Banking, Commercial Banking, Summer Analyst, Stockholm - Sweden 2027"
-  },
   "https://jobs.citi.com/job/tampa/functions-finance-summer-associate-tampa-usa-2027/287/102161060320": {
     "company": "Citibank",
     "first_seen": "2026-10-19",
@@ -1383,6 +1363,11 @@
     "company": "Citibank",
     "first_seen": "2026-11-24",
     "title": "Technology - Application Development, Summer Analyst, Warsaw 2027"
+  },
+  "https://jobs.citi.com/job/wilmington/u-s-consumer-cards-summer-analyst-wilmington-de-usa-2027/287/103579436560": {
+    "company": "Citibank",
+    "first_seen": "2026-12-15",
+    "title": "U.S. Consumer Cards Summer Analyst, Wilmington, DE - USA 2027"
   },
   "https://jobs.citizensbank.com/job/houston/2027-commercial-summer-intern-houston-tx/288/100363712496": {
     "company": "Citizens Financial Group",
@@ -1799,11 +1784,6 @@
     "first_seen": "2026-10-08",
     "title": "VFX Artist Intern"
   },
-  "https://jobs.smartrecruiters.com/ubisoft2/744000157801488": {
-    "company": "Ubisoft",
-    "first_seen": "2026-10-28",
-    "title": "Intern IT Technician (6-months contract)"
-  },
   "https://jobs.smartrecruiters.com/ubisoft2/744000159636388": {
     "company": "Ubisoft",
     "first_seen": "2026-11-04",
@@ -2133,6 +2113,11 @@
     "company": "Barclays",
     "first_seen": "2026-11-02",
     "title": "2027 Customer and Digital - Data and Analytics Summer Internship Programme London"
+  },
+  "https://search.jobs.barclays/job/london/2027-customer-and-digital-data-science-summer-internship-programme-london/13015/104643987664": {
+    "company": "Barclays",
+    "first_seen": "2026-12-15",
+    "title": "2027 Customer and Digital - Data Science Summer Internship Programme London"
   },
   "https://search.jobs.barclays/job/london/2027-operations-analyst-summer-internship-programme-london/13015/100411086240": {
     "company": "Barclays",
@@ -2754,10 +2739,10 @@
     "first_seen": "2026-09-10",
     "title": "Industrial Development Engineer Intern/Co-op, ROBOTICS - 2027"
   },
-  "https://www.amazon.jobs/en/jobs/10537436/operations-engineering-intern-start-date-q1-2027": {
+  "https://www.amazon.jobs/en/jobs/10537442/operations-engineering-intern-start-date-q3-2027": {
     "company": "Amazon",
-    "first_seen": "2026-10-30",
-    "title": "Operations Engineering Intern -  start date Q1 2027 "
+    "first_seen": "2026-12-15",
+    "title": "Operations Engineering Intern -  start date Q3 2027 "
   },
   "https://www.amazon.jobs/en/jobs/10537736/technical-program-manager-intern-2027": {
     "company": "Amazon",
@@ -3318,11 +3303,6 @@
     "company": "Amazon",
     "first_seen": "2026-09-29",
     "title": "2027 Applied Science Internship - Gen AI & Large Language Models - United States, PhD Student Science Recruiting"
-  },
-  "https://www.amazon.jobs/en/jobs/10564598/2027-applied-science-internship-recommender-systems-information-retrieval-machine-learning-united-states-phd-student-science-recruiting": {
-    "company": "Amazon",
-    "first_seen": "2026-09-29",
-    "title": "2027 Applied Science Internship - Recommender Systems/ Information Retrieval (Machine Learning) - United States, PhD Student Science Recruiting"
   },
   "https://www.amazon.jobs/en/jobs/10564599/2027-frontier-ai-robotics-internship-undergraduate-united-states-frontier-ai-robotics-frontier-ai-robotics": {
     "company": "Amazon",
@@ -4574,6 +4554,11 @@
     "first_seen": "2026-12-07",
     "title": "Risk Specialist Intern 2027"
   },
+  "https://www.amazon.jobs/en/jobs/10622146/software-engineering-intern": {
+    "company": "Amazon",
+    "first_seen": "2026-12-15",
+    "title": "Software Engineering Intern"
+  },
   "https://www.amazon.jobs/en/jobs/10622148/software-engineering-intern": {
     "company": "Amazon",
     "first_seen": "2026-12-08",
@@ -4683,6 +4668,26 @@
     "company": "Amazon",
     "first_seen": "2026-12-15",
     "title": "Cloud Hardware Development Engineer Intern (Mechanical/Thermal), Annapurna Labs - 2027"
+  },
+  "https://www.amazon.jobs/en/jobs/10629217/2027-software-dev-engineer-intern-amman-jordan": {
+    "company": "Amazon",
+    "first_seen": "2026-12-15",
+    "title": "2027 Software Dev Engineer Intern - Amman, Jordan"
+  },
+  "https://www.amazon.jobs/en/jobs/10629360/amazon-intern-program-2027-aws-tech": {
+    "company": "Amazon",
+    "first_seen": "2026-12-15",
+    "title": "Amazon Intern Program 2027 | AWS Tech"
+  },
+  "https://www.amazon.jobs/en/jobs/10629362/data-center-engineering-operations-technician-2027-internship-dceo": {
+    "company": "Amazon",
+    "first_seen": "2026-12-15",
+    "title": "Data Center Engineering Operations Technician - 2027 Internship, DCEO"
+  },
+  "https://www.amazon.jobs/en/jobs/10630537/2027-mba-business-developer-summer-intern-corporate-business-development-corpbd": {
+    "company": "Amazon",
+    "first_seen": "2026-12-15",
+    "title": "2027 MBA Business Developer Summer Intern, Corporate Business Development (CorpBD)"
   },
   "https://www.amazon.jobs/en/jobs/3181151/operations-intern-auta": {
     "company": "Amazon",
@@ -4804,11 +4809,6 @@
     "first_seen": "2026-08-20",
     "title": "Software Engineering Intern, PhD, Summer 2027"
   },
-  "https://www.google.com/about/careers/applications/jobs/results/107087730147500742-software-engineering-phd-intern-2027": {
-    "company": "Google",
-    "first_seen": "2026-08-17",
-    "title": "Software Engineering PhD Intern, 2027"
-  },
   "https://www.google.com/about/careers/applications/jobs/results/109375266236572358-silicon-engineering-intern-phd-summer-2027": {
     "company": "Google",
     "first_seen": "2026-09-07",
@@ -4864,16 +4864,6 @@
     "first_seen": "2026-10-28",
     "title": "Research Intern, PhD, Summer 2027"
   },
-  "https://www.google.com/about/careers/applications/jobs/results/132296786214560454-business-intern-2027-english": {
-    "company": "Google",
-    "first_seen": "2026-10-15",
-    "title": "Business Intern, 2027 (English)"
-  },
-  "https://www.google.com/about/careers/applications/jobs/results/133355062935069382-hardwaresilicon-engineering-phd-intern-2027": {
-    "company": "Google",
-    "first_seen": "2026-08-17",
-    "title": "Hardware/Silicon Engineering PhD Intern, 2027"
-  },
   "https://www.google.com/about/careers/applications/jobs/results/134577198026629830-business-data-scientist-intern-phd-summer-2027": {
     "company": "Google",
     "first_seen": "2026-09-14",
@@ -4919,35 +4909,10 @@
     "first_seen": "2026-11-16",
     "title": "Hardware Engineering Intern, 2027"
   },
-  "https://www.google.com/about/careers/applications/jobs/results/73321728058499782-data-science-phd-intern-2027": {
-    "company": "Google",
-    "first_seen": "2026-08-17",
-    "title": "Data Science PhD Intern, 2027"
-  },
-  "https://www.google.com/about/careers/applications/jobs/results/74389446190867142-data-science-phd-intern-2027": {
-    "company": "Google",
-    "first_seen": "2026-09-03",
-    "title": "Data Science PhD Intern, 2027"
-  },
-  "https://www.google.com/about/careers/applications/jobs/results/74922616988541638-parttime-software-engineering-phd-intern-2027": {
-    "company": "Google",
-    "first_seen": "2026-08-17",
-    "title": "Part-Time Software Engineering PhD Intern, 2027"
-  },
-  "https://www.google.com/about/careers/applications/jobs/results/77684590197514950-data-science-phd-intern-2027": {
-    "company": "Google",
-    "first_seen": "2026-08-17",
-    "title": "Data Science PhD Intern, 2027"
-  },
   "https://www.google.com/about/careers/applications/jobs/results/78620218489742022-mba-intern-2027-english-bahasa-indonesia": {
     "company": "Google",
     "first_seen": "2026-10-27",
     "title": "MBA Intern, 2027 (English, Bahasa Indonesia)"
-  },
-  "https://www.google.com/about/careers/applications/jobs/results/80037545080955590-software-engineering-phd-intern-2027": {
-    "company": "Google",
-    "first_seen": "2026-10-02",
-    "title": "Software Engineering PhD Intern, 2027"
   },
   "https://www.google.com/about/careers/applications/jobs/results/82387470938710726-numerical-simulation-intern-phd-summer-2027": {
     "company": "Google",
@@ -4964,11 +4929,6 @@
     "first_seen": "2026-11-16",
     "title": "Data Center Technician Intern, 2027"
   },
-  "https://www.google.com/about/careers/applications/jobs/results/88486192428786374-parttime-research-scientist-phd-intern-2027": {
-    "company": "Google",
-    "first_seen": "2026-08-17",
-    "title": "Part-Time Research Scientist PhD Intern, 2027"
-  },
   "https://www.google.com/about/careers/applications/jobs/results/89965613241246406-data-scientist-research-intern-phd-summer-2027": {
     "company": "Google",
     "first_seen": "2026-09-14",
@@ -4978,11 +4938,6 @@
     "company": "Google",
     "first_seen": "2026-08-24",
     "title": "Software Engineering Intern, PhD, Summer 2027"
-  },
-  "https://www.google.com/about/careers/applications/jobs/results/93078491720753862-software-engineering-phd-intern-2027": {
-    "company": "Google",
-    "first_seen": "2026-08-18",
-    "title": "Software Engineering PhD Intern, 2027"
   },
   "https://www.google.com/about/careers/applications/jobs/results/94500213674123974-silicon-engineering-intern-2027": {
     "company": "Google",
