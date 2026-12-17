@@ -119,6 +119,11 @@
     "first_seen": "2026-09-22",
     "title": "AI Demand Intelligence Intern, 2027 Summer U.S."
   },
+  "https://careers-americas.icims.com/jobs/26844/ai-demand-marketing-intern-%28gdc-ai-lab%29%2c-2027-summer-u.s./job": {
+    "company": "Atlassian",
+    "first_seen": "2026-12-16",
+    "title": "AI Demand Marketing Intern (GDC AI Lab), 2027 Summer U.S."
+  },
   "https://careers-americas.icims.com/jobs/26845/mba-product-marketing-manager-intern--enterprise%2c-2027-summer-u.s./job": {
     "company": "Atlassian",
     "first_seen": "2026-11-17",
@@ -128,11 +133,6 @@
     "company": "Atlassian",
     "first_seen": "2026-09-22",
     "title": "Marketing Business Operations Intern, 2027 Summer U.S."
-  },
-  "https://careers-americas.icims.com/jobs/26847/customer-engagement-marketing-intern%2c-2027-summer-u.s./job": {
-    "company": "Atlassian",
-    "first_seen": "2026-09-22",
-    "title": "Customer Engagement Marketing Intern, 2027 Summer U.S."
   },
   "https://careers-americas.icims.com/jobs/27223/social-media-intern%2c-2027-summer-u.s./job": {
     "company": "Atlassian",
@@ -639,6 +639,11 @@
     "first_seen": "2026-12-03",
     "title": "Summer 2027: R&D Engineer Intern - FPGA Logic Synthesis"
   },
+  "https://careers.synopsys.com/job/sunnyvale/summer-2027-r-and-d-engineering-internship/44408/104694255056": {
+    "company": "Synopsys",
+    "first_seen": "2026-12-16",
+    "title": "Summer 2027 R&D Engineering Internship"
+  },
   "https://careers.synopsys.com/job/sunnyvale/summer-2027-r-and-d-intern-ai-driven-fpga/44408/104330976512": {
     "company": "Synopsys",
     "first_seen": "2026-12-08",
@@ -1018,6 +1023,11 @@
     "company": "Apple",
     "first_seen": "2026-12-03",
     "title": "Intern - Adaptive Modeling Speech"
+  },
+  "https://jobs.apple.com/en-us/details/200697655": {
+    "company": "Apple",
+    "first_seen": "2026-12-16",
+    "title": "Reliability Engineer Intern "
   },
   "https://jobs.apple.com/en-us/details/200697663": {
     "company": "Apple",
@@ -1633,6 +1643,16 @@
     "company": "Arista Networks",
     "first_seen": "2026-11-12",
     "title": "Internal Auditor Intern"
+  },
+  "https://jobs.smartrecruiters.com/aristanetworks/744000167518499": {
+    "company": "Arista Networks",
+    "first_seen": "2026-12-16",
+    "title": "HR Internship"
+  },
+  "https://jobs.smartrecruiters.com/aristanetworks/744000167518734": {
+    "company": "Arista Networks",
+    "first_seen": "2026-12-16",
+    "title": "HR Internship"
   },
   "https://jobs.smartrecruiters.com/servicenow/744000159255618": {
     "company": "ServiceNow",
@@ -3254,11 +3274,6 @@
     "first_seen": "2026-09-29",
     "title": "2027 Applied Science Internship - Canada, PhD Student Science Recruiting"
   },
-  "https://www.amazon.jobs/en/jobs/10564589/2027-applied-science-internship-gen-ai-large-language-models-united-states-phd-student-science-recruiting": {
-    "company": "Amazon",
-    "first_seen": "2026-09-29",
-    "title": "2027 Applied Science Internship - Gen AI & Large Language Models - United States, PhD Student Science Recruiting"
-  },
   "https://www.amazon.jobs/en/jobs/10564599/2027-frontier-ai-robotics-internship-undergraduate-united-states-frontier-ai-robotics-frontier-ai-robotics": {
     "company": "Amazon",
     "first_seen": "2026-10-22",
@@ -3427,6 +3442,11 @@
   "https://www.amazon.jobs/en/jobs/10571718/system-engineer-internship-2027-6-months-esc-managed-operations": {
     "company": "Amazon",
     "first_seen": "2026-12-09",
+    "title": "System Engineer internship 2027 (6 months), ESC Managed Operations"
+  },
+  "https://www.amazon.jobs/en/jobs/10571720/system-engineer-internship-2027-6-months-esc-managed-operations": {
+    "company": "Amazon",
+    "first_seen": "2026-12-16",
     "title": "System Engineer internship 2027 (6 months), ESC Managed Operations"
   },
   "https://www.amazon.jobs/en/jobs/10571815/logistics-specialist-2027-internship": {
@@ -4639,6 +4659,11 @@
     "first_seen": "2026-12-15",
     "title": "2027 MBA Business Developer Summer Intern, Corporate Business Development (CorpBD)"
   },
+  "https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence": {
+    "company": "Amazon",
+    "first_seen": "2026-12-16",
+    "title": "NLP Engineer Intern - Summer 2027, Artificial General Intelligence"
+  },
   "https://www.amazon.jobs/en/jobs/3181151/operations-intern-auta": {
     "company": "Amazon",
     "first_seen": "2026-09-18",
@@ -4994,6 +5019,11 @@
     "first_seen": "2026-12-12",
     "title": "Internship - Fund Operation Oversight"
   },
+  "https://www.ing.jobs/en/job/luxembourg/internship-it-infrastructure-cybersecurity-and-project-management/3121/47829349312": {
+    "company": "ING",
+    "first_seen": "2026-12-16",
+    "title": "INTERNSHIP - IT Infrastructure, Cybersecurity & Project Management"
+  },
   "https://www.ing.jobs/en/job/luxembourg/internship-legal/3121/46651023872": {
     "company": "ING",
     "first_seen": "2026-11-05",
@@ -5108,6 +5138,11 @@
     "company": "Charles Schwab",
     "first_seen": "2026-11-10",
     "title": "2027 Charles Schwab Workplace Services Internship - Omaha 1"
+  },
+  "https://www.schwabjobs.com/job/southlake/2027-model-risk-software-engineering-intern-southlake-only/33727/101137965680": {
+    "company": "Charles Schwab",
+    "first_seen": "2026-12-16",
+    "title": "2027 Model Risk Software Engineering Intern (Southlake Only)"
   },
   "https://www.schwabjobs.com/job/westlake/2027-corporate-development-and-products-intern/33727/103221565648": {
     "company": "Charles Schwab",
