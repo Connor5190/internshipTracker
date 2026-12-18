@@ -424,11 +424,6 @@
     "first_seen": "2026-12-07",
     "title": "Summer 2027: R&D Software Engineering Intern, RedHawk-SC"
   },
-  "https://careers.synopsys.com/job/bengaluru/formal-verification-internship/44408/102756615200": {
-    "company": "Synopsys",
-    "first_seen": "2026-11-02",
-    "title": "Formal Verification Internship"
-  },
   "https://careers.synopsys.com/job/bengaluru/formal-verification-internship/44408/103473196624": {
     "company": "Synopsys",
     "first_seen": "2026-11-18",
@@ -468,6 +463,11 @@
     "company": "Synopsys",
     "first_seen": "2026-12-17",
     "title": "Simulation & Analysis R&D Engineering Summer 2027 Internship"
+  },
+  "https://careers.synopsys.com/job/chengdu/r-and-d-software-engineering-intern/44408/104754888112": {
+    "company": "Synopsys",
+    "first_seen": "2026-12-18",
+    "title": "R&D Software Engineering Intern"
   },
   "https://careers.synopsys.com/job/exton/summer-2027-r-and-d-software-engineering-internship/44408/104355756816": {
     "company": "Synopsys",
@@ -528,6 +528,26 @@
     "company": "Synopsys",
     "first_seen": "2026-12-03",
     "title": "AI for Analog Design Internship"
+  },
+  "https://careers.synopsys.com/job/porto-salvo/master-thesis-internship-a-multi-mode-ring-oscillator-complementary-temperature-compensator-circuit/44408/104768083040": {
+    "company": "Synopsys",
+    "first_seen": "2026-12-18",
+    "title": "Master Thesis internship | A multi-mode ring oscillator complementary temperature compensator circuit"
+  },
+  "https://careers.synopsys.com/job/porto-salvo/master-thesis-internship-a-physically-unclonable-function-puf/44408/104768083072": {
+    "company": "Synopsys",
+    "first_seen": "2026-12-18",
+    "title": "Master Thesis internship | A Physically Unclonable Function (PUF)"
+  },
+  "https://careers.synopsys.com/job/porto-salvo/master-thesis-internship-design-and-implementation-of-a-self-cascoded-folded-cascode-amplifier-for-/44408/104768083024": {
+    "company": "Synopsys",
+    "first_seen": "2026-12-18",
+    "title": "Master Thesis internship | Design and Implementation of a Self-Cascoded Folded Cascode Amplifier for LDO Applications"
+  },
+  "https://careers.synopsys.com/job/porto-salvo/master-thesis-internship-lc-vco-gain-calibration/44408/104768083056": {
+    "company": "Synopsys",
+    "first_seen": "2026-12-18",
+    "title": "Master Thesis internship | LC VCO gain calibration"
   },
   "https://careers.synopsys.com/job/seongnam-si/technical-engineering-internship-19779/44408/103542649344": {
     "company": "Synopsys",
@@ -729,11 +749,6 @@
     "first_seen": "2026-11-05",
     "title": "Apple Finance Intern (GBS R2R) - Shanghai"
   },
-  "https://jobs.apple.com/en-us/details/200691801": {
-    "company": "Apple",
-    "first_seen": "2026-11-02",
-    "title": "Generative AI Research Intern - Image-to-Video Diffusion"
-  },
   "https://jobs.apple.com/en-us/details/200691891": {
     "company": "Apple",
     "first_seen": "2026-11-10",
@@ -743,21 +758,6 @@
     "company": "Apple",
     "first_seen": "2026-11-10",
     "title": "Global Sourcing and Supply Manager, Intern"
-  },
-  "https://jobs.apple.com/en-us/details/200692415": {
-    "company": "Apple",
-    "first_seen": "2026-11-02",
-    "title": "Finance Data Analyst Intern (6-month Full-time)"
-  },
-  "https://jobs.apple.com/en-us/details/200692642": {
-    "company": "Apple",
-    "first_seen": "2026-11-02",
-    "title": " Internship -  Machine Learning Research (recurrent models | generative models |  interpretability)"
-  },
-  "https://jobs.apple.com/en-us/details/200692868": {
-    "company": "Apple",
-    "first_seen": "2026-11-02",
-    "title": "AI Research Intern - Foundation Models & Multimodal Intelligence"
   },
   "https://jobs.apple.com/en-us/details/200692892": {
     "company": "Apple",
@@ -1024,6 +1024,11 @@
     "first_seen": "2026-12-17",
     "title": "AI Developer Intern - LLM"
   },
+  "https://jobs.apple.com/en-us/details/200699899": {
+    "company": "Apple",
+    "first_seen": "2026-12-18",
+    "title": "Software Engineer Intern \u2013 AI & Data Platforms (AiDP), London\u2028"
+  },
   "https://jobs.boeing.com/job/dublin/engineering-intern-january-2027/185/100629633696": {
     "company": "Boeing",
     "first_seen": "2026-11-03",
@@ -1149,20 +1154,10 @@
     "first_seen": "2026-10-19",
     "title": "Banking - Commercial Banking, Summer Analyst, Hong Kong \u2013 APAC, 2027"
   },
-  "https://jobs.citi.com/job/london/banking-investment-banking-financial-institution-group-fig-summer-analyst-london-united-kingdom-2027/287/102161060416": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Banking, Investment Banking - Financial Institution Group (FIG), Summer Analyst, London, United Kingdom 2027"
-  },
   "https://jobs.citi.com/job/london/banking-investment-banking-real-estate-summer-analyst-london-united-kingdom-2027/287/102161060528": {
     "company": "Citibank",
     "first_seen": "2026-10-19",
     "title": "Banking, Investment Banking, Real Estate, Summer Analyst, London, United Kingdom 2027"
-  },
-  "https://jobs.citi.com/job/london/banking-investment-banking-summer-analyst-london-united-kingdom-2027/287/100315643136": {
-    "company": "Citibank",
-    "first_seen": "2026-11-02",
-    "title": "Banking, Investment Banking, Summer Analyst, London \u2013 United Kingdom 2027"
   },
   "https://jobs.citi.com/job/london/client-citi-research-summer-analyst-london-united-kingdom-2027/287/102161055920": {
     "company": "Citibank",
@@ -1239,6 +1234,11 @@
     "first_seen": "2026-11-20",
     "title": "U.S. Consumer Cards Summer Analyst, New York - USA 2027"
   },
+  "https://jobs.citi.com/job/ribeirao-preto/banking-commercial-banking-internship-ribeirao-preto-brazil-2027/287/104759106816": {
+    "company": "Citibank",
+    "first_seen": "2026-12-18",
+    "title": "Banking \u2013 Commercial Banking, Internship, Ribeir\u00e3o Preto \u2013 Brazil, 2027"
+  },
   "https://jobs.citi.com/job/san-francisco/banking-commercial-banking-summer-analyst-san-francisco-us-2027/287/89631582096": {
     "company": "Citibank",
     "first_seen": "2026-11-19",
@@ -1252,6 +1252,11 @@
   "https://jobs.citi.com/job/sao-paulo/banking-corporate-banking-internship-sao-paulo-brazil-2027/287/103161184400": {
     "company": "Citibank",
     "first_seen": "2026-11-11",
+    "title": "Banking \u2013 Corporate Banking, Internship, S\u00e3o Paulo \u2013 Brazil, 2027"
+  },
+  "https://jobs.citi.com/job/sao-paulo/banking-corporate-banking-internship-sao-paulo-brazil-2027/287/104759106896": {
+    "company": "Citibank",
+    "first_seen": "2026-12-18",
     "title": "Banking \u2013 Corporate Banking, Internship, S\u00e3o Paulo \u2013 Brazil, 2027"
   },
   "https://jobs.citi.com/job/sao-paulo/client-credit-internship-sao-paulo-brazil-2027/287/104691449584": {
@@ -1534,11 +1539,6 @@
     "first_seen": "2026-09-29",
     "title": "Summer 2027: Strategic MBA Finance Intern, Consumer Group"
   },
-  "https://jobs.intuit.com/job/san-diego/summer-2027-strategic-sourcing-intern-customer-success-and-sales/27595/101367735056": {
-    "company": "Intuit",
-    "first_seen": "2026-09-30",
-    "title": "Summer 2027: Strategic Sourcing Intern, Customer Success & Sales,"
-  },
   "https://jobs.intuit.com/job/san-diego/summer-2027-technical-compliance-manager-intern/27595/101632992496": {
     "company": "Intuit",
     "first_seen": "2026-10-06",
@@ -1618,11 +1618,6 @@
     "company": "Arista Networks",
     "first_seen": "2026-12-16",
     "title": "HR Internship"
-  },
-  "https://jobs.smartrecruiters.com/servicenow/744000159255618": {
-    "company": "ServiceNow",
-    "first_seen": "2026-11-02",
-    "title": "Finance Intern - Undergrad Summer 2027"
   },
   "https://jobs.smartrecruiters.com/servicenow/744000161204235": {
     "company": "ServiceNow",
@@ -1979,25 +1974,10 @@
     "first_seen": "2026-09-03",
     "title": "Sales, Trading and Structuring Off Cycle Internship Programme 2027 Frankfurt"
   },
-  "https://search.jobs.barclays/job/glasgow/2027-compliance-analyst-summer-internship-programme-glasgow/13015/100411085024": {
-    "company": "Barclays",
-    "first_seen": "2026-11-02",
-    "title": "2027 Compliance Analyst Summer Internship Programme Glasgow"
-  },
   "https://search.jobs.barclays/job/glasgow/2027-customer-and-digital-data-science-summer-internship-programme-glasgow/13015/104361596960": {
     "company": "Barclays",
     "first_seen": "2026-12-09",
     "title": "2027 Customer and Digital - Data Science Summer Internship Programme Glasgow"
-  },
-  "https://search.jobs.barclays/job/glasgow/2027-human-resources-analyst-summer-internship-programme-glasgow/13015/100411085248": {
-    "company": "Barclays",
-    "first_seen": "2026-11-02",
-    "title": "2027 Human Resources Analyst Summer Internship Programme Glasgow"
-  },
-  "https://search.jobs.barclays/job/glasgow/2027-technology-developer-summer-internship-programme-glasgow/13015/100411087072": {
-    "company": "Barclays",
-    "first_seen": "2026-11-02",
-    "title": "2027 Technology Developer Summer Internship Programme Glasgow"
   },
   "https://search.jobs.barclays/job/greater-manchester/2027-retail-business-and-customer-banking-summer-internship-programme-manchester/13015/100411085920": {
     "company": "Barclays",
@@ -2014,55 +1994,20 @@
     "first_seen": "2026-11-30",
     "title": "2027 Operations Analyst Summer Internship Programme Knutsford"
   },
-  "https://search.jobs.barclays/job/knutsford/2027-retail-business-and-customer-banking-summer-internship-programme-knutsford/13015/100411085744": {
-    "company": "Barclays",
-    "first_seen": "2026-11-02",
-    "title": "2027 Retail, Business and Customer Banking Summer Internship Programme Knutsford"
-  },
   "https://search.jobs.barclays/job/knutsford/2027-technology-analyst-summer-internship-programme-knutsford/13015/100411086464": {
     "company": "Barclays",
     "first_seen": "2026-11-02",
     "title": "2027 Technology Analyst Summer Internship Programme Knutsford"
-  },
-  "https://search.jobs.barclays/job/knutsford/2027-technology-cyber-and-security-summer-internship-programme-knutsford/13015/100411085584": {
-    "company": "Barclays",
-    "first_seen": "2026-11-02",
-    "title": "2027 Technology Cyber and Security Summer Internship Programme Knutsford"
   },
   "https://search.jobs.barclays/job/knutsford/2027-technology-developer-summer-internship-programme-knutsford/13015/100411086320": {
     "company": "Barclays",
     "first_seen": "2026-11-02",
     "title": "2027 Technology Developer Summer Internship Programme Knutsford"
   },
-  "https://search.jobs.barclays/job/london/2027-compliance-analyst-summer-internship-programme-london/13015/100411084912": {
-    "company": "Barclays",
-    "first_seen": "2026-11-02",
-    "title": "2027 Compliance Analyst Summer Internship Programme London"
-  },
-  "https://search.jobs.barclays/job/london/2027-customer-and-digital-data-and-analytics-summer-internship-programme-london/13015/100411086528": {
-    "company": "Barclays",
-    "first_seen": "2026-11-02",
-    "title": "2027 Customer and Digital - Data and Analytics Summer Internship Programme London"
-  },
   "https://search.jobs.barclays/job/london/2027-customer-and-digital-data-science-summer-internship-programme-london/13015/104643987664": {
     "company": "Barclays",
     "first_seen": "2026-12-15",
     "title": "2027 Customer and Digital - Data Science Summer Internship Programme London"
-  },
-  "https://search.jobs.barclays/job/london/2027-operations-analyst-summer-internship-programme-london/13015/100411086240": {
-    "company": "Barclays",
-    "first_seen": "2026-11-02",
-    "title": "2027 Operations Analyst Summer Internship Programme London"
-  },
-  "https://search.jobs.barclays/job/london/2027-technology-analyst-summer-internship-programme-london/13015/100411086752": {
-    "company": "Barclays",
-    "first_seen": "2026-11-02",
-    "title": "2027 Technology Analyst Summer Internship Programme London"
-  },
-  "https://search.jobs.barclays/job/london/2027-technology-developer-summer-internship-programme-london/13015/100411086928": {
-    "company": "Barclays",
-    "first_seen": "2026-11-02",
-    "title": "2027 Technology Developer Summer Internship Programme London"
   },
   "https://search.jobs.barclays/job/london/client-data-and-engineering-group-summer-internship-programme-2027-london/13015/102040060528": {
     "company": "Barclays",
@@ -2078,11 +2023,6 @@
     "company": "Barclays",
     "first_seen": "2026-09-09",
     "title": "Sales, Trading and Structuring Off Cycle Internship Programme 2027 London"
-  },
-  "https://search.jobs.barclays/job/london/sustainable-finance-summer-internship-programme-2027-london/13015/102759066416": {
-    "company": "Barclays",
-    "first_seen": "2026-11-02",
-    "title": "Sustainable Finance Summer Internship Programme 2027 London"
   },
   "https://search.jobs.barclays/job/mexico-city/trading-analyst-summer-internship-program-2027-mexico-city/13015/101462770784": {
     "company": "Barclays",
@@ -2268,11 +2208,6 @@
     "company": "Amazon",
     "first_seen": "2026-08-10",
     "title": "Pathways Operations Manager Intern \u2013 Summer 2027 (Nationwide Opportunities)"
-  },
-  "https://www.amazon.jobs/en/jobs/10491293/mba-class-of-2028-internship-sr-product-manager-business-leadership-course": {
-    "company": "Amazon",
-    "first_seen": "2026-09-29",
-    "title": "\u3010MBA Class of 2028\uff0fInternship\u3011Sr Product Manager (Business Leadership Course)"
   },
   "https://www.amazon.jobs/en/jobs/10491603/2027-mba-leadership-development-program-mldp-intern": {
     "company": "Amazon",
@@ -2599,11 +2534,6 @@
     "first_seen": "2026-11-17",
     "title": "Pre-Construction Manager Lifecycle Intern Spring and Summer 2027 (Bellevue, WA)"
   },
-  "https://www.amazon.jobs/en/jobs/10532883/data-center-infrastructure-engineer-internship-2027": {
-    "company": "Amazon",
-    "first_seen": "2026-11-02",
-    "title": "Data Center Infrastructure Engineer Internship 2027"
-  },
   "https://www.amazon.jobs/en/jobs/10533938/public-policy-manager-intern-q3-2027-eu-public-policy-team": {
     "company": "Amazon",
     "first_seen": "2026-09-09",
@@ -2713,11 +2643,6 @@
     "company": "Amazon",
     "first_seen": "2026-11-17",
     "title": "Customer Solutions Manager Intern, AWSI - 2027"
-  },
-  "https://www.amazon.jobs/en/jobs/10551506/dc-security-specialist-intern-dc-security": {
-    "company": "Amazon",
-    "first_seen": "2026-09-17",
-    "title": "DC Security Specialist Intern, DC Security"
   },
   "https://www.amazon.jobs/en/jobs/10551643/account-representative-intern-6-months-german-speaker": {
     "company": "Amazon",
@@ -3164,11 +3089,6 @@
     "first_seen": "2026-12-13",
     "title": "Program Manager Intern (3 months) - FY27"
   },
-  "https://www.amazon.jobs/en/jobs/10563228/commissioning-program-analyst-intern-data-center-capacity-delivery-apjc": {
-    "company": "Amazon",
-    "first_seen": "2026-10-16",
-    "title": "Commissioning Program Analyst Intern, Data Center Capacity Delivery APJC"
-  },
   "https://www.amazon.jobs/en/jobs/10563358/associate-solutions-architect-intern-hong-kong": {
     "company": "Amazon",
     "first_seen": "2026-09-29",
@@ -3219,6 +3139,11 @@
     "first_seen": "2026-09-29",
     "title": "2027 Applied Science Internship - Canada, PhD Student Science Recruiting"
   },
+  "https://www.amazon.jobs/en/jobs/10564599/2027-frontier-ai-robotics-internship-undergraduate-united-states-frontier-ai-robotics-frontier-ai-robotics": {
+    "company": "Amazon",
+    "first_seen": "2026-12-18",
+    "title": "2027 Frontier AI & Robotics Internship (Undergraduate) - United States, Frontier AI & Robotics, Frontier AI & Robotics"
+  },
   "https://www.amazon.jobs/en/jobs/10564600/2027-applied-science-internship-united-states-phd-student-science-recruiting-frontier-ai-robotics-frontier-ai-robotics": {
     "company": "Amazon",
     "first_seen": "2026-12-17",
@@ -3243,11 +3168,6 @@
     "company": "Amazon",
     "first_seen": "2026-09-30",
     "title": "Operations Human Resources Partner Intern (6 Months) - 2027"
-  },
-  "https://www.amazon.jobs/en/jobs/10565312/operations-logistics-intern-2027-amazon-logistics": {
-    "company": "Amazon",
-    "first_seen": "2026-09-30",
-    "title": "Operations & Logistics Intern - 2027, Amazon Logistics"
   },
   "https://www.amazon.jobs/en/jobs/10565367/whs-intern": {
     "company": "Amazon",
@@ -3313,6 +3233,11 @@
     "company": "Amazon",
     "first_seen": "2026-10-02",
     "title": "Data Center Engineering Operations - 2027 Internship "
+  },
+  "https://www.amazon.jobs/en/jobs/10567734/business-analyst-intern-6-months-2027": {
+    "company": "Amazon",
+    "first_seen": "2026-12-18",
+    "title": "Business Analyst Intern (6 months) - 2027"
   },
   "https://www.amazon.jobs/en/jobs/10567744/2027-applied-scientist-internship-phd-amazon-university-talent-acquisition": {
     "company": "Amazon",
@@ -3684,11 +3609,6 @@
     "first_seen": "2026-11-03",
     "title": "Associate Solutions Architect Internship 2027"
   },
-  "https://www.amazon.jobs/en/jobs/10583592/sales-ops-intern": {
-    "company": "Amazon",
-    "first_seen": "2026-11-02",
-    "title": "Sales Ops Intern"
-  },
   "https://www.amazon.jobs/en/jobs/10584122/industrial-design-engineer-intern-summer-2027": {
     "company": "Amazon",
     "first_seen": "2026-10-20",
@@ -3844,10 +3764,10 @@
     "first_seen": "2026-10-27",
     "title": "Operations & Logistics Internship MXP3-Vercelli"
   },
-  "https://www.amazon.jobs/en/jobs/10589654/aws-commercial-sales-internship": {
+  "https://www.amazon.jobs/en/jobs/10589654/aws-commercial-sales-internship-swedish-finnish-norwegian-or-dutch": {
     "company": "Amazon",
-    "first_seen": "2026-10-27",
-    "title": " AWS Commercial Sales Internship"
+    "first_seen": "2026-12-18",
+    "title": "AWS Commercial Sales Internship (Swedish, Finnish, Norwegian or Dutch)"
   },
   "https://www.amazon.jobs/en/jobs/10589659/aws-commercial-sales-internship": {
     "company": "Amazon",
@@ -4003,16 +3923,6 @@
     "company": "Amazon",
     "first_seen": "2026-10-30",
     "title": "Amazon Intern Program 2027 | Human Resources - BETIM, MG "
-  },
-  "https://www.amazon.jobs/en/jobs/10594713/associate-engagement-manager-intern-aws-professional-services": {
-    "company": "Amazon",
-    "first_seen": "2026-11-02",
-    "title": "Associate Engagement Manager Intern, AWS Professional Services"
-  },
-  "https://www.amazon.jobs/en/jobs/10594714/associate-engagement-manager-intern-national-security-aws-professional-services": {
-    "company": "Amazon",
-    "first_seen": "2026-11-02",
-    "title": "Associate Engagement Manager Intern- National Security, AWS Professional Services "
   },
   "https://www.amazon.jobs/en/jobs/10594729/amazon-finance-rotational-program-afrp-accounting-intern-summer-2027": {
     "company": "Amazon",
@@ -4634,10 +4544,30 @@
     "first_seen": "2026-12-17",
     "title": "Software Dev Engineer Intern"
   },
+  "https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-internship-database-dbs-redshift": {
+    "company": "Amazon",
+    "first_seen": "2026-12-18",
+    "title": "Software Dev Engineer Internship, Database,  DBS Redshift"
+  },
+  "https://www.amazon.jobs/en/jobs/10631868/software-dev-engineer-internship-amazon-linux": {
+    "company": "Amazon",
+    "first_seen": "2026-12-18",
+    "title": "Software Dev Engineer Internship, Amazon Linux"
+  },
   "https://www.amazon.jobs/en/jobs/10631942/sourcing-recruiter-intern-deu2027": {
     "company": "Amazon",
     "first_seen": "2026-12-17",
     "title": "Sourcing Recruiter Intern DEU2027"
+  },
+  "https://www.amazon.jobs/en/jobs/10632879/software-dev-engineer-intern-ai-summer-2027-amazon-devices-services": {
+    "company": "Amazon",
+    "first_seen": "2026-12-18",
+    "title": "Software Dev Engineer Intern - AI (Summer 2027), Amazon Devices & Services"
+  },
+  "https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition": {
+    "company": "Amazon",
+    "first_seen": "2026-12-18",
+    "title": "2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition"
   },
   "https://www.amazon.jobs/en/jobs/3181151/operations-intern-auta": {
     "company": "Amazon",
@@ -4783,6 +4713,11 @@
     "company": "Google",
     "first_seen": "2026-08-24",
     "title": "Software Developer Intern, PhD, Summer 2027"
+  },
+  "https://www.google.com/about/careers/applications/jobs/results/116926126638408390-research-scientist-phd-intern-summer-2027": {
+    "company": "Google",
+    "first_seen": "2026-12-18",
+    "title": "Research Scientist PhD Intern, Summer 2027"
   },
   "https://www.google.com/about/careers/applications/jobs/results/117572151191446214-user-experience-engineer-intern-phd-summer-2027": {
     "company": "Google",
