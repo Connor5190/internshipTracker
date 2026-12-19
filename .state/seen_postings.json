@@ -404,6 +404,11 @@
     "first_seen": "2026-12-16",
     "title": "Manufacturing Engineering  Intern - Service Co-op"
   },
+  "https://careers.l3harris.com/en/job/waterdown/operations-test-engineering-mechanical-tooling-co-op-waterdown-can/4832/101356263296": {
+    "company": "L3Harris",
+    "first_seen": "2026-12-18",
+    "title": "Operations Test Engineering, Mechanical Tooling Co-Op (Waterdown, CAN)"
+  },
   "https://careers.nba.com": {
     "company": "NBA",
     "first_seen": "2026-09-17",
@@ -463,6 +468,11 @@
     "company": "Synopsys",
     "first_seen": "2026-12-17",
     "title": "Simulation & Analysis R&D Engineering Summer 2027 Internship"
+  },
+  "https://careers.synopsys.com/job/canonsburg/summer-2027-engineering-simulation-software-internship/44408/104777942784": {
+    "company": "Synopsys",
+    "first_seen": "2026-12-18",
+    "title": "Summer 2027 Engineering Simulation Software Internship"
   },
   "https://careers.synopsys.com/job/chengdu/r-and-d-software-engineering-intern/44408/104754888112": {
     "company": "Synopsys",
@@ -1029,6 +1039,11 @@
     "first_seen": "2026-12-18",
     "title": "Software Engineer Intern \u2013 AI & Data Platforms (AiDP), London\u2028"
   },
+  "https://jobs.apple.com/en-us/details/200701681": {
+    "company": "Apple",
+    "first_seen": "2026-12-18",
+    "title": "Internship - Data Science and Evaluation Methods, Siri Agentic Evaluation"
+  },
   "https://jobs.boeing.com/job/dublin/engineering-intern-january-2027/185/100629633696": {
     "company": "Boeing",
     "first_seen": "2026-11-03",
@@ -1344,11 +1359,6 @@
     "first_seen": "2026-11-03",
     "title": "Assortment Planning Intern - Summer 2027"
   },
-  "https://jobs.genpt.com/job/atlanta/channel-sales-intern-summer-2027/505/102351459888": {
-    "company": "Genuine Parts Company",
-    "first_seen": "2026-10-30",
-    "title": "Channel Sales Intern - Summer 2027"
-  },
   "https://jobs.genpt.com/job/atlanta/commercial-sales-operations-intern-summer-2027/505/102351459776": {
     "company": "Genuine Parts Company",
     "first_seen": "2026-10-23",
@@ -1364,25 +1374,10 @@
     "first_seen": "2026-11-21",
     "title": "Human Resources Intern-Summer 2027"
   },
-  "https://jobs.genpt.com/job/atlanta/inventory-planning-and-replenishment-intern-summer-2027/505/102344761840": {
-    "company": "Genuine Parts Company",
-    "first_seen": "2026-10-23",
-    "title": "Inventory Planning & Replenishment Intern - Summer 2027"
-  },
   "https://jobs.genpt.com/job/atlanta/product-pricing-analytics-intern-summer-2027/505/102344761856": {
     "company": "Genuine Parts Company",
     "first_seen": "2026-10-23",
     "title": "Product Pricing Analytics Intern - Summer 2027"
-  },
-  "https://jobs.genpt.com/job/atlanta/supply-chain-opex-intern-summer-2027/505/102344761792": {
-    "company": "Genuine Parts Company",
-    "first_seen": "2026-10-23",
-    "title": "Supply Chain OPEX Intern - Summer 2027"
-  },
-  "https://jobs.genpt.com/job/atlanta/supply-chain-transportation-intern-summer-2027/505/102344761872": {
-    "company": "Genuine Parts Company",
-    "first_seen": "2026-10-23",
-    "title": "Supply Chain Transportation Intern - Summer 2027"
   },
   "https://jobs.genpt.com/job/atlanta/talent-and-experience-intern-summer-2027/505/103174459392": {
     "company": "Genuine Parts Company",
@@ -1909,6 +1904,11 @@
     "first_seen": "2026-12-16",
     "title": "Intern, Firmware Engineering"
   },
+  "https://jobs.smartrecruiters.com/westerndigital/744000167945329": {
+    "company": "Western Digital",
+    "first_seen": "2026-12-18",
+    "title": "Summer 2027 Intern - Signal Processing Engineer "
+  },
   "https://jobs.smartrecruiters.com/wise/744000162358919": {
     "company": "Wise",
     "first_seen": "2026-11-18",
@@ -1949,20 +1949,10 @@
     "first_seen": "2026-09-01",
     "title": "Banking Associate Summer Internship Program 2027 Chicago"
   },
-  "https://search.jobs.barclays/job/dubai/banking-off-cycle-internship-programme-2027-dubai/13015/99719474960": {
-    "company": "Barclays",
-    "first_seen": "2026-10-27",
-    "title": "Banking Off Cycle Internship Programme 2027 Dubai"
-  },
   "https://search.jobs.barclays/job/dubai/sales-trading-and-structuring-off-cycle-internship-programme-2027-dubai/13015/103122420832": {
     "company": "Barclays",
     "first_seen": "2026-11-10",
     "title": "Sales, Trading and Structuring Off Cycle Internship Programme 2027 Dubai"
-  },
-  "https://search.jobs.barclays/job/frankfurt-am-main/banking-off-cycle-internship-programme-2027-frankfurt/13015/100066900064": {
-    "company": "Barclays",
-    "first_seen": "2026-09-02",
-    "title": "Banking Off Cycle Internship Programme 2027 Frankfurt"
   },
   "https://search.jobs.barclays/job/frankfurt-am-main/international-corporate-banking-off-cycle-internship-programme-2027-frankfurt/13015/100032500640": {
     "company": "Barclays",
@@ -2293,11 +2283,6 @@
     "company": "Amazon",
     "first_seen": "2026-08-14",
     "title": "Loss Prevention Specialist Intern 2027"
-  },
-  "https://www.amazon.jobs/en/jobs/10503471/injury-prevention-specialist-intern": {
-    "company": "Amazon",
-    "first_seen": "2026-08-17",
-    "title": "Injury Prevention Specialist Intern"
   },
   "https://www.amazon.jobs/en/jobs/10503558/class-of-2028-2029-internship-software-development-engineer-amazon-international-stores": {
     "company": "Amazon",
@@ -3444,11 +3429,6 @@
     "first_seen": "2026-10-26",
     "title": "2027 Applied Scientist Internship \u2013 PhD, Amazon University Talent Acquisition"
   },
-  "https://www.amazon.jobs/en/jobs/10575231/operations-finance-ofrp-intern-summer-2027-amazon-finance-rotational-program-afrp": {
-    "company": "Amazon",
-    "first_seen": "2026-10-09",
-    "title": "Operations Finance (OFRP) Intern - Summer 2027, Amazon Finance Rotational Program (AFRP)"
-  },
   "https://www.amazon.jobs/en/jobs/10575248/program-manager-intern-summer-2027": {
     "company": "Amazon",
     "first_seen": "2026-10-09",
@@ -3923,11 +3903,6 @@
     "company": "Amazon",
     "first_seen": "2026-10-30",
     "title": "Amazon Intern Program 2027 | Human Resources - BETIM, MG "
-  },
-  "https://www.amazon.jobs/en/jobs/10594729/amazon-finance-rotational-program-afrp-accounting-intern-summer-2027": {
-    "company": "Amazon",
-    "first_seen": "2026-11-02",
-    "title": "Amazon Finance Rotational Program (AFRP) Accounting Intern \u2013 Summer 2027"
   },
   "https://www.amazon.jobs/en/jobs/10595274/slam-computer-vision-intern-rivr": {
     "company": "Amazon",
