@@ -294,11 +294,6 @@
     "first_seen": "2026-10-16",
     "title": "Tools & Flows Applications Engineering Intern"
   },
-  "https://careers.arm.com/job/sophia-antipolis/verification-intern-solutions-engineering/33099/101751692480": {
-    "company": "ARM",
-    "first_seen": "2026-10-09",
-    "title": "Verification Intern - Solutions Engineering"
-  },
   "https://careers.blackrock.com/job/chicago/2027-quantitative-masters-internship-program-sales-and-relationship-management-institutional-wealth/45831/100661849888": {
     "company": "BlackRock",
     "first_seen": "2026-12-09",
@@ -643,6 +638,11 @@
     "company": "Synopsys",
     "first_seen": "2026-12-11",
     "title": "Summer 2027: Agentic AI for Design & Verification Intern"
+  },
+  "https://careers.synopsys.com/job/sunnyvale/summer-2027-ai-engineer-intern/44408/104940132112": {
+    "company": "Synopsys",
+    "first_seen": "2026-12-22",
+    "title": "Summer 2027 AI Engineer Intern"
   },
   "https://careers.synopsys.com/job/sunnyvale/summer-2027-ai-engineering-intern/44408/104049576736": {
     "company": "Synopsys",
@@ -1529,6 +1529,16 @@
     "first_seen": "2026-09-14",
     "title": "Summer 2027: Technical Program Manager (TPM) Intern"
   },
+  "https://jobs.intuit.com/job/petah-tikva/ai-science-intern/27595/104934256016": {
+    "company": "Intuit",
+    "first_seen": "2026-12-22",
+    "title": "AI Science Intern"
+  },
+  "https://jobs.intuit.com/job/petah-tikva/backend-engineer-intern-trust-and-safety/27595/104934256032": {
+    "company": "Intuit",
+    "first_seen": "2026-12-22",
+    "title": "BackEnd Engineer intern - Trust & Safety"
+  },
   "https://jobs.intuit.com/job/san-diego/summer-2027-mba-business-operations-intern-consumer-group/27595/101313096128": {
     "company": "Intuit",
     "first_seen": "2026-09-29",
@@ -1538,11 +1548,6 @@
     "company": "Intuit",
     "first_seen": "2026-09-29",
     "title": "Summer 2027: Strategic MBA Finance Intern, Consumer Group"
-  },
-  "https://jobs.intuit.com/job/san-diego/summer-2027-technical-compliance-manager-intern/27595/101632992496": {
-    "company": "Intuit",
-    "first_seen": "2026-10-06",
-    "title": "Summer 2027: Technical Compliance Manager Intern"
   },
   "https://jobs.intuit.com/job/toronto/winter-2027-product-design-co-op-intuit-design-system-8-months/27595/103274381168": {
     "company": "Intuit",
@@ -1618,6 +1623,11 @@
     "company": "Arista Networks",
     "first_seen": "2026-12-16",
     "title": "HR Internship"
+  },
+  "https://jobs.smartrecruiters.com/aristanetworks/744000168610169": {
+    "company": "Arista Networks",
+    "first_seen": "2026-12-22",
+    "title": "Intern - Associate Account Manager"
   },
   "https://jobs.smartrecruiters.com/servicenow/744000161204235": {
     "company": "ServiceNow",
@@ -1898,6 +1908,11 @@
     "company": "Western Digital",
     "first_seen": "2026-12-18",
     "title": "Summer 2027 Intern - Signal Processing Engineer "
+  },
+  "https://jobs.smartrecruiters.com/westerndigital/744000168625309": {
+    "company": "Western Digital",
+    "first_seen": "2026-12-22",
+    "title": "Summer 2027 Internship - Information Technology "
   },
   "https://jobs.smartrecruiters.com/wise/744000162358919": {
     "company": "Wise",
@@ -2903,11 +2918,6 @@
     "company": "Amazon",
     "first_seen": "2026-09-23",
     "title": "Process Improvement Specialist Intern - 2027  "
-  },
-  "https://www.amazon.jobs/en/jobs/10558919/operations-human-resources-partner-intern-3-12-months-2027": {
-    "company": "Amazon",
-    "first_seen": "2026-09-24",
-    "title": "Operations Human Resources Partner Intern (3 - 12 Months) - 2027"
   },
   "https://www.amazon.jobs/en/jobs/10558931/operations-human-resources-partner-intern-3-12-months-2027": {
     "company": "Amazon",
@@ -4803,6 +4813,11 @@
     "company": "ING",
     "first_seen": "2026-12-17",
     "title": "Intern Blik Vooruit program ING NL"
+  },
+  "https://www.ing.jobs/en/job/amsterdam/intern-itp-trainee-manager-team-nl/3121/47997022720": {
+    "company": "ING",
+    "first_seen": "2026-12-22",
+    "title": "Intern ITP Trainee Manager Team NL"
   },
   "https://www.ing.jobs/en/job/amsterdam/internship-at-global-fraud-prevention/3121/47196459072": {
     "company": "ING",
