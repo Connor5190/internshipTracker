@@ -469,6 +469,11 @@
     "first_seen": "2026-12-22",
     "title": "ZeBu Emulation Product Engineering internship"
   },
+  "https://careers.synopsys.com/job/da-nang/technical-engineering-intern-design-verification-internship/44408/102314761696": {
+    "company": "Synopsys",
+    "first_seen": "2026-12-28",
+    "title": "Technical Engineering Intern - Design Verification Internship"
+  },
   "https://careers.synopsys.com/job/exton/summer-2027-r-and-d-software-engineering-internship/44408/104355756816": {
     "company": "Synopsys",
     "first_seen": "2026-12-08",
@@ -804,35 +809,10 @@
     "first_seen": "2026-11-13",
     "title": "Apple Music Intern"
   },
-  "https://jobs.apple.com/en-us/details/200694476": {
-    "company": "Apple",
-    "first_seen": "2026-11-12",
-    "title": "Internship - Software Development Intern - Core OS"
-  },
-  "https://jobs.apple.com/en-us/details/200694477": {
-    "company": "Apple",
-    "first_seen": "2026-11-12",
-    "title": "Camera Software (Intern)"
-  },
   "https://jobs.apple.com/en-us/details/200694482": {
     "company": "Apple",
     "first_seen": "2026-11-20",
     "title": "Graphics Tooling and Rendering Engineering Intern"
-  },
-  "https://jobs.apple.com/en-us/details/200694489": {
-    "company": "Apple",
-    "first_seen": "2026-11-12",
-    "title": "Internship - Framebuffer Driver Engineer"
-  },
-  "https://jobs.apple.com/en-us/details/200694490": {
-    "company": "Apple",
-    "first_seen": "2026-11-12",
-    "title": "Internship - Pro Apps Machine Learning Ecosystem Engineer"
-  },
-  "https://jobs.apple.com/en-us/details/200694502": {
-    "company": "Apple",
-    "first_seen": "2026-11-12",
-    "title": "MS.c/Ph.D Process Engineering Intern, Camera Modules"
   },
   "https://jobs.apple.com/en-us/details/200695155": {
     "company": "Apple",
@@ -1044,6 +1024,16 @@
     "first_seen": "2026-12-23",
     "title": "Software Development/iOS Accessibility QA Engineer Intern"
   },
+  "https://jobs.boeing.com/job/bristol/human-resources-services-specialist-intern-12-months-placement/185/100464600672": {
+    "company": "Boeing",
+    "first_seen": "2026-12-28",
+    "title": "Human Resources Services Specialist Intern - 12 Months Placement"
+  },
+  "https://jobs.boeing.com/job/bristol/talent-acquisition-intern-12-month-placement/185/100485360496": {
+    "company": "Boeing",
+    "first_seen": "2026-12-28",
+    "title": "Talent Acquisition Intern - 12 Month Placement"
+  },
   "https://jobs.boeing.com/job/lossiemouth/test-and-evaluation-intern-2027-12-month-placement/185/103739522960": {
     "company": "Boeing",
     "first_seen": "2026-11-24",
@@ -1194,30 +1184,10 @@
     "first_seen": "2026-09-22",
     "title": "Functions - Internal Audit, Summer Analyst - Mississauga, ON 2027"
   },
-  "https://jobs.citi.com/job/mumbai/banking-commercial-banking-summer-analyst-india-apac-2027/287/103200931584": {
-    "company": "Citibank",
-    "first_seen": "2026-11-12",
-    "title": "Banking - Commercial Banking, Summer Analyst, India \u2013 APAC, 2027"
-  },
-  "https://jobs.citi.com/job/mumbai/banking-investment-banking-summer-analyst-india-apac-2027/287/103200933328": {
-    "company": "Citibank",
-    "first_seen": "2026-11-12",
-    "title": "Banking - Investment Banking, Summer Analyst, India \u2013 APAC, 2027"
-  },
   "https://jobs.citi.com/job/mumbai/citi-human-resources-summer-analyst-india-apac-2027/287/103763635840": {
     "company": "Citibank",
     "first_seen": "2026-11-25",
     "title": "Citi - Human Resources, Summer Analyst, India \u2013 APAC, 2027"
-  },
-  "https://jobs.citi.com/job/mumbai/citi-internal-audit-summer-analyst-india-apac-2027/287/103200928048": {
-    "company": "Citibank",
-    "first_seen": "2026-11-12",
-    "title": "Citi - Internal Audit, Summer Analyst, India \u2013 APAC, 2027"
-  },
-  "https://jobs.citi.com/job/mumbai/citi-markets-summer-analyst-india-apac-2027/287/103200908560": {
-    "company": "Citibank",
-    "first_seen": "2026-11-12",
-    "title": "Citi - Markets, Summer Analyst, India \u2013 APAC, 2027"
   },
   "https://jobs.citi.com/job/new-york/functions-finance-summer-associate-new-york-usa-2027/287/102161060608": {
     "company": "Citibank",
@@ -1258,6 +1228,11 @@
     "company": "Citibank",
     "first_seen": "2026-12-16",
     "title": "Client \u2013 Credit, Internship, S\u00e3o Paulo - Brazil, 2027"
+  },
+  "https://jobs.citi.com/job/sao-paulo/estagio-exclusivo-pcd-banking-commercial-banking-internship-sao-paulo-brazil-2027/287/105167194352": {
+    "company": "Citibank",
+    "first_seen": "2026-12-28",
+    "title": "Est\u00e1gio Exclusivo PCD | Banking - Commercial Banking, Internship, S\u00e3o Paulo \u2013 Brazil, 2027"
   },
   "https://jobs.citi.com/job/sao-paulo/markets-sales-and-trading-internship-sao-paulo-brazil-2027/287/104927164576": {
     "company": "Citibank",
@@ -1303,11 +1278,6 @@
     "company": "Citibank",
     "first_seen": "2026-12-15",
     "title": "U.S. Consumer Cards Summer Analyst, Wilmington, DE - USA 2027"
-  },
-  "https://jobs.citizensbank.com/job/houston/2027-commercial-summer-intern-houston-tx/288/100363712496": {
-    "company": "Citizens Financial Group",
-    "first_seen": "2026-11-12",
-    "title": "2027 Commercial Summer Intern - Houston, TX"
   },
   "https://jobs.citizensbank.com/search-jobs": {
     "company": "Citizens Financial Group",
@@ -1544,11 +1514,6 @@
     "first_seen": "2026-11-10",
     "title": "Data Analytics Intern"
   },
-  "https://jobs.smartrecruiters.com/aristanetworks/744000161218939": {
-    "company": "Arista Networks",
-    "first_seen": "2026-11-12",
-    "title": "Internal Auditor Intern"
-  },
   "https://jobs.smartrecruiters.com/aristanetworks/744000167518499": {
     "company": "Arista Networks",
     "first_seen": "2026-12-16",
@@ -1563,26 +1528,6 @@
     "company": "Arista Networks",
     "first_seen": "2026-12-22",
     "title": "Intern - Associate Account Manager"
-  },
-  "https://jobs.smartrecruiters.com/servicenow/744000161362293": {
-    "company": "ServiceNow",
-    "first_seen": "2026-11-12",
-    "title": "Sr Outbound Product Manager Intern (MBA Summer 2028)"
-  },
-  "https://jobs.smartrecruiters.com/servicenow/744000161364329": {
-    "company": "ServiceNow",
-    "first_seen": "2026-11-12",
-    "title": "Intern - Sr Inbound Product Manager"
-  },
-  "https://jobs.smartrecruiters.com/servicenow/744000161364609": {
-    "company": "ServiceNow",
-    "first_seen": "2026-11-12",
-    "title": "Sr Inbound Product Manager Intern (MBA Summer 2028) "
-  },
-  "https://jobs.smartrecruiters.com/servicenow/744000161385779": {
-    "company": "ServiceNow",
-    "first_seen": "2026-11-12",
-    "title": "Product Security Intern"
   },
   "https://jobs.smartrecruiters.com/servicenow/744000161449069": {
     "company": "ServiceNow",
@@ -1838,6 +1783,11 @@
     "company": "Wise",
     "first_seen": "2026-12-11",
     "title": "People Operations Intern"
+  },
+  "https://redditinc.com/careers?search=intern": {
+    "company": "Reddit",
+    "first_seen": "2026-12-28",
+    "title": "page mentions it: \u201c\u2026Emerging Talent 2027 Machine Learning Engineer Intern - Ads (MS + PhD) 2027 Ma\u2026\u201d"
   },
   "https://repay.com/company/careers/": {
     "company": "Repay",
@@ -2638,16 +2588,6 @@
     "company": "Amazon",
     "first_seen": "2026-10-01",
     "title": "Financial Analyst Intern 2027"
-  },
-  "https://www.amazon.jobs/en/jobs/10554566/operations-human-resources-partner-intern-6-months-2027": {
-    "company": "Amazon",
-    "first_seen": "2026-09-21",
-    "title": "Operations Human Resources Partner Intern (6 Months) - 2027"
-  },
-  "https://www.amazon.jobs/en/jobs/10554570/operations-human-resources-partner-intern-6-months-2027": {
-    "company": "Amazon",
-    "first_seen": "2026-09-21",
-    "title": "Operations Human Resources Partner Intern (6 Months) - 2027"
   },
   "https://www.amazon.jobs/en/jobs/10554572/operations-human-resources-partner-intern-6-months-2027": {
     "company": "Amazon",
@@ -3579,11 +3519,6 @@
     "first_seen": "2026-12-18",
     "title": "AWS Commercial Sales Internship (Swedish, Finnish, Norwegian or Dutch)"
   },
-  "https://www.amazon.jobs/en/jobs/10589659/aws-commercial-sales-internship": {
-    "company": "Amazon",
-    "first_seen": "2026-11-12",
-    "title": " AWS Commercial Sales Internship"
-  },
   "https://www.amazon.jobs/en/jobs/10589659/aws-commercial-sales-internship-german-polish-ukrainian-or-romanian": {
     "company": "Amazon",
     "first_seen": "2026-12-15",
@@ -3848,11 +3783,6 @@
     "company": "Amazon",
     "first_seen": "2026-11-27",
     "title": "Stagiaire consultant associ\u00e9 en livraison \u2013 AIML, Associate Delivery Consultant Intern \u2013 AIML, AWS Professional Services"
-  },
-  "https://www.amazon.jobs/en/jobs/10603649/2027-software-dev-engineer-intern-finland": {
-    "company": "Amazon",
-    "first_seen": "2026-11-12",
-    "title": "2027 Software Dev Engineer Intern - Finland"
   },
   "https://www.amazon.jobs/en/jobs/10603937/associate-solutions-architect-intern-shanghai-shanghai": {
     "company": "Amazon",
@@ -4454,6 +4384,16 @@
     "first_seen": "2026-12-25",
     "title": "\u30102029\u5e74\u5352 | \u30a4\u30f3\u30bf\u30fc\u30f3\u30b7\u30c3\u30d7\u3011Construction Manager Intern"
   },
+  "https://www.amazon.jobs/en/jobs/10637722/risk-specialist-intern": {
+    "company": "Amazon",
+    "first_seen": "2026-12-28",
+    "title": "Risk Specialist Intern"
+  },
+  "https://www.amazon.jobs/en/jobs/10637758/graphic-designer-intern-taiwan-global-operations-picasso": {
+    "company": "Amazon",
+    "first_seen": "2026-12-28",
+    "title": "Graphic Designer Intern - Taiwan, Global Operations \u2014 Picasso"
+  },
   "https://www.att.jobs/job/atlanta/external-and-legislative-affairs-undergraduate-internships-state-policy-and-community-affairs/117/102266805872": {
     "company": "AT&T",
     "first_seen": "2026-12-11",
@@ -4799,6 +4739,11 @@
     "first_seen": "2026-12-12",
     "title": "Internship - Account Manager"
   },
+  "https://www.ing.jobs/en/job/luxembourg/internship-assistant-commercial-private-banking/3121/48169980352": {
+    "company": "ING",
+    "first_seen": "2026-12-28",
+    "title": "INTERNSHIP - Assistant Commercial - Private Banking"
+  },
   "https://www.ing.jobs/en/job/luxembourg/internship-commercial-support/3121/47692090944": {
     "company": "ING",
     "first_seen": "2026-12-12",
@@ -4813,6 +4758,11 @@
     "company": "ING",
     "first_seen": "2026-11-09",
     "title": "INTERNSHIP - Financial Crime Compliance"
+  },
+  "https://www.ing.jobs/en/job/luxembourg/internship-financial-institutions/3121/48164362496": {
+    "company": "ING",
+    "first_seen": "2026-12-28",
+    "title": "INTERNSHIP - Financial Institutions"
   },
   "https://www.ing.jobs/en/job/luxembourg/internship-fund-operation-oversight/3121/45386465152": {
     "company": "ING",
@@ -4923,11 +4873,6 @@
     "company": "Charles Schwab",
     "first_seen": "2026-12-16",
     "title": "2027 Model Risk Software Engineering Intern (Southlake Only)"
-  },
-  "https://www.schwabjobs.com/job/westlake/2027-corporate-development-and-products-intern/33727/103221565648": {
-    "company": "Charles Schwab",
-    "first_seen": "2026-11-12",
-    "title": "2027 Corporate Development & Products Intern"
   },
   "https://www.schwabjobs.com/job/westlake/2027-third-party-platform-intern-graduate-degree-only/33727/104134416000": {
     "company": "Charles Schwab",
