@@ -589,6 +589,11 @@
     "first_seen": "2026-12-10",
     "title": "Technical Engineering Internship ( Physical Design/ P&R) - 20033"
   },
+  "https://careers.synopsys.com/job/seoul/sales-and-market-research-internship-apac-account-representative-team-20213/44408/105196319856": {
+    "company": "Synopsys",
+    "first_seen": "2026-12-29",
+    "title": "Sales and Market Research Internship (APAC Account Representative Team) - 20213"
+  },
   "https://careers.synopsys.com/job/shanghai/ai-agent-evaluation-intern/44408/104477059072": {
     "company": "Synopsys",
     "first_seen": "2026-12-11",
@@ -759,10 +764,10 @@
     "first_seen": "2026-08-03",
     "title": "page mentions it: \u201c\u2026and EMEA. US 8-week, 32-hour per week, project-based summer sales internships. An online and formal classroom training program is provided\u2026\u201d"
   },
-  "https://jobs.apple.com/en-us/details/114438030": {
+  "https://jobs.apple.com/en-us/details/200605245": {
     "company": "Apple",
-    "first_seen": "2026-11-13",
-    "title": "CN-Specialist: Seasonal, Full-Time or Part-Time or Intern "
+    "first_seen": "2026-12-29",
+    "title": "Internship \u2013 Polymer Materials Engineer"
   },
   "https://jobs.apple.com/en-us/details/200683925": {
     "company": "Apple",
@@ -803,11 +808,6 @@
     "company": "Apple",
     "first_seen": "2026-11-24",
     "title": "Creative Apps, Colour and Imaging Science Engineering Intern - Copenhagen, Denmark"
-  },
-  "https://jobs.apple.com/en-us/details/200694171": {
-    "company": "Apple",
-    "first_seen": "2026-11-13",
-    "title": "Apple Music Intern"
   },
   "https://jobs.apple.com/en-us/details/200694482": {
     "company": "Apple",
@@ -1459,11 +1459,6 @@
     "first_seen": "2026-09-29",
     "title": "Summer 2027: Strategic MBA Finance Intern, Consumer Group"
   },
-  "https://jobs.intuit.com/job/toronto/winter-2027-product-design-co-op-intuit-design-system-8-months/27595/103274381168": {
-    "company": "Intuit",
-    "first_seen": "2026-11-13",
-    "title": "Winter 2027: Product Design Co-op, Intuit Design System (8 months)"
-  },
   "https://jobs.jobvite.com/capcomusa": {
     "company": "Capcom",
     "first_seen": "2026-12-04",
@@ -1528,51 +1523,6 @@
     "company": "Arista Networks",
     "first_seen": "2026-12-22",
     "title": "Intern - Associate Account Manager"
-  },
-  "https://jobs.smartrecruiters.com/servicenow/744000161449069": {
-    "company": "ServiceNow",
-    "first_seen": "2026-11-13",
-    "title": "Intern \u2013 Business Development Representative (Native/Fluent Dutch, Finnish, Danish, Norwegian, Swedish, Spanish, Italian, Swedish, Arabic OR French Speaking)"
-  },
-  "https://jobs.smartrecruiters.com/servicenow/744000161548289": {
-    "company": "ServiceNow",
-    "first_seen": "2026-11-13",
-    "title": "AI Security Engineer Intern"
-  },
-  "https://jobs.smartrecruiters.com/servicenow/744000161548528": {
-    "company": "ServiceNow",
-    "first_seen": "2026-11-13",
-    "title": "Security Engineering & Automation Intern "
-  },
-  "https://jobs.smartrecruiters.com/servicenow/744000161550869": {
-    "company": "ServiceNow",
-    "first_seen": "2026-11-13",
-    "title": "Information Security Analyst Intern"
-  },
-  "https://jobs.smartrecruiters.com/servicenow/744000161583461": {
-    "company": "ServiceNow",
-    "first_seen": "2026-11-13",
-    "title": "Strategic Operations Intern (Summer 2027 - Masters Degree)"
-  },
-  "https://jobs.smartrecruiters.com/servicenow/744000161584449": {
-    "company": "ServiceNow",
-    "first_seen": "2026-11-13",
-    "title": "Sr Inbound Product Manager Intern (MBA Summer 2027) "
-  },
-  "https://jobs.smartrecruiters.com/servicenow/744000161590090": {
-    "company": "ServiceNow",
-    "first_seen": "2026-11-13",
-    "title": "Sr Outbound Product Manager Intern (MBA Summer 2027)"
-  },
-  "https://jobs.smartrecruiters.com/servicenow/744000161592679": {
-    "company": "ServiceNow",
-    "first_seen": "2026-11-13",
-    "title": "Security Engineer Intern"
-  },
-  "https://jobs.smartrecruiters.com/servicenow/744000161594249": {
-    "company": "ServiceNow",
-    "first_seen": "2026-11-13",
-    "title": "AI Identity Intern"
   },
   "https://jobs.smartrecruiters.com/servicenow/744000161936020": {
     "company": "ServiceNow",
@@ -4394,15 +4344,20 @@
     "first_seen": "2026-12-28",
     "title": "Graphic Designer Intern - Taiwan, Global Operations \u2014 Picasso"
   },
+  "https://www.amazon.jobs/en/jobs/10638505/operations-human-resources-partner-intern-3-months-2027": {
+    "company": "Amazon",
+    "first_seen": "2026-12-29",
+    "title": "Operations Human Resources Partner Intern (3 Months) - 2027"
+  },
+  "https://www.amazon.jobs/en/jobs/10638506/operations-human-resources-partner-intern-3-months-2027": {
+    "company": "Amazon",
+    "first_seen": "2026-12-29",
+    "title": "Operations Human Resources Partner Intern (3 Months) - 2027"
+  },
   "https://www.att.jobs/job/atlanta/external-and-legislative-affairs-undergraduate-internships-state-policy-and-community-affairs/117/102266805872": {
     "company": "AT&T",
     "first_seen": "2026-12-11",
     "title": "External & Legislative Affairs Undergraduate Internships \u2013 State Policy & Community Affairs"
-  },
-  "https://www.att.jobs/job/bedminster/at-and-t-labs-internship-advanced-degrees/117/103245504432": {
-    "company": "AT&T",
-    "first_seen": "2026-11-13",
-    "title": "AT&T Labs Internship \u2013 Advanced Degrees"
   },
   "https://www.att.jobs/job/bedminster/labs-internship-advanced-degrees/117/103245504432": {
     "company": "AT&T",
@@ -4428,11 +4383,6 @@
     "company": "AT&T",
     "first_seen": "2026-12-11",
     "title": "External & Legislative Affairs Undergraduate Internships \u2013 State Policy & Community Affairs"
-  },
-  "https://www.att.jobs/job/dallas/legaledge-intern/117/103258167056": {
-    "company": "AT&T",
-    "first_seen": "2026-11-13",
-    "title": "LegalEdge Intern"
   },
   "https://www.att.jobs/job/dallas/transformation-supply-chain-leadership-program-internship/117/100122200416": {
     "company": "AT&T",
