@@ -634,11 +634,6 @@
     "first_seen": "2026-12-21",
     "title": "Computational Mechanics & Meshing Summer 2027 Internship"
   },
-  "https://careers.synopsys.com/job/sunnyvale/physics-ai-internship-summer-2027/44408/102664345008": {
-    "company": "Synopsys",
-    "first_seen": "2026-10-31",
-    "title": "Physics AI Internship (Summer 2027)"
-  },
   "https://careers.synopsys.com/job/sunnyvale/summer-2027-agentic-ai-for-design-and-verification-intern/44408/104487393584": {
     "company": "Synopsys",
     "first_seen": "2026-12-11",
@@ -703,6 +698,11 @@
     "company": "Synopsys",
     "first_seen": "2026-12-10",
     "title": "Summer 2027: R&D Software Engineering (GPU) Internship"
+  },
+  "https://careers.synopsys.com/job/taipei/sales-operations-internship/44408/105235574976": {
+    "company": "Synopsys",
+    "first_seen": "2026-12-30",
+    "title": "Sales Operations Internship"
   },
   "https://careers.synopsys.com/job/villeurbanne/r-and-d-fracture-mechanics-internship/44408/103734431552": {
     "company": "Synopsys",
@@ -1133,11 +1133,6 @@
     "company": "Citibank",
     "first_seen": "2026-10-23",
     "title": "Technology, Application Development, Summer Analyst, Irving - USA, 2027"
-  },
-  "https://jobs.citi.com/job/istanbul/long-term-internship-investment-banking-turkey-istanbul-2027/287/102165112096": {
-    "company": "Citibank",
-    "first_seen": "2026-10-19",
-    "title": "Long Term Internship \u2013 Investment Banking, Turkey \u2013 Istanbul, 2027"
   },
   "https://jobs.citi.com/job/jacksonville/technology-application-development-summer-analyst-jacksonville-usa-2027/287/102348284384": {
     "company": "Citibank",
@@ -1934,11 +1929,6 @@
     "first_seen": "2026-11-24",
     "title": "Data Scientist I 6M Intern"
   },
-  "https://www.amazon.jobs/en/jobs/10484620/operations-logistics-internship-abruzzo-talent-pool": {
-    "company": "Amazon",
-    "first_seen": "2026-08-06",
-    "title": "Operations & Logistics Internship Abruzzo - Talent Pool"
-  },
   "https://www.amazon.jobs/en/jobs/10487035/operations-logistics-internship-amazon-logistics": {
     "company": "Amazon",
     "first_seen": "2026-08-13",
@@ -2614,20 +2604,10 @@
     "first_seen": "2026-09-22",
     "title": "2027 Software Dev Engineer Intern - Spain"
   },
-  "https://www.amazon.jobs/en/jobs/10555856/supply-chain-manager-intern-aws-cloud-logistics": {
-    "company": "Amazon",
-    "first_seen": "2026-09-22",
-    "title": "Supply Chain Manager Intern, AWS Cloud Logistics"
-  },
   "https://www.amazon.jobs/en/jobs/10555873/2027-software-dev-engineer-intern-poland": {
     "company": "Amazon",
     "first_seen": "2026-09-22",
     "title": "2027 Software Dev Engineer Intern - Poland"
-  },
-  "https://www.amazon.jobs/en/jobs/10555877/transportation-management-intern-aws-cloud-logistics": {
-    "company": "Amazon",
-    "first_seen": "2026-09-22",
-    "title": "Transportation Management Intern, AWS Cloud Logistics"
   },
   "https://www.amazon.jobs/en/jobs/10557133/security-engineer-internship-2027-us": {
     "company": "Amazon",
@@ -3119,6 +3099,11 @@
     "first_seen": "2026-10-08",
     "title": "Data Center Technician - 2027 Internship"
   },
+  "https://www.amazon.jobs/en/jobs/10573984/systems-development-engineer-intern-us-2027": {
+    "company": "Amazon",
+    "first_seen": "2026-12-30",
+    "title": "Systems Development Engineer Intern, (US) 2027"
+  },
   "https://www.amazon.jobs/en/jobs/10574365/2027-program-manager-intern-amazon-operations": {
     "company": "Amazon",
     "first_seen": "2026-10-09",
@@ -3394,11 +3379,6 @@
     "first_seen": "2026-10-22",
     "title": "System Development Engineer Intern/Co-op, ROBOTICS -  2027"
   },
-  "https://www.amazon.jobs/en/jobs/10587269/infrastructure-partner-management-intern-aws-infrastructure-services": {
-    "company": "Amazon",
-    "first_seen": "2026-10-23",
-    "title": "Infrastructure Partner Management Intern, AWS Infrastructure Services"
-  },
   "https://www.amazon.jobs/en/jobs/10587379/supply-chain-manager-intern-6m-esp": {
     "company": "Amazon",
     "first_seen": "2026-10-23",
@@ -3454,11 +3434,6 @@
     "first_seen": "2026-12-17",
     "title": "Technical Program Manager Intern 2027"
   },
-  "https://www.amazon.jobs/en/jobs/10589523/field-engineer-intern-fielding-engineering": {
-    "company": "Amazon",
-    "first_seen": "2026-10-26",
-    "title": "Field Engineer Intern, Fielding Engineering"
-  },
   "https://www.amazon.jobs/en/jobs/10589645/operations-logistics-internship-mxp3-vercelli": {
     "company": "Amazon",
     "first_seen": "2026-10-27",
@@ -3513,11 +3488,6 @@
     "company": "Amazon",
     "first_seen": "2026-10-27",
     "title": "Customer Acquisition Representative Intern \u2013 Summer 2027 (CAN)"
-  },
-  "https://www.amazon.jobs/en/jobs/10591956/hw-commodity-specialist-intern-data-center-sourcing-and-procurement": {
-    "company": "Amazon",
-    "first_seen": "2026-10-29",
-    "title": "HW Commodity Specialist Intern, Data Center Sourcing and Procurement"
   },
   "https://www.amazon.jobs/en/jobs/10592018/class-of-2028-2029-internship-program-manager-intern": {
     "company": "Amazon",
@@ -3619,11 +3589,6 @@
     "first_seen": "2026-11-03",
     "title": "SLAM / Computer Vision Intern, RIVR"
   },
-  "https://www.amazon.jobs/en/jobs/10596307/program-manager-intern-aws-cloud-logistics": {
-    "company": "Amazon",
-    "first_seen": "2026-11-04",
-    "title": "Program Manager Intern, AWS Cloud Logistics"
-  },
   "https://www.amazon.jobs/en/jobs/10596377/2027-applied-scientist-internship-masters-amazon-university-talent-acquisition": {
     "company": "Amazon",
     "first_seen": "2026-11-04",
@@ -3643,11 +3608,6 @@
     "company": "Amazon",
     "first_seen": "2026-12-10",
     "title": "2027 Applied Scientist Intern, PhD Student Science Recruiting"
-  },
-  "https://www.amazon.jobs/en/jobs/10597425/project-engineer-intern": {
-    "company": "Amazon",
-    "first_seen": "2026-11-05",
-    "title": "Project Engineer Intern"
   },
   "https://www.amazon.jobs/en/jobs/10598094/amazon-intern-program-2027-finance-accounting": {
     "company": "Amazon",
@@ -3898,6 +3858,11 @@
     "company": "Amazon",
     "first_seen": "2026-11-27",
     "title": "Construction Manager Intern - 2027, GES Ops Construction-Site"
+  },
+  "https://www.amazon.jobs/en/jobs/10615991/tech-business-dev-intern": {
+    "company": "Amazon",
+    "first_seen": "2026-12-30",
+    "title": "Tech Business Dev Intern"
   },
   "https://www.amazon.jobs/en/jobs/10615991/tech-business-dev-intern-ges-ops-construction-site": {
     "company": "Amazon",
@@ -4359,6 +4324,16 @@
     "first_seen": "2026-12-29",
     "title": "Marketing Intern, AUTA"
   },
+  "https://www.amazon.jobs/en/jobs/10639143/acoustic-engineer-intern-audio-ai-taiwan-ring-hardware": {
+    "company": "Amazon",
+    "first_seen": "2026-12-30",
+    "title": "Acoustic Engineer Intern (Audio AI) - Taiwan, Ring Hardware"
+  },
+  "https://www.amazon.jobs/en/jobs/10639212/amazon-intern-program-2027-workplace-health-safety-cajamar": {
+    "company": "Amazon",
+    "first_seen": "2026-12-30",
+    "title": "Amazon Intern Program 2027 | Workplace Health & Safety CAJAMAR"
+  },
   "https://www.att.jobs/job/atlanta/external-and-legislative-affairs-undergraduate-internships-state-policy-and-community-affairs/117/102266805872": {
     "company": "AT&T",
     "first_seen": "2026-12-11",
@@ -4739,6 +4714,11 @@
     "first_seen": "2026-11-19",
     "title": "INTERNSHIP - Process Automation & AI Analyst"
   },
+  "https://www.ing.jobs/en/job/luxembourg/internship-risk-management/3121/48221466624": {
+    "company": "ING",
+    "first_seen": "2026-12-30",
+    "title": "INTERNSHIP - Risk Management"
+  },
   "https://www.ing.jobs/en/job/luxembourg/internship-transaction-services-sales-payment-and-cash-management/3121/47434294848": {
     "company": "ING",
     "first_seen": "2026-12-03",
@@ -4863,11 +4843,6 @@
     "company": "Synchrony Financial",
     "first_seen": "2026-11-23",
     "title": "page mentions it: \u201c\u2026hip Program Get set as a future leader with our full-time rotational program, summer internship or externship. Wellness & Benefits Personal well-b\u2026\u201d"
-  },
-  "https://www.usaajobs.com/job/san-antonio/technology-intern/1207/100411046608": {
-    "company": "USAA",
-    "first_seen": "2026-11-14",
-    "title": "Technology Intern"
   },
   "https://www.wellsfargojobs.com/en/university-programs/": {
     "company": "Wells Fargo",
