@@ -184,30 +184,10 @@
     "first_seen": "2026-12-10",
     "title": "2027 Summer Global Security Intern"
   },
-  "https://careers.aflac.com/job/2027-Summer-Legal-Intern-GA-31999/1443297400/": {
-    "company": "Aflac",
-    "first_seen": "2026-10-23",
-    "title": "2027 Summer Legal Intern"
-  },
   "https://careers.aflac.com/job/Internal-Audit-Intern-GA-31999/1451183000/": {
     "company": "Aflac",
     "first_seen": "2026-11-16",
     "title": "Internal Audit Intern"
-  },
-  "https://careers.aflac.com/job/New-York-City-2027-Global-Investments-%28NY%29-Business-&amp;-Analytics-Intern-NY-10005/1443293800/": {
-    "company": "Aflac",
-    "first_seen": "2026-10-23",
-    "title": "2027 Global Investments (NY) Business & Analytics Intern"
-  },
-  "https://careers.aflac.com/job/New-York-City-2027-Global-Investments-%28NY%29-Information-Technology-Intern-NY-10005/1443293300/": {
-    "company": "Aflac",
-    "first_seen": "2026-10-23",
-    "title": "2027 Global Investments (NY) Information Technology Intern"
-  },
-  "https://careers.aflac.com/job/New-York-City-2027-Global-Investments-%28NY%29-Investments-&amp;-Trading-Intern-NY-10005/1443292700/": {
-    "company": "Aflac",
-    "first_seen": "2026-10-23",
-    "title": "2027 Global Investments (NY) Investments & Trading Intern"
   },
   "https://careers.aflac.com/job/New-York-City-2027-Global-Investments-%28NY%29-Legal-Intern-NY-10005/1443294500/": {
     "company": "Aflac",
@@ -263,6 +243,16 @@
     "company": "ARM",
     "first_seen": "2026-11-25",
     "title": "Software Intern \u2013 Tools & Infrastructure (GPU)"
+  },
+  "https://careers.arm.com/job/raanana/directx-intern-developer/33099/104310292112": {
+    "company": "ARM",
+    "first_seen": "2027-01-01",
+    "title": "DirectX Intern Developer"
+  },
+  "https://careers.arm.com/job/raanana/gpu-software-engineering-intern-product-integration/33099/104419422528": {
+    "company": "ARM",
+    "first_seen": "2027-01-01",
+    "title": "GPU Software Engineering Intern \u2013 Product Integration"
   },
   "https://careers.arm.com/job/seattle/intern-research-scientist-ai/33099/103208989872": {
     "company": "ARM",
@@ -349,6 +339,11 @@
     "first_seen": "2026-12-23",
     "title": "Verification Intern - Solutions Engineering"
   },
+  "https://careers.arm.com/job/taipei/software-applications-intern/33099/102027382976": {
+    "company": "ARM",
+    "first_seen": "2027-01-01",
+    "title": "Software Applications Intern"
+  },
   "https://careers.blackrock.com/job/chicago/2027-quantitative-masters-internship-program-sales-and-relationship-management-institutional-wealth/45831/100661849888": {
     "company": "BlackRock",
     "first_seen": "2026-12-09",
@@ -429,15 +424,275 @@
     "first_seen": "2026-11-28",
     "title": "page mentions it: \u201c\u2026View Job Applied Science Intern - PhD - 2027 - Austin, San Jose, Seattle United States - Texas - Austin\u2026\u201d"
   },
+  "https://careers.l3harris.com/en/job/bristol/electrical-engineering-intern/4832/100436665360": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Electrical Engineering Intern"
+  },
+  "https://careers.l3harris.com/en/job/bristol/software-engineering-intern/4832/100436665344": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Software Engineering Intern"
+  },
   "https://careers.l3harris.com/en/job/canoga-park/structural-engineer-internship/4832/103566030480": {
     "company": "L3Harris",
     "first_seen": "2026-11-29",
     "title": "Structural Engineer Internship"
   },
+  "https://careers.l3harris.com/en/job/carlsbad/integration-test-engineering-intern/4832/100436665472": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Integration/Test Engineering Intern"
+  },
+  "https://careers.l3harris.com/en/job/carlsbad/integration-test-engineering-intern/4832/100436665488": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Integration/Test Engineering Intern"
+  },
+  "https://careers.l3harris.com/en/job/carlsbad/software-engineering-intern-carlsbad-ca/4832/102563115568": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Software Engineering Intern (Carlsbad, CA)"
+  },
+  "https://careers.l3harris.com/en/job/carlsbad/software-engineering-intern/4832/100436665456": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Software Engineering Intern"
+  },
+  "https://careers.l3harris.com/en/job/clifton/electrical-engineer-intern/4832/101356263376": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Electrical Engineer Intern"
+  },
+  "https://careers.l3harris.com/en/job/clifton/intern-software-engineer/4832/101356263552": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Intern, Software Engineer"
+  },
+  "https://careers.l3harris.com/en/job/clifton/software-engineering-intern/4832/101278592912": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Software Engineering Intern"
+  },
   "https://careers.l3harris.com/en/job/huntsville/intern-communications/4832/103448102752": {
     "company": "L3Harris",
     "first_seen": "2026-12-08",
     "title": "Intern, Communications"
+  },
+  "https://careers.l3harris.com/en/job/huntsville/intern-tool-design-engineer/4832/104598254400": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Intern, Tool Design Engineer"
+  },
+  "https://careers.l3harris.com/en/job/huntsville/material-process-engineering-intern/4832/104787211264": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Material Process Engineering Intern"
+  },
+  "https://careers.l3harris.com/en/job/londonderry/electrical-engineering-intern/4832/100667886992": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Electrical Engineering Intern"
+  },
+  "https://careers.l3harris.com/en/job/londonderry/manufacturing-engineering-intern/4832/100989135648": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Manufacturing Engineering Intern"
+  },
+  "https://careers.l3harris.com/en/job/londonderry/manufacturing-engineering-intern/4832/101356263120": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Manufacturing Engineering Intern"
+  },
+  "https://careers.l3harris.com/en/job/lynchburg/software-engineer-intern/4832/100436665024": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Software Engineer Intern"
+  },
+  "https://careers.l3harris.com/en/job/lynchburg/software-engineering-intern/4832/101278592880": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Software Engineering Intern"
+  },
+  "https://careers.l3harris.com/en/job/lynchburg/systems-engineer-intern/4832/100436665328": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Systems Engineer Intern"
+  },
+  "https://careers.l3harris.com/en/job/mason/manufacturing-engineering-intern/4832/104184785344": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Manufacturing Engineering Intern"
+  },
+  "https://careers.l3harris.com/en/job/melbourne/intern-supply-chain-management-melbourne-fl/4832/101356263008": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Intern, Supply Chain Management (Melbourne, FL)"
+  },
+  "https://careers.l3harris.com/en/job/melbourne/software-engineering-intern-melbourne-fl/4832/100436629008": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Software Engineering Intern (Melbourne, FL)"
+  },
+  "https://careers.l3harris.com/en/job/rochester/electrical-engineering-intern/4832/100436664752": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Electrical Engineering Intern"
+  },
+  "https://careers.l3harris.com/en/job/rochester/hr-business-partner-intern/4832/100436665232": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "HR Business Partner Intern"
+  },
+  "https://careers.l3harris.com/en/job/rochester/intern-central-sales/4832/100436665152": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Intern, Central Sales"
+  },
+  "https://careers.l3harris.com/en/job/rochester/order-management-intern/4832/100436664976": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Order Management Intern"
+  },
+  "https://careers.l3harris.com/en/job/rochester/production-planning-intern/4832/100436665136": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Production Planning Intern"
+  },
+  "https://careers.l3harris.com/en/job/rochester/software-engineer-intern/4832/100436664720": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Software Engineer Intern"
+  },
+  "https://careers.l3harris.com/en/job/rochester/software-engineer-intern/4832/101318759856": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Software Engineer Intern"
+  },
+  "https://careers.l3harris.com/en/job/rochester/software-engineering-intern/4832/100436622752": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Software Engineering Intern"
+  },
+  "https://careers.l3harris.com/en/job/rochester/software-engineering-intern/4832/100436664928": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Software Engineering Intern"
+  },
+  "https://careers.l3harris.com/en/job/rochester/systems-engineering-intern/4832/100436664768": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Systems Engineering Intern"
+  },
+  "https://careers.l3harris.com/en/job/rochester/systems-engineering-intern/4832/100436664896": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Systems Engineering Intern"
+  },
+  "https://careers.l3harris.com/en/job/salt-lake-city/electrical-engineering-intern-salt-lake-city-ut/4832/102963999280": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Electrical Engineering Intern (Salt Lake City, UT)"
+  },
+  "https://careers.l3harris.com/en/job/salt-lake-city/intern-information-security-systems-engineer-salt-lake-city-ut/4832/101765422480": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Intern, Information Security Systems Engineer  (Salt Lake City, UT)"
+  },
+  "https://careers.l3harris.com/en/job/salt-lake-city/intern-software-engineer-salt-lake-city-ut/4832/100667886032": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Intern, Software Engineer (Salt Lake City, UT)"
+  },
+  "https://careers.l3harris.com/en/job/salt-lake-city/intern-software-engineer-salt-lake-city-ut/4832/101356263440": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Intern, Software Engineer (Salt Lake City, UT)"
+  },
+  "https://careers.l3harris.com/en/job/salt-lake-city/intern-software-engineer-salt-lake-city-ut/4832/102258065888": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Intern, Software Engineer (Salt Lake City, UT)"
+  },
+  "https://careers.l3harris.com/en/job/salt-lake-city/manufacturing-engineering-intern-salt-lake-city-ut/4832/101591877488": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Manufacturing Engineering Intern (Salt Lake City, UT)"
+  },
+  "https://careers.l3harris.com/en/job/salt-lake-city/software-engineering-intern/4832/100436665568": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Software Engineering Intern"
+  },
+  "https://careers.l3harris.com/en/job/salt-lake-city/software-engineering-intern/4832/100436665600": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Software Engineering Intern"
+  },
+  "https://careers.l3harris.com/en/job/salt-lake-city/software-engineering-intern/4832/101356263136": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Software Engineering Intern"
+  },
+  "https://careers.l3harris.com/en/job/salt-lake-city/systems-engineering-intern-slc-ut/4832/100436628768": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Systems Engineering Intern (SLC, UT)"
+  },
+  "https://careers.l3harris.com/en/job/salt-lake-city/systems-engineering-intern/4832/100436628800": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Systems Engineering Intern"
+  },
+  "https://careers.l3harris.com/en/job/salt-lake-city/systems-engineering-intern/4832/100436628848": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Systems Engineering Intern"
+  },
+  "https://careers.l3harris.com/en/job/salt-lake-city/systems-engineering-intern/4832/100436628896": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Systems Engineering Intern"
+  },
+  "https://careers.l3harris.com/en/job/salt-lake-city/systems-engineering-intern/4832/100667887008": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Systems Engineering Intern"
+  },
+  "https://careers.l3harris.com/en/job/salt-lake-city/systems-engineering-intern/4832/100989135664": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Systems Engineering Intern"
+  },
+  "https://careers.l3harris.com/en/job/salt-lake-city/systems-engineering-intern/4832/101323972064": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Systems Engineering Intern"
+  },
+  "https://careers.l3harris.com/en/job/san-diego/electrical-engineering-intern/4832/100436665376": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Electrical Engineering Intern"
+  },
+  "https://careers.l3harris.com/en/job/san-diego/software-engineering-intern/4832/100436665312": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Software Engineering Intern"
+  },
+  "https://careers.l3harris.com/en/job/tempe/intern-manufacturing-engineering-tempe-az/4832/101356263408": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Intern, Manufacturing Engineering (Tempe, AZ)"
+  },
+  "https://careers.l3harris.com/en/job/tempe/intern-manufacturing-engineering/4832/101356263424": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Intern, Manufacturing Engineering"
+  },
+  "https://careers.l3harris.com/en/job/tulsa/intern-quality-engineering/4832/100989134880": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Intern, Quality Engineering"
   },
   "https://careers.l3harris.com/en/job/waterdown/intern-environmental-health-and-safety-waterdown-can/4832/100667892496": {
     "company": "L3Harris",
@@ -454,6 +709,11 @@
     "first_seen": "2026-12-18",
     "title": "Operations Test Engineering, Mechanical Tooling Co-Op (Waterdown, CAN)"
   },
+  "https://careers.l3harris.com/en/job/waterdown/program-management-co-op-waterdown-can/4832/104005337904": {
+    "company": "L3Harris",
+    "first_seen": "2027-01-01",
+    "title": "Program Management Co-Op (Waterdown, CAN)"
+  },
   "https://careers.nba.com": {
     "company": "NBA",
     "first_seen": "2026-09-17",
@@ -463,6 +723,11 @@
     "company": "Sony Interactive Entertainment",
     "first_seen": "2026-12-21",
     "title": "page mentions it: \u201c\u2026ing 1 - 50 of 257 jobs Sort By Job Title Date Job Title 2027 Madison Co-Op Program Job Location USA-Remote Based Apply Now 3D\u30a2\u30fc\u30c6\u30a3\u30b9\u30c8\u30fb3D Artis\u2026\u201d"
+  },
+  "https://careers.servicenow.com/jobs?query=intern": {
+    "company": "ServiceNow",
+    "first_seen": "2027-01-01",
+    "title": "page mentions it: \u201c\u2026ss continuity Accessibility Website feedback \u00a92027 ServiceNow. All rights reserved. JOB ALERT UPDATE We\u2019ve updat\u2026\u201d"
   },
   "https://careers.snap.com/jobs": {
     "company": "Snap Inc.",
@@ -884,11 +1149,6 @@
     "first_seen": "2026-12-07",
     "title": "Internship - Modem Functional Test - Wireless Technologies & Ecosystems"
   },
-  "https://jobs.apple.com/en-us/details/200688714": {
-    "company": "Apple",
-    "first_seen": "2026-11-16",
-    "title": "Cellular RF Receiver Silicon Validation Engineering Intern"
-  },
   "https://jobs.apple.com/en-us/details/200689711": {
     "company": "Apple",
     "first_seen": "2026-12-10",
@@ -913,16 +1173,6 @@
     "company": "Apple",
     "first_seen": "2026-12-15",
     "title": "QA Automation Test Engineering Intern - Dublin, Ireland"
-  },
-  "https://jobs.apple.com/en-us/details/200695229": {
-    "company": "Apple",
-    "first_seen": "2026-11-16",
-    "title": "Apple Services Internship - Germany "
-  },
-  "https://jobs.apple.com/en-us/details/200695289": {
-    "company": "Apple",
-    "first_seen": "2026-11-16",
-    "title": "Cellular RF Receiver System Engineer Intern"
   },
   "https://jobs.apple.com/en-us/details/200695373": {
     "company": "Apple",
@@ -1189,11 +1439,6 @@
     "first_seen": "2026-10-19",
     "title": "Technology - Infrastructure, Summer Analyst (Internship), Philippines, 2027"
   },
-  "https://jobs.citi.com/job/dubai/corporate-banking-summer-intern-analyst-dubai-uae-uae-nationals-preferred/287/103370639504": {
-    "company": "Citibank",
-    "first_seen": "2026-11-16",
-    "title": "Corporate Banking Summer Intern Analyst, Dubai, UAE (UAE Nationals Preferred)"
-  },
   "https://jobs.citi.com/job/dublin/banking-corporate-banking-summer-analyst-dublin-ireland-2027/287/102286978304": {
     "company": "Citibank",
     "first_seen": "2026-10-22",
@@ -1369,6 +1614,11 @@
     "first_seen": "2026-10-13",
     "title": "page mentions it: \u201c\u2026Bank internship Gain exposure to Citizens Private Bank as a summer intern, helping to build and apply exceptional client-service skills and ingenu\u2026\u201d"
   },
+  "https://jobs.exxonmobil.com/search/?q=intern": {
+    "company": "ExxonMobil",
+    "first_seen": "2027-01-01",
+    "title": "page mentions it: \u201c\u2026sor Bangalore, KA, IN, 560066 Jan 1, 2027 Bangalore, KA, IN, 560066\u2026\u201d"
+  },
   "https://jobs.genpt.com/job/atlanta/commercial-sales-operations-intern-summer-2027/505/102351459776": {
     "company": "Genuine Parts Company",
     "first_seen": "2026-10-23",
@@ -1404,10 +1654,20 @@
     "first_seen": "2026-09-29",
     "title": "Agile PMO Intern"
   },
+  "https://jobs.genpt.com/job/birmingham/business-application-support-engineer-intern/505/101313139824": {
+    "company": "Genuine Parts Company",
+    "first_seen": "2027-01-01",
+    "title": "Business Application Support Engineer Intern"
+  },
   "https://jobs.genpt.com/job/birmingham/cloud-developer-intern/505/101313139840": {
     "company": "Genuine Parts Company",
     "first_seen": "2026-09-29",
     "title": "Cloud Developer Intern"
+  },
+  "https://jobs.genpt.com/job/birmingham/cloud-sre-intern/505/101313139920": {
+    "company": "Genuine Parts Company",
+    "first_seen": "2027-01-01",
+    "title": "Cloud SRE Intern"
   },
   "https://jobs.genpt.com/job/birmingham/customer-software-development-intern/505/101313139936": {
     "company": "Genuine Parts Company",
@@ -1424,10 +1684,30 @@
     "first_seen": "2026-09-29",
     "title": "GRC/Cybersecurity Analyst Intern"
   },
+  "https://jobs.genpt.com/job/birmingham/microsoft-sql-server-dba-intern/505/102477333952": {
+    "company": "Genuine Parts Company",
+    "first_seen": "2027-01-01",
+    "title": "Microsoft SQL Server DBA Intern"
+  },
+  "https://jobs.genpt.com/job/birmingham/platform-engineering-intern/505/101313139888": {
+    "company": "Genuine Parts Company",
+    "first_seen": "2027-01-01",
+    "title": "Platform Engineering Intern"
+  },
   "https://jobs.genpt.com/job/birmingham/software-developer-intern/505/101313139792": {
     "company": "Genuine Parts Company",
     "first_seen": "2026-09-29",
     "title": "Software Developer Intern"
+  },
+  "https://jobs.genpt.com/job/birmingham/software-engineer-qa-analyst-intern/505/101313139808": {
+    "company": "Genuine Parts Company",
+    "first_seen": "2027-01-01",
+    "title": "Software Engineer - QA Analyst Intern"
+  },
+  "https://jobs.genpt.com/job/birmingham/software-engineer-qa-analyst-intern/505/101313139952": {
+    "company": "Genuine Parts Company",
+    "first_seen": "2027-01-01",
+    "title": "Software Engineer - QA Analyst Intern"
   },
   "https://jobs.genpt.com/job/birmingham/web-developer-intern/505/101313139904": {
     "company": "Genuine Parts Company",
@@ -1619,16 +1899,6 @@
     "first_seen": "2026-12-22",
     "title": "Intern - Associate Account Manager"
   },
-  "https://jobs.smartrecruiters.com/servicenow/744000161936020": {
-    "company": "ServiceNow",
-    "first_seen": "2026-11-16",
-    "title": "Forward Deployed Solution Engineer Intern (Masters Summer 2027)"
-  },
-  "https://jobs.smartrecruiters.com/servicenow/744000161936128": {
-    "company": "ServiceNow",
-    "first_seen": "2026-11-16",
-    "title": "Associate Forward Deployed Solution Engineer Intern (Bachelors Summer 2027)"
-  },
   "https://jobs.smartrecruiters.com/servicenow/744000162586889": {
     "company": "ServiceNow",
     "first_seen": "2026-11-19",
@@ -1653,21 +1923,6 @@
     "company": "ServiceNow",
     "first_seen": "2026-11-20",
     "title": "Security Software Engineer Intern"
-  },
-  "https://jobs.smartrecruiters.com/ubisoft2/744000161721659": {
-    "company": "Ubisoft",
-    "first_seen": "2026-11-16",
-    "title": "Intern Game Tester"
-  },
-  "https://jobs.smartrecruiters.com/ubisoft2/744000161854529": {
-    "company": "Ubisoft",
-    "first_seen": "2026-11-16",
-    "title": "R&D Assistant - Neural Appearance for Real-Time Graphics - INTERNSHIP (F/M/NB)"
-  },
-  "https://jobs.smartrecruiters.com/ubisoft2/744000161854669": {
-    "company": "Ubisoft",
-    "first_seen": "2026-11-16",
-    "title": "R&D Assistant - Neural Compositing for Real-Time Graphics - INTERNSHIP (F/M/NB)"
   },
   "https://jobs.smartrecruiters.com/ubisoft2/744000162746419": {
     "company": "Ubisoft",
@@ -2013,6 +2268,11 @@
     "company": "Barclays",
     "first_seen": "2026-11-19",
     "title": "Banking Associate Summer Internship Program 2027 Toronto"
+  },
+  "https://sig.com/careers/": {
+    "company": "Susquehanna (SIG)",
+    "first_seen": "2027-01-01",
+    "title": "page mentions it: \u201c\u2026t Susquehanna | Susquehanna 1 January 2027: The recruitment platform we use is currently experiencing an\u2026\u201d"
   },
   "https://suno.com/careers": {
     "company": "Suno",
@@ -4524,6 +4784,11 @@
     "first_seen": "2026-07-23",
     "title": "page mentions it: \u201c\u2026estment Analysis New York icon Fundamental Research Analyst Intern (New York) \u2013 Summer 2027 : The D. E. Shaw group seeks talented individuals with unique perspectives\u2026\u201d"
   },
+  "https://www.everpuredata.com/company/careers.html": {
+    "company": "Everpure (formerly Pure Storage)",
+    "first_seen": "2027-01-01",
+    "title": "page mentions it: \u201c\u2026verpure social channels \u00a9 2027 Everpure, Inc. All rights reserved. Privacy Website Terms Legal Trust C\u2026\u201d"
+  },
   "https://www.google.com/about/careers/applications/jobs/results/102906012280726214-silicon-manufacturing-intern-2027": {
     "company": "Google",
     "first_seen": "2026-11-04",
@@ -4553,11 +4818,6 @@
     "company": "Google",
     "first_seen": "2026-12-05",
     "title": "Research Scientist PhD Intern, 2027"
-  },
-  "https://www.google.com/about/careers/applications/jobs/results/112188710065185478-mba-intern-2027": {
-    "company": "Google",
-    "first_seen": "2026-11-16",
-    "title": "MBA Intern, 2027"
   },
   "https://www.google.com/about/careers/applications/jobs/results/112518690523488966-software-developer-intern-phd-summer-2027": {
     "company": "Google",
@@ -4599,11 +4859,6 @@
     "first_seen": "2026-09-14",
     "title": "Business Data Scientist Intern, PhD, Summer 2027"
   },
-  "https://www.google.com/about/careers/applications/jobs/results/135021615204180678-software-engineering-intern-summer-2027": {
-    "company": "Google",
-    "first_seen": "2026-11-16",
-    "title": "Software Engineering Intern, Summer 2027"
-  },
   "https://www.google.com/about/careers/applications/jobs/results/136501832733074118-product-design-engineering-intern-2027": {
     "company": "Google",
     "first_seen": "2026-11-16",
@@ -4644,11 +4899,6 @@
     "first_seen": "2026-08-24",
     "title": "Research Intern, PhD, Summer 2027"
   },
-  "https://www.google.com/about/careers/applications/jobs/results/87678293779587782-data-center-technician-intern-2027": {
-    "company": "Google",
-    "first_seen": "2026-11-16",
-    "title": "Data Center Technician Intern, 2027"
-  },
   "https://www.google.com/about/careers/applications/jobs/results/89965613241246406-data-scientist-research-intern-phd-summer-2027": {
     "company": "Google",
     "first_seen": "2026-09-14",
@@ -4658,21 +4908,6 @@
     "company": "Google",
     "first_seen": "2026-08-24",
     "title": "Software Engineering Intern, PhD, Summer 2027"
-  },
-  "https://www.google.com/about/careers/applications/jobs/results/94500213674123974-silicon-engineering-intern-2027": {
-    "company": "Google",
-    "first_seen": "2026-11-16",
-    "title": "Silicon Engineering Intern, 2027"
-  },
-  "https://www.google.com/about/careers/applications/jobs/results/95046224276529862-software-engineering-intern-summer-2027": {
-    "company": "Google",
-    "first_seen": "2026-11-16",
-    "title": "Software Engineering Intern, Summer 2027"
-  },
-  "https://www.google.com/about/careers/applications/jobs/results/96299220855595718-forward-deployed-engineer-intern-2027": {
-    "company": "Google",
-    "first_seen": "2026-11-16",
-    "title": "Forward Deployed Engineer Intern, 2027"
   },
   "https://www.google.com/about/careers/applications/jobs/results/97352132356645574-hardware-engineering-intern-phd-summer-2027": {
     "company": "Google",
@@ -4719,6 +4954,11 @@
     "first_seen": "2026-11-24",
     "title": "Internship at Global Fraud Prevention"
   },
+  "https://www.ing.jobs/en/job/amsterdam/internship-azure-devops-cicd/3121/48232141760": {
+    "company": "ING",
+    "first_seen": "2027-01-01",
+    "title": "Internship - Azure Devops CICD"
+  },
   "https://www.ing.jobs/en/job/amsterdam/internship-campus-events/3121/47055129600": {
     "company": "ING",
     "first_seen": "2026-11-19",
@@ -4739,6 +4979,11 @@
     "first_seen": "2026-12-21",
     "title": "Internship \u2013 Project Management - Sustainability & Circularity | CREFS NL"
   },
+  "https://www.ing.jobs/en/job/amsterdam/internship-robust-and-stable-evidence-retrieval-in-retrieval-augmented-generation/3121/47967441536": {
+    "company": "ING",
+    "first_seen": "2027-01-01",
+    "title": "Internship - Robust and Stable Evidence Retrieval in Retrieval-Augmented Generation"
+  },
   "https://www.ing.jobs/en/job/beijing-municipality/intern-finance-beijing/3121/47050048768": {
     "company": "ING",
     "first_seen": "2026-11-19",
@@ -4749,6 +4994,16 @@
     "first_seen": "2026-12-09",
     "title": "Design & Research - Internship"
   },
+  "https://www.ing.jobs/en/job/brussels/intern-business-analyst-center-of-expertise-architecture/3121/47079301504": {
+    "company": "ING",
+    "first_seen": "2027-01-01",
+    "title": "Intern Business analyst \u2013 Center of Expertise Architecture"
+  },
+  "https://www.ing.jobs/en/job/brussels/intern-social-media/3121/38735634560": {
+    "company": "ING",
+    "first_seen": "2027-01-01",
+    "title": "Intern Social Media"
+  },
   "https://www.ing.jobs/en/job/brussels/market-intelligence-internship/3121/47852039872": {
     "company": "ING",
     "first_seen": "2026-12-17",
@@ -4758,6 +5013,16 @@
     "company": "ING",
     "first_seen": "2026-12-09",
     "title": "Intern, Compliance (Wholesale Banking, Manila Branch)"
+  },
+  "https://www.ing.jobs/en/job/frankfurt-am-main/intern-expertise-tax-f-m-x/3121/39166807296": {
+    "company": "ING",
+    "first_seen": "2027-01-01",
+    "title": "Intern Expertise Tax (f/m/x)"
+  },
+  "https://www.ing.jobs/en/job/ghent/intern-stagiaire-administrative-support-daily-banking-private-individuals/3121/44417630080": {
+    "company": "ING",
+    "first_seen": "2027-01-01",
+    "title": "Intern (Stagiaire) Administrative Support - Daily Banking Private Individuals"
   },
   "https://www.ing.jobs/en/job/luxembourg/ing-internship-finance-accounting-and-reporting/3121/43939864704": {
     "company": "ING",
@@ -4779,6 +5044,11 @@
     "first_seen": "2026-12-12",
     "title": "INTERNSHIP - Commercial Support"
   },
+  "https://www.ing.jobs/en/job/luxembourg/internship-data-operations-officer/3121/42688517120": {
+    "company": "ING",
+    "first_seen": "2027-01-01",
+    "title": "Internship - Data operations officer"
+  },
   "https://www.ing.jobs/en/job/luxembourg/internship-financial-controller/3121/45697254464": {
     "company": "ING",
     "first_seen": "2026-12-12",
@@ -4799,6 +5069,16 @@
     "first_seen": "2026-12-12",
     "title": "Internship - Fund Operation Oversight"
   },
+  "https://www.ing.jobs/en/job/luxembourg/internship-hr-communication-and-intranet/3121/46201154432": {
+    "company": "ING",
+    "first_seen": "2027-01-01",
+    "title": "INTERNSHIP - HR Communication & Intranet"
+  },
+  "https://www.ing.jobs/en/job/luxembourg/internship-hr-operations/3121/38478345920": {
+    "company": "ING",
+    "first_seen": "2027-01-01",
+    "title": "INTERNSHIP - HR Operations"
+  },
   "https://www.ing.jobs/en/job/luxembourg/internship-it-infrastructure-cybersecurity-and-project-management/3121/47829349312": {
     "company": "ING",
     "first_seen": "2026-12-16",
@@ -4808,6 +5088,11 @@
     "company": "ING",
     "first_seen": "2026-11-05",
     "title": "INTERNSHIP - Legal"
+  },
+  "https://www.ing.jobs/en/job/luxembourg/internship-lending-specialist-private-banking/3121/47825002560": {
+    "company": "ING",
+    "first_seen": "2027-01-01",
+    "title": "INTERNSHIP - Lending Specialist \u2013 Private Banking"
   },
   "https://www.ing.jobs/en/job/luxembourg/internship-process-automation-and-ai-analyst/3121/47055129984": {
     "company": "ING",
@@ -4824,15 +5109,30 @@
     "first_seen": "2026-12-03",
     "title": "INTERNSHIP - Transaction Services Sales / Payment and Cash Management"
   },
+  "https://www.ing.jobs/en/job/milan/internship-customer-journey-expert/3121/22353137600": {
+    "company": "ING",
+    "first_seen": "2027-01-01",
+    "title": "Internship Customer Journey Expert"
+  },
+  "https://www.ing.jobs/en/job/milan/legal-intern/3121/47997022400": {
+    "company": "ING",
+    "first_seen": "2027-01-01",
+    "title": "Legal Intern"
+  },
+  "https://www.ing.jobs/en/job/milan/talent-acquisition-intern/3121/47967441600": {
+    "company": "ING",
+    "first_seen": "2027-01-01",
+    "title": "Talent Acquisition Intern"
+  },
   "https://www.ing.jobs/en/job/paris/hrbp-intern-h-f-x/3121/44350719360": {
     "company": "ING",
     "first_seen": "2026-12-12",
     "title": "HRBP Intern H/F/X"
   },
-  "https://www.ing.jobs/en/job/seoul/bank-client-services-delivery-intern-2027-1h/3121/46955180096": {
+  "https://www.ing.jobs/en/job/rotterdam/internship-mechanical-engineering-ai-ready-data-centre-cooling/3121/47961590528": {
     "company": "ING",
-    "first_seen": "2026-11-16",
-    "title": "(BANK) Client Services Delivery Intern 2027 1H"
+    "first_seen": "2027-01-01",
+    "title": "Internship - Mechanical Engineering - AI-Ready Data Centre Cooling"
   },
   "https://www.ing.jobs/en/job/seoul/sec-debt-capital-markets-intern-2027-1h/3121/47196459136": {
     "company": "ING",
@@ -4874,10 +5174,25 @@
     "first_seen": "2026-12-08",
     "title": "Intern, Regional Finance Controls"
   },
+  "https://www.ing.jobs/en/job/slovakia/internship-client-services-intern-with-german-and-english-for-students-only/3121/48169979904": {
+    "company": "ING",
+    "first_seen": "2027-01-01",
+    "title": "Internship - Client Services Intern with German and English (for students only)"
+  },
+  "https://www.ing.jobs/en/job/slovakia/internship-for-client-services-uk-team-for-students-only/3121/47885142400": {
+    "company": "ING",
+    "first_seen": "2027-01-01",
+    "title": "Internship for Client Services UK team (for students only)"
+  },
   "https://www.ing.jobs/en/job/wan-chai/intern-transaction-services-hk/3121/47972161152": {
     "company": "ING",
     "first_seen": "2026-12-21",
     "title": "Intern, Transaction Services HK"
+  },
+  "https://www.janestreet.com/join-jane-street/open-roles/?keyword=intern": {
+    "company": "Jane Street",
+    "first_seen": "2027-01-01",
+    "title": "page mentions it: \u201c\u2026s Jane Street is an Equal Opportunity Employer \u00a9 2027 Jane Street Group, LLC. All rights reserved. Services are provided in the U.S.\u2026\u201d"
   },
   "https://www.jefferies.com/careers/": {
     "company": "Jefferies",
